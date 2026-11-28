@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 583" width="1010" height="583" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="1010" height="583" fill="#ffffff"/>
+<text x="20.0" y="26.0" font-size="16" fill="#0b3d91" font-weight="bold">E2.3 (sch 15.52): T2 e T3 compartilham mutex0; T1 (prioridade intermediária) não o usa</text>
+<text x="20.0" y="46.0" font-size="12" fill="#333">Prioridades ThreadX (menor número = maior): T2 = 2, T1 = 4, T3 = 6. T3 segura mutex0 quando T2 chega.</text>
+<text x="20.0" y="76.0" font-size="14" fill="#0b3d91" font-weight="bold">SEM herança: tx_mutex_create(&amp;mutex0, "mutex0", TX_NO_INHERIT)</text>
+<text x="14.0" y="111.0" font-size="15" fill="#222" font-weight="bold">T2</text>
+<text x="14.0" y="126.0" font-size="10" fill="#555">prio 2</text>
+<line x1="124.0" y1="134.0" x2="880.0" y2="134.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="316.0" y="96.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="320.0" y="117.0" font-size="10" fill="#222">executa</text>
+<rect x="378.0" y="96.0" width="310.0" height="34.0" fill="#ffcc99" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="382.0" y="117.0" font-size="10" fill="#222">BLOQUEADA</text>
+<rect x="688.0" y="96.0" width="62.0" height="34.0" fill="#ff9800" stroke="#444" stroke-width="1"/>
+<text x="692.0" y="117.0" font-size="10" fill="#222">em mutex0</text>
+<rect x="750.0" y="96.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="754.0" y="117.0" font-size="10" fill="#222">executa</text>
+<polygon points="311.0,85.0 321.0,85.0 316.0,95.0" fill="#666"/>
+<text x="14.0" y="159.0" font-size="15" fill="#222" font-weight="bold">T1</text>
+<text x="14.0" y="174.0" font-size="10" fill="#555">prio 4</text>
+<line x1="124.0" y1="182.0" x2="880.0" y2="182.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="254.0" y="144.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="258.0" y="165.0" font-size="10" fill="#222">executa</text>
+<rect x="316.0" y="144.0" width="62.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="320.0" y="165.0" font-size="10" fill="#222">pronta</text>
+<rect x="378.0" y="144.0" width="186.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="382.0" y="165.0" font-size="10" fill="#222">executa</text>
+<polygon points="249.0,133.0 259.0,133.0 254.0,143.0" fill="#666"/>
+<text x="14.0" y="207.0" font-size="15" fill="#222" font-weight="bold">T3</text>
+<text x="14.0" y="222.0" font-size="10" fill="#555">prio 6</text>
+<line x1="124.0" y1="230.0" x2="880.0" y2="230.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="130.0" y="192.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="134.0" y="213.0" font-size="10" fill="#222">executa</text>
+<rect x="192.0" y="192.0" width="62.0" height="34.0" fill="#ff9800" stroke="#444" stroke-width="1"/>
+<text x="196.0" y="213.0" font-size="10" fill="#222">em mutex0</text>
+<rect x="254.0" y="192.0" width="310.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="258.0" y="213.0" font-size="10" fill="#222">pronta</text>
+<rect x="564.0" y="192.0" width="124.0" height="34.0" fill="#ff9800" stroke="#444" stroke-width="1"/>
+<text x="568.0" y="213.0" font-size="10" fill="#222">em mutex0</text>
+<rect x="688.0" y="192.0" width="124.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="692.0" y="213.0" font-size="10" fill="#222">pronta</text>
+<rect x="812.0" y="192.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="816.0" y="213.0" font-size="10" fill="#222">executa</text>
+<polygon points="125.0,181.0 135.0,181.0 130.0,191.0" fill="#666"/>
+<line x1="130.0" y1="230.0" x2="130.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="127.0" y="249.0" font-size="10" fill="#333">0</text>
+<line x1="192.0" y1="230.0" x2="192.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="189.0" y="249.0" font-size="10" fill="#333">1</text>
+<line x1="254.0" y1="230.0" x2="254.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="251.0" y="249.0" font-size="10" fill="#333">2</text>
+<line x1="316.0" y1="230.0" x2="316.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="313.0" y="249.0" font-size="10" fill="#333">3</text>
+<line x1="378.0" y1="230.0" x2="378.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="375.0" y="249.0" font-size="10" fill="#333">4</text>
+<line x1="440.0" y1="230.0" x2="440.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="437.0" y="249.0" font-size="10" fill="#333">5</text>
+<line x1="502.0" y1="230.0" x2="502.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="499.0" y="249.0" font-size="10" fill="#333">6</text>
+<line x1="564.0" y1="230.0" x2="564.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="561.0" y="249.0" font-size="10" fill="#333">7</text>
+<line x1="626.0" y1="230.0" x2="626.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="623.0" y="249.0" font-size="10" fill="#333">8</text>
+<line x1="688.0" y1="230.0" x2="688.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="685.0" y="249.0" font-size="10" fill="#333">9</text>
+<line x1="750.0" y1="230.0" x2="750.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="747.0" y="249.0" font-size="10" fill="#333">10</text>
+<line x1="812.0" y1="230.0" x2="812.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="809.0" y="249.0" font-size="10" fill="#333">11</text>
+<line x1="874.0" y1="230.0" x2="874.0" y2="236.0" stroke="#444" stroke-width="1"/>
+<text x="871.0" y="249.0" font-size="10" fill="#333">12</text>
+<polygon points="249.0,256.0 259.0,256.0 254.0,266.0" fill="#d32f2f"/>
+<text x="262.0" y="266.0" font-size="11" fill="#d32f2f" font-weight="bold">t=2: T1 (prio 4) chega e preempta T3, que segura mutex0</text>
+<polygon points="373.0,273.0 383.0,273.0 378.0,283.0" fill="#d32f2f"/>
+<text x="386.0" y="283.0" font-size="11" fill="#d32f2f" font-weight="bold">t=4: T2 (prio 2) pede mutex0 e BLOQUEIA; quem executa? T1 (de t=4 a t=6) = INVERSÃO</text>
+<polygon points="683.0,290.0 693.0,290.0 688.0,300.0" fill="#555"/>
+<text x="696.0" y="300.0" font-size="11" fill="#555" font-weight="bold">t=9: T3 solta mutex0; T2 só termina em t=11 (resposta = 8)</text>
+<text x="20.0" y="327.0" font-size="14" fill="#0b3d91" font-weight="bold">COM herança: tx_mutex_create(&amp;mutex0, "mutex0", TX_INHERIT)</text>
+<text x="14.0" y="362.0" font-size="15" fill="#222" font-weight="bold">T2</text>
+<text x="14.0" y="377.0" font-size="10" fill="#555">prio 2</text>
+<line x1="124.0" y1="385.0" x2="880.0" y2="385.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="316.0" y="347.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="320.0" y="368.0" font-size="10" fill="#222">executa</text>
+<rect x="378.0" y="347.0" width="124.0" height="34.0" fill="#ffcc99" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="382.0" y="368.0" font-size="10" fill="#222">BLOQUEADA</text>
+<rect x="502.0" y="347.0" width="62.0" height="34.0" fill="#ff9800" stroke="#444" stroke-width="1"/>
+<text x="506.0" y="368.0" font-size="10" fill="#222">em mutex0</text>
+<rect x="564.0" y="347.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="568.0" y="368.0" font-size="10" fill="#222">executa</text>
+<polygon points="311.0,336.0 321.0,336.0 316.0,346.0" fill="#666"/>
+<text x="14.0" y="410.0" font-size="15" fill="#222" font-weight="bold">T1</text>
+<text x="14.0" y="425.0" font-size="10" fill="#555">prio 4</text>
+<line x1="124.0" y1="433.0" x2="880.0" y2="433.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="254.0" y="395.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="258.0" y="416.0" font-size="10" fill="#222">executa</text>
+<rect x="316.0" y="395.0" width="310.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="320.0" y="416.0" font-size="10" fill="#222">pronta</text>
+<rect x="626.0" y="395.0" width="186.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="630.0" y="416.0" font-size="10" fill="#222">executa</text>
+<polygon points="249.0,384.0 259.0,384.0 254.0,394.0" fill="#666"/>
+<text x="14.0" y="458.0" font-size="15" fill="#222" font-weight="bold">T3</text>
+<text x="14.0" y="473.0" font-size="10" fill="#555">prio 6</text>
+<line x1="124.0" y1="481.0" x2="880.0" y2="481.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="130.0" y="443.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="134.0" y="464.0" font-size="10" fill="#222">executa</text>
+<rect x="192.0" y="443.0" width="62.0" height="34.0" fill="#ff9800" stroke="#444" stroke-width="1"/>
+<text x="196.0" y="464.0" font-size="10" fill="#222">em mutex0</text>
+<rect x="254.0" y="443.0" width="124.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="258.0" y="464.0" font-size="10" fill="#222">pronta</text>
+<rect x="378.0" y="443.0" width="124.0" height="34.0" fill="#ff9800" stroke="#444" stroke-width="1"/>
+<text x="382.0" y="464.0" font-size="10" fill="#222">herda prio 2</text>
+<rect x="502.0" y="443.0" width="310.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="506.0" y="464.0" font-size="10" fill="#222">pronta</text>
+<rect x="812.0" y="443.0" width="62.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="816.0" y="464.0" font-size="10" fill="#222">executa</text>
+<polygon points="125.0,432.0 135.0,432.0 130.0,442.0" fill="#666"/>
+<line x1="130.0" y1="481.0" x2="130.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="127.0" y="500.0" font-size="10" fill="#333">0</text>
+<line x1="192.0" y1="481.0" x2="192.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="189.0" y="500.0" font-size="10" fill="#333">1</text>
+<line x1="254.0" y1="481.0" x2="254.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="251.0" y="500.0" font-size="10" fill="#333">2</text>
+<line x1="316.0" y1="481.0" x2="316.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="313.0" y="500.0" font-size="10" fill="#333">3</text>
+<line x1="378.0" y1="481.0" x2="378.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="375.0" y="500.0" font-size="10" fill="#333">4</text>
+<line x1="440.0" y1="481.0" x2="440.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="437.0" y="500.0" font-size="10" fill="#333">5</text>
+<line x1="502.0" y1="481.0" x2="502.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="499.0" y="500.0" font-size="10" fill="#333">6</text>
+<line x1="564.0" y1="481.0" x2="564.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="561.0" y="500.0" font-size="10" fill="#333">7</text>
+<line x1="626.0" y1="481.0" x2="626.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="623.0" y="500.0" font-size="10" fill="#333">8</text>
+<line x1="688.0" y1="481.0" x2="688.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="685.0" y="500.0" font-size="10" fill="#333">9</text>
+<line x1="750.0" y1="481.0" x2="750.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="747.0" y="500.0" font-size="10" fill="#333">10</text>
+<line x1="812.0" y1="481.0" x2="812.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="809.0" y="500.0" font-size="10" fill="#333">11</text>
+<line x1="874.0" y1="481.0" x2="874.0" y2="487.0" stroke="#444" stroke-width="1"/>
+<text x="871.0" y="500.0" font-size="10" fill="#333">12</text>
+<polygon points="373.0,507.0 383.0,507.0 378.0,517.0" fill="#0b5394"/>
+<text x="386.0" y="517.0" font-size="11" fill="#0b5394" font-weight="bold">t=4: T2 bloqueia em mutex0: T3 HERDA a prioridade 2 e T1 não a preempta</text>
+<polygon points="497.0,524.0 507.0,524.0 502.0,534.0" fill="#0b5394"/>
+<text x="510.0" y="534.0" font-size="11" fill="#0b5394" font-weight="bold">t=6: T3 solta mutex0 e volta à prio 6; T2 termina em t=8 (resposta = 5); T1 espera até 8</text>
+<rect x="20.0" y="539.0" width="20.0" height="13.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="46.0" y="550.0" font-size="11" fill="#222">executando</text>
+<rect x="132.0" y="539.0" width="20.0" height="13.0" fill="#ff9800" stroke="#444" stroke-width="1"/>
+<text x="158.0" y="550.0" font-size="11" fill="#222">dentro da seção crítica (mutex0)</text>
+<rect x="384.8" y="539.0" width="20.0" height="13.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="410.8" y="550.0" font-size="11" fill="#222">pronta, esperando a CPU</text>
+<rect x="580.0" y="539.0" width="20.0" height="13.0" fill="#ffcc99" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="606.0" y="550.0" font-size="11" fill="#222">bloqueada no mutex0</text>
+<text x="20.0" y="571.0" font-size="11" fill="#555">O ThreadX oferece herança (PIP) com TX_INHERIT, mas NÃO oferece PCP (sem teto de prioridade): não evita deadlock nem bloqueio em cadeia.</text>
+</svg>

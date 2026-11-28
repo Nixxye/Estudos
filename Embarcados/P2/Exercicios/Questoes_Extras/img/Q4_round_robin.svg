@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 309" width="900" height="309" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="900" height="309" fill="#ffffff"/>
+<text x="20.0" y="26.0" font-size="15" fill="#0b3d91" font-weight="bold">Q4: Round Robin, quantum 2: τ1 (C=7) e τ2 (C=4) em 0, τ3 (C=3) em 5</text>
+<text x="20.0" y="54.0" font-size="14" fill="#0b3d91" font-weight="bold">Linha do tempo: τ2 termina em 8, τ3 em 13, τ1 em 14</text>
+<text x="14.0" y="89.0" font-size="15" fill="#222" font-weight="bold">τ1</text>
+<text x="14.0" y="104.0" font-size="10" fill="#555">C = 7</text>
+<line x1="104.0" y1="112.0" x2="816.0" y2="112.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="110.0" y="74.0" width="100.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<rect x="210.0" y="74.0" width="100.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="310.0" y="74.0" width="100.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<rect x="410.0" y="74.0" width="200.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="610.0" y="74.0" width="100.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<rect x="710.0" y="74.0" width="50.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="760.0" y="74.0" width="50.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<polygon points="105.0,63.0 115.0,63.0 110.0,73.0" fill="#666"/>
+<circle cx="810.0" cy="108.0" r="4" fill="#666"/>
+<text x="14.0" y="137.0" font-size="15" fill="#222" font-weight="bold">τ2</text>
+<text x="14.0" y="152.0" font-size="10" fill="#555">C = 4</text>
+<line x1="104.0" y1="160.0" x2="816.0" y2="160.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="110.0" y="122.0" width="100.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="210.0" y="122.0" width="100.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<rect x="310.0" y="122.0" width="100.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="410.0" y="122.0" width="100.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<polygon points="105.0,111.0 115.0,111.0 110.0,121.0" fill="#666"/>
+<circle cx="510.0" cy="156.0" r="4" fill="#666"/>
+<text x="14.0" y="185.0" font-size="15" fill="#222" font-weight="bold">τ3</text>
+<text x="14.0" y="200.0" font-size="10" fill="#555">C = 3</text>
+<line x1="104.0" y1="208.0" x2="816.0" y2="208.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="360.0" y="170.0" width="150.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="510.0" y="170.0" width="100.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<rect x="610.0" y="170.0" width="100.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="710.0" y="170.0" width="50.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<polygon points="355.0,159.0 365.0,159.0 360.0,169.0" fill="#666"/>
+<circle cx="760.0" cy="204.0" r="4" fill="#666"/>
+<line x1="110.0" y1="68.0" x2="110.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="210.0" y1="68.0" x2="210.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="310.0" y1="68.0" x2="310.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="410.0" y1="68.0" x2="410.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="510.0" y1="68.0" x2="510.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="610.0" y1="68.0" x2="610.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="710.0" y1="68.0" x2="710.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="810.0" y1="68.0" x2="810.0" y2="208.0" stroke="#0b5394" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="110.0" y1="208.0" x2="110.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="107.0" y="227.0" font-size="10" fill="#333">0</text>
+<line x1="160.0" y1="208.0" x2="160.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="157.0" y="227.0" font-size="10" fill="#333">1</text>
+<line x1="210.0" y1="208.0" x2="210.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="207.0" y="227.0" font-size="10" fill="#333">2</text>
+<line x1="260.0" y1="208.0" x2="260.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="257.0" y="227.0" font-size="10" fill="#333">3</text>
+<line x1="310.0" y1="208.0" x2="310.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="307.0" y="227.0" font-size="10" fill="#333">4</text>
+<line x1="360.0" y1="208.0" x2="360.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="357.0" y="227.0" font-size="10" fill="#333">5</text>
+<line x1="410.0" y1="208.0" x2="410.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="407.0" y="227.0" font-size="10" fill="#333">6</text>
+<line x1="460.0" y1="208.0" x2="460.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="457.0" y="227.0" font-size="10" fill="#333">7</text>
+<line x1="510.0" y1="208.0" x2="510.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="507.0" y="227.0" font-size="10" fill="#333">8</text>
+<line x1="560.0" y1="208.0" x2="560.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="557.0" y="227.0" font-size="10" fill="#333">9</text>
+<line x1="610.0" y1="208.0" x2="610.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="604.0" y="227.0" font-size="10" fill="#333">10</text>
+<line x1="660.0" y1="208.0" x2="660.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="654.0" y="227.0" font-size="10" fill="#333">11</text>
+<line x1="710.0" y1="208.0" x2="710.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="704.0" y="227.0" font-size="10" fill="#333">12</text>
+<line x1="760.0" y1="208.0" x2="760.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="754.0" y="227.0" font-size="10" fill="#333">13</text>
+<line x1="810.0" y1="208.0" x2="810.0" y2="214.0" stroke="#444" stroke-width="1"/>
+<text x="804.0" y="227.0" font-size="10" fill="#333">14</text>
+<polygon points="355.0,234.0 365.0,234.0 360.0,244.0" fill="#0b5394"/>
+<text x="368.0" y="244.0" font-size="11" fill="#0b5394" font-weight="bold">t=5: τ3 chega durante o quantum de τ1 e entra na fila ANTES de τ1</text>
+<rect x="20.0" y="257.0" width="20.0" height="13.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="46.0" y="268.0" font-size="11" fill="#222">executando</text>
+<rect x="130.0" y="257.0" width="20.0" height="13.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="156.0" y="268.0" font-size="11" fill="#222">na fila, esperando a CPU</text>
+<polygon points="329.6,258.0 339.6,258.0 334.6,268.0" fill="#666"/>
+<text x="345.6" y="268.0" font-size="11" fill="#222">liberação</text>
+<circle cx="426.2" cy="265.0" r="4" fill="#666"/>
+<text x="436.2" y="268.0" font-size="11" fill="#222">fim do job</text>
+<text x="20.0" y="287.0" font-size="11" fill="#555">Linhas tracejadas azuis: fim de cada quantum (2 unidades).</text>
+</svg>

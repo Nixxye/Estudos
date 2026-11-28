@@ -1,6 +1,6 @@
 # Resumo dos Labs: o que o professor pediu e o que quis ensinar
 
-Resumo dos **Labs 1 a 6 e do Projeto Final** da disciplina ELEW32 (Prof. Douglas Renaux). Para cada um: o que foi **pedido**, o que ele **quis ensinar**, as **decisões e resultados** que valem lembrar e **onde isso cai na prova** (com links para o [Resumo P1](P1/Resumo_P1.md) e o [Compilado P2](P2/Compilado_P2.md)).
+Resumo dos **Labs 1 a 6 e do Projeto Final** da disciplina ELEW32 (Prof. Douglas Renaux). Para cada um: o que foi **pedido**, o que ele **quis ensinar**, as **decisões e resultados** que valem lembrar e **onde isso cai na prova** (com links para o [Resumo P1](P1/Resumo_P1.md) e o [Compilado P2](P2/Compilado/README.md)).
 
 **Como este resumo foi feito.** Li os relatórios (`README.md`) de cada pasta do repositório, o enunciado do Lab 3 (PDF do professor) e os documentos do Projeto Final. **O que o professor "quis ensinar" é inferido dos objetivos de aprendizado, dos requisitos do enunciado e das perguntas que ele pediu para responder**: confirme com ele o que realmente cobra. Só o Lab 3 tem o enunciado original na pasta; para os demais, os relatórios reproduzem os requisitos "conforme o enunciado".
 
@@ -155,7 +155,7 @@ uint16_t EightBitHistogram(uint16_t width, uint16_t height, uint8_t *p_image, ui
 - **Tabela 2 (tamanho das estruturas, ARMv7-M de 32 bits):** byte pool **52 B**, block pool **48 B**, semáforo **32 B**, mutex **52 B**, fila **60 B**, event flags **40 B**, thread **180 B** (45 palavras). **Todas em `.bss`** (variáveis globais); a **memória adicional** (pilhas, mensagens, área do block pool) vem de um **byte pool de 9120 B**. Nenhuma em `.data`, pilha ou heap (heap = 0 B).
 - Comportamento confirmado: 10/s para `thread_0` e `thread_5`; 25/s para cada thread dos pares de semáforo e mutex.
 
-**Na prova:** **estruturas de controle globais**, byte pool × block pool, `tx_thread_create`, UML ([Compilado §3](P2/Compilado_P2.md#c3), [§1.1 memória](P2/Compilado_P2.md#c1-mem), [Gabarito Q1](P2/Gabarito_Prova2022_Q1.md#a7)). A pergunta "onde fica a estrutura de controle?" (tx 14.35-14.40) vem direto deste lab.
+**Na prova:** **estruturas de controle globais**, byte pool × block pool, `tx_thread_create`, UML ([Compilado §3](P2/Compilado/14_RTOS_e_ThreadX.md#c3), [§1.1 memória](P2/Compilado/13_Concorrencia_e_Exclusao_Mutua.md#c1-mem), [Gabarito Q1](P2/Gabarito_Prova2022_Q1.md#a7)). A pergunta "onde fica a estrutura de controle?" (tx 14.35-14.40) vem direto deste lab.
 
 ---
 
@@ -177,7 +177,7 @@ uint16_t EightBitHistogram(uint16_t width, uint16_t height, uint8_t *p_image, ui
 
 **Resultados:** `g_timing_ok = 1`; cada fase = **120.000.000 ciclos (±4)** e 100 ticks; o cronômetro do PC mediu **0,9997 s** por fase; **15 piscadas em 30 s**.
 
-**Na prova:** **boot de uma aplicação ThreadX** e o tick do SysTick ([Compilado §3.2](P2/Compilado_P2.md#c3), tx 14.63-14.67; [Resumo P1 §17](P1/Resumo_P1.md#s17)); SysTick e `RVR` ([§13](P1/Resumo_P1.md#s13)); PendSV e SVC ([§11.4](P1/Resumo_P1.md#s11-4)).
+**Na prova:** **boot de uma aplicação ThreadX** e o tick do SysTick ([Compilado §3.2](P2/Compilado/14_RTOS_e_ThreadX.md#c3), tx 14.63-14.67; [Resumo P1 §17](P1/Resumo_P1.md#s17)); SysTick e `RVR` ([§13](P1/Resumo_P1.md#s13)); PendSV e SVC ([§11.4](P1/Resumo_P1.md#s11-4)).
 
 ---
 
@@ -212,7 +212,7 @@ uint16_t EightBitHistogram(uint16_t width, uint16_t height, uint8_t *p_image, ui
 
 **Pegadinhas do lab:** para "sem preempção" usa-se **`threshold = 1`, não 0** (a System Timer Thread tem prioridade 0 e travaria); a inversão **só aparece** se T3 já está na seção crítica quando T1 chega e T2 é liberada durante a espera; o ThreadX tomou **HardFault no primeiro instante ocioso** sob o depurador, contornado com uma **thread de fundo**.
 
-**Na prova:** é o **laboratório do escalonamento** da P2: [Compilado §4](P2/Compilado_P2.md#c4), [G1 (escalonar)](P2/Compilado_P2.md#g1), [G2 (testes)](P2/Compilado_P2.md#g2) e [G3 (inversão de prioridade, PIP)](P2/Compilado_P2.md#g3). **Confira:** o R3 = 2,7 s medido é **exatamente** o que o Teorema 3 / análise de resposta prevê para esse conjunto (U = 0,833; [Resumo_Escalonamento §3](P2/Resumo_Escalonamento.md#e3)), e R1 = 0,6 s e 1,1 s são os cenários e/d de [Resumo_Escalonamento §9](P2/Resumo_Escalonamento.md#e9).
+**Na prova:** é o **laboratório do escalonamento** da P2: [Compilado §4](P2/Compilado/15_Escalonamento.md#c4), [G1 (escalonar)](P2/Compilado/Revisao_e_Guia.md#g1), [G2 (testes)](P2/Compilado/Revisao_e_Guia.md#g2) e [G3 (inversão de prioridade, PIP)](P2/Compilado/Revisao_e_Guia.md#g3). **Confira:** o R3 = 2,7 s medido é **exatamente** o que o Teorema 3 / análise de resposta prevê para esse conjunto (U = 0,833; [Resumo_Escalonamento §3](P2/Resumo_Escalonamento.md#e3)), e R1 = 0,6 s e 1,1 s são os cenários e/d de [Resumo_Escalonamento §9](P2/Resumo_Escalonamento.md#e9).
 
 ---
 
@@ -235,7 +235,7 @@ uint16_t EightBitHistogram(uint16_t width, uint16_t height, uint8_t *p_image, ui
 - **Escalonamento:** prioridades **por taxa** (rate monotonic: o mais frequente tem a maior prioridade), **sem preemption-threshold** (para não bloquear a timer thread), resposta de pior caso da `FilterThread` ≈ 80 µs (33 µs + 43 µs de recálculo + interferência da ISR) contra o prazo de 1 ms; ISR (≈ 5%) + filtro (3,3%) ≈ 8% da CPU.
 - Perguntas do roteiro de estudo respondidas: **o ADC pode ser disparado por timer** (benefício: **instantes sem jitter**) e **avisa o fim da conversão por interrupção** do sequenciador (`ADC_CTL_IE`).
 
-**Na prova:** é praticamente **a P2 inteira aplicada**: [ThreadX e UML (G6)](P2/Compilado_P2.md#g6), [Rate Monotonic e Teoremas (G2)](P2/Compilado_P2.md#g2), [exclusão mútua e compartilhamento sem mutex](P2/Compilado_P2.md#c1-mem), [cliente-servidor e mensagens (G5)](P2/Compilado_P2.md#g5). A decisão "**ISR curta + thread que trabalha**" é a mesma da IST (sch 15.11).
+**Na prova:** é praticamente **a P2 inteira aplicada**: [ThreadX e UML (G6)](P2/Compilado/Revisao_e_Guia.md#g6), [Rate Monotonic e Teoremas (G2)](P2/Compilado/Revisao_e_Guia.md#g2), [exclusão mútua e compartilhamento sem mutex](P2/Compilado/13_Concorrencia_e_Exclusao_Mutua.md#c1-mem), [cliente-servidor e mensagens (G5)](P2/Compilado/Revisao_e_Guia.md#g5). A decisão "**ISR curta + thread que trabalha**" é a mesma da IST (sch 15.11).
 
 ---
 
@@ -267,9 +267,9 @@ Estas **não são garantidas**; são o que o conteúdo dos labs naturalmente per
 8. **Onde ficam as estruturas de controle de uma thread, uma fila e um mutex? E a pilha da thread?** (Lab 5a; tx 14.35-14.40).
 9. **Quais valores precisam concordar para o tick do ThreadX estar certo?** (Lab 5b).
 10. **Descreva o caminho do reset até a primeira thread.** (Lab 5b; Resumo P1 §17 e tx 14.64-14.67).
-11. **Desenhe a execução de T1, T2, T3 com preempção; calcule R3; mostre a inversão de prioridade e como a herança resolve.** (Lab 6a; [Compilado G1-G3](P2/Compilado_P2.md#c6)).
+11. **Desenhe a execução de T1, T2, T3 com preempção; calcule R3; mostre a inversão de prioridade e como a herança resolve.** (Lab 6a; [Compilado G1-G3](P2/Compilado/Revisao_e_Guia.md#c6)).
 12. **Por que `threshold = 0` não pode ser usado para impedir preempção?** (Lab 6a).
-13. **Desenhe a arquitetura UML do projeto (ISR, threads, semáforo, evento, mutex).** (Lab 5a e Projeto; [G6](P2/Compilado_P2.md#g6)).
+13. **Desenhe a arquitetura UML do projeto (ISR, threads, semáforo, evento, mutex).** (Lab 5a e Projeto; [G6](P2/Compilado/Revisao_e_Guia.md#g6)).
 
 ---
 

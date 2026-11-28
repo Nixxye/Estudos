@@ -4,7 +4,7 @@ Complemento do [Resumo_P2.md](Resumo_P2.md). Aqui o foco é **escalonamento de t
 
 ## Aviso importante: este documento foi escrito ANTES dos slides de escalonamento
 
-Quando escrevi este resumo, a pasta só tinha 3 PDFs. Depois você adicionou **`15_scheduling_v_oct_2023.pdf`** (o deck de escalonamento do professor, 52 slides). **O conteúdo fiel dos slides está no [Compilado_P2.md](Compilado_P2.md), seção 4 e guias G1 a G3: use aquele como referência principal.**
+Quando escrevi este resumo, a pasta só tinha 3 PDFs. Depois você adicionou **`15_scheduling_v_oct_2023.pdf`** (o deck de escalonamento do professor, 52 slides). **O conteúdo fiel dos slides está no [Compilado_P2.md](Compilado/README.md), seção 4 e guias G1 a G3: use aquele como referência principal.**
 
 Diferenças entre este resumo e o professor:
 

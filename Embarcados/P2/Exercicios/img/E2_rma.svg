@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 387" width="1010" height="387" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="1010" height="387" fill="#ffffff"/>
+<text x="20.0" y="26.0" font-size="16" fill="#0b3d91" font-weight="bold">E2.2 (sch 15.52): RMA no ThreadX (exemplo: T = 4, 8, 16, 32 e C = 1, 2, 3, 4)</text>
+<text x="20.0" y="46.0" font-size="12" fill="#333">Menor período = maior prioridade = MENOR número no ThreadX (T0 = 1 ... T3 = 4). Sem time-slice, preemptivo (limiar = prioridade).</text>
+<text x="20.0" y="70.0" font-size="14" fill="#0b3d91" font-weight="bold">Linha do tempo (prioridade ThreadX nos blocos; todas liberadas em 0)</text>
+<text x="14.0" y="105.0" font-size="15" fill="#222" font-weight="bold">T0</text>
+<text x="14.0" y="120.0" font-size="10" fill="#555">prio 1, T=4</text>
+<line x1="124.0" y1="128.0" x2="904.0" y2="128.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="130.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="133.0" y="111.0" font-size="10" fill="#222">1</text>
+<rect x="226.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="229.0" y="111.0" font-size="10" fill="#222">1</text>
+<rect x="322.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="325.0" y="111.0" font-size="10" fill="#222">1</text>
+<rect x="418.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="421.0" y="111.0" font-size="10" fill="#222">1</text>
+<rect x="514.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="517.0" y="111.0" font-size="10" fill="#222">1</text>
+<rect x="610.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="613.0" y="111.0" font-size="10" fill="#222">1</text>
+<rect x="706.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="709.0" y="111.0" font-size="10" fill="#222">1</text>
+<rect x="802.0" y="90.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="805.0" y="111.0" font-size="10" fill="#222">1</text>
+<polygon points="125.0,79.0 135.0,79.0 130.0,89.0" fill="#666"/>
+<line x1="226.0" y1="86.0" x2="226.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="154.0" cy="124.0" r="4" fill="#666"/>
+<polygon points="221.0,79.0 231.0,79.0 226.0,89.0" fill="#666"/>
+<line x1="322.0" y1="86.0" x2="322.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="250.0" cy="124.0" r="4" fill="#666"/>
+<polygon points="317.0,79.0 327.0,79.0 322.0,89.0" fill="#666"/>
+<line x1="418.0" y1="86.0" x2="418.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="346.0" cy="124.0" r="4" fill="#666"/>
+<polygon points="413.0,79.0 423.0,79.0 418.0,89.0" fill="#666"/>
+<line x1="514.0" y1="86.0" x2="514.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="442.0" cy="124.0" r="4" fill="#666"/>
+<polygon points="509.0,79.0 519.0,79.0 514.0,89.0" fill="#666"/>
+<line x1="610.0" y1="86.0" x2="610.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="538.0" cy="124.0" r="4" fill="#666"/>
+<polygon points="605.0,79.0 615.0,79.0 610.0,89.0" fill="#666"/>
+<line x1="706.0" y1="86.0" x2="706.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="634.0" cy="124.0" r="4" fill="#666"/>
+<polygon points="701.0,79.0 711.0,79.0 706.0,89.0" fill="#666"/>
+<line x1="802.0" y1="86.0" x2="802.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="730.0" cy="124.0" r="4" fill="#666"/>
+<polygon points="797.0,79.0 807.0,79.0 802.0,89.0" fill="#666"/>
+<line x1="898.0" y1="86.0" x2="898.0" y2="128.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="826.0" cy="124.0" r="4" fill="#666"/>
+<text x="14.0" y="153.0" font-size="15" fill="#222" font-weight="bold">T1</text>
+<text x="14.0" y="168.0" font-size="10" fill="#555">prio 2, T=8</text>
+<line x1="124.0" y1="176.0" x2="904.0" y2="176.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="130.0" y="138.0" width="24.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="154.0" y="138.0" width="48.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="157.0" y="159.0" font-size="10" fill="#222">2</text>
+<rect x="322.0" y="138.0" width="24.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="346.0" y="138.0" width="48.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="349.0" y="159.0" font-size="10" fill="#222">2</text>
+<rect x="514.0" y="138.0" width="24.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="538.0" y="138.0" width="48.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="541.0" y="159.0" font-size="10" fill="#222">2</text>
+<rect x="706.0" y="138.0" width="24.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="730.0" y="138.0" width="48.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="733.0" y="159.0" font-size="10" fill="#222">2</text>
+<polygon points="125.0,127.0 135.0,127.0 130.0,137.0" fill="#666"/>
+<line x1="322.0" y1="134.0" x2="322.0" y2="176.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="202.0" cy="172.0" r="4" fill="#666"/>
+<polygon points="317.0,127.0 327.0,127.0 322.0,137.0" fill="#666"/>
+<line x1="514.0" y1="134.0" x2="514.0" y2="176.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="394.0" cy="172.0" r="4" fill="#666"/>
+<polygon points="509.0,127.0 519.0,127.0 514.0,137.0" fill="#666"/>
+<line x1="706.0" y1="134.0" x2="706.0" y2="176.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="586.0" cy="172.0" r="4" fill="#666"/>
+<polygon points="701.0,127.0 711.0,127.0 706.0,137.0" fill="#666"/>
+<line x1="898.0" y1="134.0" x2="898.0" y2="176.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="778.0" cy="172.0" r="4" fill="#666"/>
+<text x="14.0" y="201.0" font-size="15" fill="#222" font-weight="bold">T2</text>
+<text x="14.0" y="216.0" font-size="10" fill="#555">prio 3, T=16</text>
+<line x1="124.0" y1="224.0" x2="904.0" y2="224.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="130.0" y="186.0" width="72.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="202.0" y="186.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="205.0" y="207.0" font-size="10" fill="#222">3</text>
+<rect x="226.0" y="186.0" width="24.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="250.0" y="186.0" width="48.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="253.0" y="207.0" font-size="10" fill="#222">3</text>
+<rect x="514.0" y="186.0" width="72.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="586.0" y="186.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="589.0" y="207.0" font-size="10" fill="#222">3</text>
+<rect x="610.0" y="186.0" width="24.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="634.0" y="186.0" width="48.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="637.0" y="207.0" font-size="10" fill="#222">3</text>
+<polygon points="125.0,175.0 135.0,175.0 130.0,185.0" fill="#666"/>
+<line x1="514.0" y1="182.0" x2="514.0" y2="224.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="298.0" cy="220.0" r="4" fill="#666"/>
+<polygon points="509.0,175.0 519.0,175.0 514.0,185.0" fill="#666"/>
+<line x1="898.0" y1="182.0" x2="898.0" y2="224.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="682.0" cy="220.0" r="4" fill="#666"/>
+<text x="14.0" y="249.0" font-size="15" fill="#222" font-weight="bold">T3</text>
+<text x="14.0" y="264.0" font-size="10" fill="#555">prio 4, T=32</text>
+<line x1="124.0" y1="272.0" x2="904.0" y2="272.0" stroke="#cfcfcf" stroke-width="1"/>
+<rect x="130.0" y="234.0" width="168.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="298.0" y="234.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="301.0" y="255.0" font-size="10" fill="#222">4</text>
+<rect x="322.0" y="234.0" width="72.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="394.0" y="234.0" width="24.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="397.0" y="255.0" font-size="10" fill="#222">4</text>
+<rect x="418.0" y="234.0" width="24.0" height="34.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<rect x="442.0" y="234.0" width="48.0" height="34.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="445.0" y="255.0" font-size="10" fill="#222">4</text>
+<polygon points="125.0,223.0 135.0,223.0 130.0,233.0" fill="#666"/>
+<line x1="898.0" y1="230.0" x2="898.0" y2="272.0" stroke="#d32f2f" stroke-width="2.5"/>
+<circle cx="490.0" cy="268.0" r="4" fill="#666"/>
+<line x1="130.0" y1="272.0" x2="130.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="127.0" y="291.0" font-size="10" fill="#333">0</text>
+<line x1="154.0" y1="272.0" x2="154.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="151.0" y="291.0" font-size="10" fill="#333">1</text>
+<line x1="178.0" y1="272.0" x2="178.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="175.0" y="291.0" font-size="10" fill="#333">2</text>
+<line x1="202.0" y1="272.0" x2="202.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="199.0" y="291.0" font-size="10" fill="#333">3</text>
+<line x1="226.0" y1="272.0" x2="226.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="223.0" y="291.0" font-size="10" fill="#333">4</text>
+<line x1="250.0" y1="272.0" x2="250.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="247.0" y="291.0" font-size="10" fill="#333">5</text>
+<line x1="274.0" y1="272.0" x2="274.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="271.0" y="291.0" font-size="10" fill="#333">6</text>
+<line x1="298.0" y1="272.0" x2="298.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="295.0" y="291.0" font-size="10" fill="#333">7</text>
+<line x1="322.0" y1="272.0" x2="322.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="319.0" y="291.0" font-size="10" fill="#333">8</text>
+<line x1="346.0" y1="272.0" x2="346.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="343.0" y="291.0" font-size="10" fill="#333">9</text>
+<line x1="370.0" y1="272.0" x2="370.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="364.0" y="291.0" font-size="10" fill="#333">10</text>
+<line x1="394.0" y1="272.0" x2="394.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="388.0" y="291.0" font-size="10" fill="#333">11</text>
+<line x1="418.0" y1="272.0" x2="418.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="412.0" y="291.0" font-size="10" fill="#333">12</text>
+<line x1="442.0" y1="272.0" x2="442.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="436.0" y="291.0" font-size="10" fill="#333">13</text>
+<line x1="466.0" y1="272.0" x2="466.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="460.0" y="291.0" font-size="10" fill="#333">14</text>
+<line x1="490.0" y1="272.0" x2="490.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="484.0" y="291.0" font-size="10" fill="#333">15</text>
+<line x1="514.0" y1="272.0" x2="514.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="508.0" y="291.0" font-size="10" fill="#333">16</text>
+<line x1="538.0" y1="272.0" x2="538.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="532.0" y="291.0" font-size="10" fill="#333">17</text>
+<line x1="562.0" y1="272.0" x2="562.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="556.0" y="291.0" font-size="10" fill="#333">18</text>
+<line x1="586.0" y1="272.0" x2="586.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="580.0" y="291.0" font-size="10" fill="#333">19</text>
+<line x1="610.0" y1="272.0" x2="610.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="604.0" y="291.0" font-size="10" fill="#333">20</text>
+<line x1="634.0" y1="272.0" x2="634.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="628.0" y="291.0" font-size="10" fill="#333">21</text>
+<line x1="658.0" y1="272.0" x2="658.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="652.0" y="291.0" font-size="10" fill="#333">22</text>
+<line x1="682.0" y1="272.0" x2="682.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="676.0" y="291.0" font-size="10" fill="#333">23</text>
+<line x1="706.0" y1="272.0" x2="706.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="700.0" y="291.0" font-size="10" fill="#333">24</text>
+<line x1="730.0" y1="272.0" x2="730.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="724.0" y="291.0" font-size="10" fill="#333">25</text>
+<line x1="754.0" y1="272.0" x2="754.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="748.0" y="291.0" font-size="10" fill="#333">26</text>
+<line x1="778.0" y1="272.0" x2="778.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="772.0" y="291.0" font-size="10" fill="#333">27</text>
+<line x1="802.0" y1="272.0" x2="802.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="796.0" y="291.0" font-size="10" fill="#333">28</text>
+<line x1="826.0" y1="272.0" x2="826.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="820.0" y="291.0" font-size="10" fill="#333">29</text>
+<line x1="850.0" y1="272.0" x2="850.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="844.0" y="291.0" font-size="10" fill="#333">30</text>
+<line x1="874.0" y1="272.0" x2="874.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="868.0" y="291.0" font-size="10" fill="#333">31</text>
+<line x1="898.0" y1="272.0" x2="898.0" y2="278.0" stroke="#444" stroke-width="1"/>
+<text x="892.0" y="291.0" font-size="10" fill="#333">32</text>
+<polygon points="125.0,298.0 135.0,298.0 130.0,308.0" fill="#0b5394"/>
+<text x="138.0" y="308.0" font-size="11" fill="#0b5394" font-weight="bold">U = 1/4 + 2/8 + 3/16 + 4/32 = 0,8125 ≤ 1 (períodos harmônicos): escalonável por RM; nenhum prazo perdido</text>
+<text x="20.0" y="331.0" font-size="12" fill="#222" font-weight="bold">Tempos de resposta máximos (R): T0 = 1, T1 = 3, T2 = 7, T3 = 15 (todos ≤ período)</text>
+<rect x="20.0" y="343.0" width="20.0" height="13.0" fill="#fff59d" stroke="#444" stroke-width="1"/>
+<text x="46.0" y="354.0" font-size="11" fill="#222">executando</text>
+<rect x="132.0" y="343.0" width="20.0" height="13.0" fill="#e0e0e0" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="158.0" y="354.0" font-size="11" fill="#222">pronta, esperando a CPU</text>
+<polygon points="327.2,344.0 337.2,344.0 332.2,354.0" fill="#666"/>
+<text x="343.2" y="354.0" font-size="11" fill="#222">liberação do job</text>
+<line x1="463.2" y1="342.0" x2="463.2" y2="357.0" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="473.2" y="354.0" font-size="11" fill="#222">prazo</text>
+<circle cx="530.2" cy="351.0" r="4" fill="#666"/>
+<text x="540.2" y="354.0" font-size="11" fill="#222">fim do job</text>
+<text x="20.0" y="373.0" font-size="11" fill="#555">Cada tarefa é periódica: o período é gerado por um TX_TIMER que libera a thread (não por tx_thread_sleep).</text>
+</svg>
