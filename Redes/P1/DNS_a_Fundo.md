@@ -36,6 +36,7 @@ Duas visões do mesmo sistema:
 > **Importante:** o DNS é um serviço **da camada de aplicação**, usado por *outras* aplicações (navegador, e‑mail…), mas **não** é usado diretamente pelo usuário. Ele roda nas "bordas" (nos hosts e servidores), nunca nos roteadores.
 
 ## 1.1 Serviços que o DNS oferece
+
 | Serviço | O que é | Registro usado |
 |---|---|---|
 | **Tradução nome → IP** | o básico | A (e AAAA para IPv6) |
@@ -98,6 +99,7 @@ www . utfpr . edu . br .
 Mais **fora da hierarquia**: o **servidor DNS local**.
 
 ## 3.2 Cada papel
+
 | Servidor | O que sabe / faz | Como responde ao DNS local |
 |---|---|---|
 | **Raiz** | só indica o **TLD** certo (`.br`, `.com`…) | "Pergunte aos servidores do TLD `.br`" (**referência**) |
@@ -269,6 +271,7 @@ Host ◄──8── DNS local ◄──7── Raiz ◄──6── TLD ◄�
 - É o caso normal e o que a prova espera. Teoricamente todas poderiam ser recursivas (a slide 26 mostra), mas na prática não são.
 
 ## 7.4 Tabela comparativa
+
 | | Iterativa | Recursiva |
 |---|---|---|
 | Resposta do servidor | **referência** ao próximo | **resposta final** |
@@ -297,6 +300,7 @@ Cada vez que o DNS local descobre algo, **guarda a resposta** por um tempo. Cons
 - Em um mesmo cache podem coexistir TTLs diferentes: o do **A** (curto) e o dos **NS** (longo).
 
 ## 8.4 O que o cache faz com o número de mensagens
+
 | Estado do cache do DNS local | Mensagens necessárias | Quem é consultado |
 |---|---|---|
 | **A do nome em cache** (TTL válido) | **2** (host↔local) | ninguém na hierarquia |

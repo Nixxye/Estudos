@@ -75,6 +75,7 @@ Colunas: **Passo | N′ | D(v),p(v) | D(w),p(w) | … ** (uma coluna por destino
 
 ## 3.5 Exemplo 1 — o dos slides (u → z = 4)
 **Grafo:** u–v **2** · u–x **1** · u–w **5** · v–x **2** · v–w **3** · x–w **3** · x–y **1** · w–y **1** · w–z **5** · y–z **2**.
+
 | Passo | N′ | D(v),p | D(x),p | D(w),p | D(y),p | D(z),p |
 |---|---|---|---|---|---|---|
 | 0 | u | 2, u | **1, u** | 5, u | ∞ | ∞ |
@@ -88,6 +89,7 @@ Colunas: **Passo | N′ | D(v),p(v) | D(w),p(w) | … ** (uma coluna por destino
 
 ## 3.6 Exemplo 2 — a tarefa da P2 (u → todos)
 **Grafo:** u–v **1** · u–w **5** · u–x **9** · v–w **2** · v–x **4** · w–x **6** · w–y **7** · w–z **5** · x–y **3** · y–z **1**.
+
 | Passo | N′ | D(v),p | D(w),p | D(x),p | D(y),p | D(z),p |
 |---|---|---|---|---|---|---|
 | 0 | u | **1, u** | 5, u | 9, u | ∞ | ∞ |
@@ -158,6 +160,7 @@ Rede x–y (custo 4), y–z (1), x–z (50). `D_y(x)=4`, `D_z(x)=5` (via y). Se 
 - O **roteador de borda (gateway)** roda **os dois**: IGP para chegar a cada sub-rede interna e BGP para anunciar redes ao mundo.
 
 ## 6.3 Por que protocolos diferentes? (P2 2019 Q9) 🔥
+
 | Critério | Intra-AS | Inter-AS |
 |---|---|---|
 | **Política** | administração única; só interessa conectividade | exige **controle total** de quem transita e por onde; **economia/soberania** |
@@ -185,6 +188,7 @@ Rede x–y (custo 4), y–z (1), x–z (50). `D_y(x)=4`, `D_z(x)=5` (via y). Se 
 O **BGP (Border Gateway Protocol)** é a "cola da Internet". É um **vetor de caminho (path vector)**: além do custo/alcance, informa **a lista de ASes** pelos quais a rota passou (**AS-PATH**). Seleciona rotas por **política**, não só pelo menor caminho.
 
 ## 8.2 eBGP × iBGP
+
 | | **eBGP** | **iBGP** |
 |---|---|---|
 | Entre | ASes **vizinhos** (gateways) | roteadores **dentro do mesmo AS** |
@@ -246,6 +250,7 @@ Cada linha do traceroute = **1 salto**; `* * *` = o roteador não respondeu. **T
 # 12. Exercícios resolvidos
 
 **E1 (Dijkstra).** Grafo: A–B **2**, A–C **5**, B–C **2**, B–D **4**, C–D **1**, C–E **5**, D–E **2**. Origem **A**.
+
 | Passo | N′ | D(B),p | D(C),p | D(D),p | D(E),p |
 |---|---|---|---|---|---|
 | 0 | A | **2, A** | 5, A | ∞ | ∞ |

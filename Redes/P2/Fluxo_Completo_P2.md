@@ -17,6 +17,7 @@
  └───────────────────────────────┘
 ```
 **Personagens e endereços (valores do slide + inventados para MAC):**
+
 | Quem | IP | MAC (inventado) |
 |---|---|---|
 | **Notebook** (cliente) | 68.80.2.100 *(recebido por DHCP)* | `CL:IE:NT:E0:00:01` |
@@ -46,6 +47,7 @@
 
 O notebook **não tem IP** e **não conhece o servidor DHCP** ⇒ usa **broadcast**.
 ## 3.1 As 4 mensagens (DORA) e seus cabeçalhos
+
 | Msg | Ethernet (src → dst) | IP (src → dst) | UDP (src → dst) | Conteúdo |
 |---|---|---|---|---|
 | **Discover** | `CL:…:01` → **`FF:FF:FF:FF:FF:FF`** | **0.0.0.0 → 255.255.255.255** | **68 → 67** | "há algum servidor DHCP?" |
@@ -64,6 +66,7 @@ O notebook **não tem IP** e **não conhece o servidor DHCP** ⇒ usa **broadcas
 # 4. Etapa 2 — ARP: o MAC do gateway ✅
 
 Para enviar qualquer coisa ao DNS (68.87.71.226, **fora** da sua /24), o notebook precisa de um **quadro para o gateway** ⇒ precisa do **MAC do 68.80.2.1**.
+
 | Msg | Ethernet | Conteúdo ARP |
 |---|---|---|
 | **ARP Request** | `CL:…:01` → **FF:FF:FF:FF:FF:FF** | "**quem tem 68.80.2.1?** responda a 68.80.2.100 (MAC `CL:…:01`)" |
@@ -78,6 +81,7 @@ Para enviar qualquer coisa ao DNS (68.87.71.226, **fora** da sua /24), o noteboo
 # 5. Etapa 3 — DNS: o IP de `www.google.com` ✅
 
 O notebook cria a **consulta DNS** (tipo A de `www.google.com`) e a encapsula:
+
 | Camada | Cabeçalho |
 |---|---|
 | Aplicação | **DNS** (consulta) |
@@ -85,6 +89,7 @@ O notebook cria a **consulta DNS** (tipo A de `www.google.com`) e a encapsula:
 | Rede | **IP: 68.80.2.100 → 68.87.71.226** |
 | Enlace | **Ethernet: `CL:…:01` → `RO:…:01`** (o MAC do **gateway**, não do DNS!) |
 ## 5.1 A consulta atravessa a rede (hop-by-hop)
+
 | Salto | MAC origem → destino | IP origem → destino |
 |---|---|---|
 | notebook → switch → **R-escola** | `CL:…:01` → `RO:…:01` | 68.80.2.100 → 68.87.71.226 |
@@ -109,6 +114,7 @@ O servidor DNS (o DNS "local" do provedor; se não tiver em cache, consulta de f
 # 7. Etapa 5 — TCP: a conexão com o servidor web ✅
 
 O notebook faz `connect(64.233.169.105, 80)`: **3-way handshake** (a P1 detalha seq/ACK):
+
 | Msg | TCP | IP | Ethernet (1º salto) |
 |---|---|---|---|
 | **SYN** | porta efêmera (ex.: 52114) → **80**, `SYN, seq=x` | 68.80.2.100 → **64.233.169.105** | `CL:…:01` → `RO:…:01` |

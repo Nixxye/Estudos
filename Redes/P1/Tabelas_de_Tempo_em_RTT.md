@@ -155,6 +155,7 @@ Sem perda, um pacote custa **1 RTT** (envio + ACK). Com perda:
 `cwnd` após *k* RTTs = `cwnd₀ + k`. Para ir de `W/2` até `W`: **W/2 RTTs**.
 
 ### 8.3 Recuperação depois de uma perda (cwnd = W no momento da perda)
+
 | Evento | Nova `cwnd` | RTTs para voltar a ≈ W |
 |---|---|---|
 | **3 ACKs duplicados (Reno)** | `W/2` (CA) | **W/2** RTTs (linear: +1 por RTT) |
@@ -177,6 +178,7 @@ Exemplo (W = 32): 3 dups → 16 → 32 em **16 RTTs**; timeout → 1 → 16 em *
 ## 10. **E‑mail** (SMTP/POP3) em RTTs *(contagem típica; além dos slides)*
 
 Cada comando com sua resposta = **1 RTT**.
+
 | Sessão | RTTs |
 |---|---|
 | **SMTP** (TCP 1 + `HELO` 1 + `MAIL FROM` 1 + `RCPT TO` 1 + `DATA` 1 + corpo+`.` 1 + `QUIT` 1) | **≈ 7** |

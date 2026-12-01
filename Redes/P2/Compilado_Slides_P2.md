@@ -6,6 +6,7 @@
 > **Depois de ler:** para estudar com exemplos e exercícios, veja [Resumo_P2_Redes.md](Resumo_P2_Redes.md), [Gabarito_P2_Redes.md](Gabarito_P2_Redes.md) e os guias "do zero".
 
 ## Índice geral
+
 | Aula | Tema | Slides | Conteúdo principal |
 |---|---|---|---|
 | **7** | Camada de Rede: Plano de Dados | 36 | funções da camada de rede, planos de dados e controle, roteador por dentro (portas, LPM, comutação), filas e escalonamento, datagrama IPv4, fragmentação, sub-redes, CIDR, máscaras, entrega local × remota |
@@ -372,6 +373,7 @@ Uma sub-rede é um agrupamento lógico de interfaces que partilham o mesmo prefi
 Como o equipamento descobre o endereço da rede a que um IP pertence? Ele utiliza a **máscara de sub-rede** executando uma operação lógica **AND bit-a-bit** com o endereço IP.
 
 **Exemplo prático: encontrando a sub-rede**
+
 | Campo | Decimal | Representação binária (32 bits) |
 |---|---|---|
 | Endereço IP | 200.23.16.14 | 11001000 00010111 00010000 00001110 |
@@ -652,6 +654,7 @@ Para distinguir as conexões de diferentes hosts que partilham o mesmo IP públi
 4. **Pacotes de entrada:** o roteador recebe a resposta, consulta a tabela pela porta (5001), identifica o solicitante original (10.0.0.1, 3345) e reescreve o pacote para entrega interna.
 
 **A tabela de tradução NAT**
+
 | Lado WAN (Internet) | Lado LAN (rede local) | Aplicação |
 |---|---|---|
 | 138.76.29.7, Porta 5001 | 10.0.0.1, Porta 3345 | Navegador do Host 1 |
@@ -962,6 +965,7 @@ O NAT foi criado como uma solução temporária para a escassez do IPv4. Com o I
 **NAT64: a exceção.** O único "NAT" comum no IPv6 é o NAT64, usado apenas para permitir que máquinas IPv6-only acessem servidores que ainda estão presos ao mundo IPv4.
 
 ## Slide 40/45 — Resumo Comparativo: IPv4 vs. IPv6
+
 | Característica | IPv4 | IPv6 |
 |---|---|---|
 | Tamanho do endereço | 32 bits (2³²) | 128 bits (2¹²⁸) |
@@ -1506,6 +1510,7 @@ Nesta unidade, percorremos o caminho desde a lógica matemática pura até a orq
 - **ICMP:** os olhos do administrador para diagnóstico de falhas.
 
 **Resumo comparativo**
+
 | Atributo | Tradicional | SDN |
 |---|---|---|
 | Controle | Distribuído | Centralizado |
@@ -1568,6 +1573,7 @@ Um datagrama pode ser transportado por diferentes protocolos de enlace em difere
 **Serviços variáveis:** assim como um avião oferece serviços diferentes de um ônibus, cada protocolo de enlace provê serviços específicos (ex.: transferência confiável ou não).
 
 **Mapeamento técnico**
+
 | Analogia | Técnico |
 |---|---|
 | Turista | Datagrama |
@@ -2055,6 +2061,7 @@ A escolha do protocolo MAC ideal depende do meio físico (com ou sem fio) e do p
 - Objetivo: equilibrar latência e eficiência.
 
 **Onde são usados?**
+
 | Protocolo | Tecnologia |
 |---|---|
 | CSMA/CD | Ethernet |
@@ -2140,6 +2147,7 @@ O protocolo **ARP (Address Resolution Protocol)** funciona como um tradutor, per
 - **Plug-and-play:** a tabela é construída de forma totalmente automática; o administrador não precisa configurar os mapeamentos manualmente.
 
 **Mapeamento em cache (exemplo) — tabela ARP em cache (Host A)**
+
 | Endereço IP | Endereço MAC | TTL |
 |---|---|---|
 | 192.168.1.2 | 4D:5E:6F | 20 min |
@@ -2284,6 +2292,7 @@ No paradigma de Redes Definidas por Software (SDN), a distinção rígida entre 
 **A visão SDN (caixa única):** o hardware torna-se um dispositivo programável comum (*white-box*). É o controlador SDN (via software) que define se a caixa atuará como switch, roteador ou firewall.
 
 **Abstração match-plus-action — tabela de fluxo OpenFlow (SDN)**
+
 | Regras de casamento (match) | Ações (action) |
 |---|---|
 | Camada 2: MAC Dst = X | Encaminhar porta 3 |

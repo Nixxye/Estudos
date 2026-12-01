@@ -83,6 +83,7 @@ As perguntas **abertas que se repetem** (HTTP, DNS, TCP, fluxo × congestionamen
 **Por que não um servidor único?** (1) ponto único de falha; (2) volume de consultas de bilhões de usuários; (3) distância (latência); (4) impossível manter bilhões de registros num só lugar. Solução: **banco distribuído e hierárquico**.
 
 **Os servidores:**
+
 | Nível | Papel |
 |---|---|
 | **Raiz** (13 identificadores A–M, cada um é uma rede *anycast* com >1600 instâncias) | sabe quem são os servidores TLD |
@@ -213,6 +214,7 @@ O IP não avisa nada, então o TCP **usa a perda como sinal**.
 - Restrição: **N ≤ metade do espaço de numeração** (§8.8).
 
 ### Comparação
+
 | | Bit alternante | GBN | SR |
 |---|---|---|---|
 | Janela (emissor / receptor) | 1 / 1 | N / 1 | N / N |
@@ -277,6 +279,7 @@ Com N = 1 no GBN: 1 pacote em voo, 1 timer, ACK cumulativo = ACK do único pacot
 > **Sobre o arquivo `provas2018.pdf`:** ele contém **1 página com as mesmas 13 questões** desta lista ("Questões de provas passadas", mesmo enunciado, mesma ordem). Ou seja, em 2018 o professor ainda usava esta lista como **material de revisão para a prova**. Isso mostra que estas 13 perguntas **continuaram valendo** e é a pista mais recente que temos de como a prova é montada. Não há questões novas: as respostas desta Parte C cobrem o arquivo de 2018 por inteiro.
 
 ### Mapa de recorrência: onde cada questão da lista já caiu em prova
+
 | Questão da lista (= 2018) | Tema | Apareceu em prova |
 |---|---|---|
 | Q1 | objetivo do protocolo de aplicação | só na lista |
@@ -465,6 +468,7 @@ Perguntas orais: responda em **2–3 min**, com estrutura (definição → mecan
 
 ### 6. (1,0) Figura 3.5 (servidor Web B; cliente C com portas 7532 e 26145; cliente A com porta 26145)
 **Raciocínio.** Na resposta, **troca** origem e destino do pedido: o servidor responde da sua porta 80 para a porta/IP do cliente que perguntou. As duas conexões com porta de cliente 26145 (C e A) são diferenciadas pelos IPs.
+
 | Segmento de volta | Porta origem | Porta destino | IP origem (datagrama) | IP destino (datagrama) |
 |---|---|---|---|---|
 | B → C (conexão 1) | 80 | 7532 | B | C |
@@ -518,6 +522,7 @@ Perguntas orais: responda em **2–3 min**, com estrutura (definição → mecan
 ### 1. (1,0) Listar **3** aplicações de Internet não proprietárias e os protocolos de camada de aplicação usados por elas
 **O que testa:** conhecer o par **aplicação → protocolo** e a ideia de protocolo **aberto** (RFC).
 **Resposta:**
+
 | Aplicação | Protocolo de camada de aplicação | Transporte |
 |---|---|---|
 | Web (navegação) | **HTTP** | TCP (porta 80/443) |
@@ -565,6 +570,7 @@ Exemplos: DNS, VoIP, streaming ao vivo, jogos, IoT, QUIC/HTTP‑3.
 
 ### 5. (2,0) B recebeu até o byte 126. A envia 2 segmentos de **70** e **50** bytes; 1º: **seq 127**, porta de origem **3022**, porta de destino **1234**
 **Raciocínio‑base** (idêntico à P15 Q8; só as portas mudam): `próximo seq = seq + tamanho`; `ACK = próximo byte esperado`; **portas invertidas** na volta.
+
 | Segmento | Seq | Bytes | Bytes cobertos | Próximo seq |
 |---|---|---|---|---|
 | 1 | 127 | 70 | 127 – 196 | **197** |
@@ -595,6 +601,7 @@ Exemplos: DNS, VoIP, streaming ao vivo, jogos, IoT, QUIC/HTTP‑3.
 **O que testa:** a pergunta mais repetida da disciplina (P13 Q10, PO14 Q6–Q8, P15 Q9, TT Q5, P15b Q6). Para valer 2 pontos, entregue: **tabela comparativa + fluxo + congestionamento com todas as fases**.
 
 **Tabela de diferenças**
+
 | | **Fluxo** | **Congestionamento** |
 |---|---|---|
 | Protege | o **receptor** (buffer) | a **rede** (roteadores) |
@@ -625,6 +632,7 @@ Exemplos: DNS, VoIP, streaming ao vivo, jogos, IoT, QUIC/HTTP‑3.
 **Estude:** Transporte_do_Zero §9.2.13 (E12) · Gabarito Tarefa TCP Q6.
 
 ### Comparação rápida P15 (1º sem.) × P15b (2º sem.)
+
 | | P15 (1º sem.) | **P15b (2º sem.)** |
 |---|---|---|
 | Aplicações e protocolos | Q1 (5 apps) | **Q1 (3 apps)** |
@@ -676,6 +684,7 @@ Mesmas cinco afirmações da Prova 2013 Q8. Resumo:
 
 ### Q4 — A envia 3 segmentos seq 1400, 1900, 2000. Quantos dados cada? Qual o ACK de cada?
 **Raciocínio.** O tamanho do segmento é a diferença entre o seq dele e o do próximo; o ACK é o seq do próximo byte esperado (o início do segmento seguinte) quando chegam em ordem.
+
 | Segmento | Seq | Bytes | ACK que o reconhece |
 |---|---|---|---|
 | 1 | 1400 | 1900 − 1400 = **500** | **1900** |
@@ -747,6 +756,7 @@ O lab usa o trace **`tcp-ethereal-trace-1`** (150 KB de *Alice no País das Mara
 **Estude:** Transporte_do_Zero §1–3, §7; Temas T4, T19, **T22**.
 
 ### Q2. Escolha entre TCP e UDP em protocolos **P2P** (V/F — 1 ponto)
+
 | # | Afirmação (resumo) | Gabarito | Justificativa |
 |---|---|---|---|
 | 1 | Em compartilhamento de arquivos (BitTorrent) o **TCP** é geralmente ideal para transferir blocos: confiável e ordenado, sem a aplicação implementar retransmissão | **V** | integridade dos arquivos; o BitTorrent usa TCP entre pares (A3 s.37) |
@@ -761,6 +771,7 @@ O lab usa o trace **`tcp-ethereal-trace-1`** (150 KB de *Alice no País das Mara
 **Estude:** Transporte_do_Zero §2; Temas T1, **T24**.
 
 ### Q4. **Multithreading** em servidores concorrentes (V/F — 1 ponto; nota 1)
+
 | # | Afirmação | Gabarito | Justificativa |
 |---|---|---|---|
 | 1 | Servidor TCP: uma thread principal espera conexões em `accept()` e, a cada conexão aceita, cria **uma thread de trabalho dedicada** àquele cliente | **V** | modelo clássico; cada `accept()` devolve um socket de conexão |
@@ -770,6 +781,7 @@ O lab usa o trace **`tcp-ethereal-trace-1`** (150 KB de *Alice no País das Mara
 **Estude:** Resumo §3.4; Transporte_do_Zero §2.5; Temas T5, **T25**.
 
 ### Q5. **Controle de congestionamento** do TCP (V/F — 1 ponto; nota **0,5** = 2 de 4 corretos)
+
 | # | Afirmação | Gabarito | Justificativa |
 |---|---|---|---|
 | 1 | Objetivo: evitar sobrecarga dos roteadores/rede, ajustando a taxa com base no **feedback implícito** (perda) | **V** | IP não avisa; TCP infere pela perda |
@@ -782,6 +794,7 @@ O lab usa o trace **`tcp-ethereal-trace-1`** (150 KB de *Alice no País das Mara
 **Estude:** Transporte_do_Zero §9.2; Temas T14, T20, **T29**.
 
 ### Q6. **Controle de fluxo** (V/F — 1 ponto; nota 1: V, V, F, V)
+
 | # | Afirmação | Gabarito | Justificativa |
 |---|---|---|---|
 | 1 | Objetivo: impedir que o transmissor envie mais rápido do que o receptor consegue processar, evitando **overflow do buffer de recepção** | **V** | definição |
@@ -800,6 +813,7 @@ Descarte: (a) e (c) dizem 32 (usam o maior valor); (d) acerta 22 mas atribui à 
 
 ### Q8. **Gráfico da `cwnd`** (TCP Reno), rodadas 0 a 26 (2 pontos; nota 1,5)
 **Como ler o gráfico (valores aproximados):**
+
 | Rodadas | O que acontece | `cwnd` |
 |---|---|---|
 | 1 a 6 | subida **exponencial** (1, 2, 4, 8, 16, 32) | **Slow Start**; ao chegar em 32 (= `ssthresh` inicial) muda de fase |
@@ -846,6 +860,7 @@ O erro do aluno foi dizer que "em slow start o `ssthresh` duplica e em CA sobe d
 
 ### J1. Associar **SPF, DKIM e DMARC** às suas explicações
 **Contexto (A3 s.17–18):** o SMTP original não verifica se quem envia está autorizado a falar em nome do domínio (**spoofing**). As defesas usam o **DNS** (registros **TXT**).
+
 | Mecanismo | O que é | Como funciona | O que protege |
 |---|---|---|---|
 | **SPF** (*Sender Policy Framework*) | **lista de IPs/servidores autorizados** a enviar e‑mail do domínio | registro TXT no DNS; o destino compara o **IP do remetente** com a lista | **origem** (evita spoofing direto) |
@@ -856,6 +871,7 @@ O erro do aluno foi dizer que "em slow start o `ssthresh` duplica e em CA sobe d
 
 ### J2. **Piggybacking** — V/F (enunciados exatos desconhecidos; abaixo os itens típicos e as respostas)
 **Definição:** **piggybacking** ("pegar carona") é enviar o **ACK dentro de um segmento de dados** que já seria enviado no sentido contrário, em vez de gastar um segmento separado só para o ACK. Exemplo do slide (Telnet): o usuário digita `C` (A→B, `Seq=42, ACK=79`); o servidor devolve o eco e confirma no mesmo segmento (`Seq=79, ACK=43, dado='C'`).
+
 | Afirmação | Gabarito | Por quê |
 |---|---|---|
 | Piggybacking é enviar o ACK **junto com dados** do sentido contrário | **V** | definição |
@@ -887,6 +903,7 @@ P2P:               D_p2p ≥ max{ F/u_s ,  F/d_min ,  N·F/(u_s + Σuᵢ) }
 **Por que escala no P2P:** cada cliente que baixa **também envia** (`uᵢ`) aos outros; a cada novo peer, **cresce a demanda, mas também a oferta** (Σuᵢ aumenta com N). No 3º termo, o numerador e o denominador crescem juntos → o tempo **estabiliza** (limitado por `F/d_min`).
 
 **Com números** (parâmetros do slide: `u_s = 30 Mbps`, `d_min = 2 Mbps`, `uᵢ = 0,3 Mbps`; **a prova dá os seus próprios valores**):
+
 | Arquivo | Cliente‑servidor (N = 1000) | P2P (N = 1000) |
 |---|---|---|
 | **F = 15 Gbit** (slide) | `1000·15e9/30e6 = 500 000 s` ≈ **138,8 h** (≈ 6 dias) | `max{500 s; 7500 s; 1000·15e9/330e6 = 45 454 s}` ≈ **12,6 h** |

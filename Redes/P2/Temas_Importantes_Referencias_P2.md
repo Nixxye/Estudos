@@ -164,6 +164,7 @@ Este arquivo cruza: (1) o que se repete nas **listas, tarefas e na prova de 2019
 ## 3. Destaques dos slides (caixas e frases sublinhadas)
 
 ### A7 — Plano de dados, IPv4, sub-redes
+
 | Slide | Destaque | Explicação |
 |---|---|---|
 | s.4–6 | **Encaminhamento (local, dados) × Roteamento (global, controle)** | forwarding = passar pelo cruzamento; routing = planejar a viagem |
@@ -186,6 +187,7 @@ Este arquivo cruza: (1) o que se repete nas **listas, tarefas e na prova de 2019
 | s.36 | **O Grande Quadro:** ler o IP, **LPM**, comutar antes que o próximo pacote chegue | |
 
 ### A8 — DHCP, NAT, IPv6
+
 | Slide | Destaque | Explicação |
 |---|---|---|
 | s.5 | DHCP: servidor **embutido no roteador Wi-Fi** | plug-and-play, mobilidade |
@@ -209,6 +211,7 @@ Este arquivo cruza: (1) o que se repete nas **listas, tarefas e na prova de 2019
 | s.40 | **Quadro IPv4 × IPv6** | |
 
 ### A9 — Plano de controle
+
 | Slide | Destaque | Explicação |
 |---|---|---|
 | s.5–6 | Controle **tradicional** (por roteador) × **SDN** (controlador) | |
@@ -229,6 +232,7 @@ Este arquivo cruza: (1) o que se repete nas **listas, tarefas e na prova de 2019
 | s.28 | **ICMP** (tipos 0/8, 3, 11) e **traceroute** por TTL | |
 
 ### A10 — Enlace e MAC
+
 | Slide | Destaque | Explicação |
 |---|---|---|
 | s.4–5 | **Hop-by-hop**; analogia Joinville → Versalhes | datagrama igual, protocolo muda |
@@ -248,6 +252,7 @@ Este arquivo cruza: (1) o que se repete nas **listas, tarefas e na prova de 2019
 | s.36 | **Dica para prova: com fio = CD; sem fio = CA** | |
 
 ### A11 — MAC, ARP, Ethernet, switch
+
 | Slide | Destaque | Explicação |
 |---|---|---|
 | s.3 | **MAC = CPF; IP = CEP** | MAC permanente, IP muda com a rede |

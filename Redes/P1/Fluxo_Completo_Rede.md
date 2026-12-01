@@ -232,6 +232,7 @@ d_nodal = d_proc + d_fila + d_trans + d_prop
 Rede de acesso (Wi‑Fi do campus) → roteador do campus → **ISP regional** (ex.: **RNP**, Tier‑2) → **Tier‑1** (peering entre eles) → ISP do destino → servidor. **IXP** = pontos de troca de tráfego. Redes de conteúdo (Google) fazem *bypass*. Com `traceroute` você vê os saltos (cada linha = 1 roteador; `* * *` = não respondeu).
 
 ### 5.4 O que pode dar errado no caminho (e quem corrige)
+
 | Problema | Quem percebe | Correção |
 |---|---|---|
 | Bit corrompido | CRC no enlace; **checksum TCP** no destino | descarte → o TCP retransmite |
@@ -325,6 +326,7 @@ Servidor                                                Notebook
 - `ACK` = próximo byte esperado (cumulativo); pode ir de carona (**piggybacking**) em dados do cliente, ou segmento só de ACK.
 
 ### 8.4 Se algo falha
+
 | Evento | Reação do TCP (servidor = remetente) |
 |---|---|
 | Segmento perdido, os seguintes chegam | notebook envia **ACK duplicado** do byte faltante; **3 dups ⇒ fast retransmit**; `ssthresh = cwnd/2`, `cwnd = ssthresh` (Reno) |
@@ -400,6 +402,7 @@ Entre as etapas 3 e 4 entra o **handshake TLS** (autenticação por certificado 
 # 5. Tabelas de consulta rápida
 
 ## 5.1 "Quem lê o quê" — o destino de cada cabeçalho
+
 | Cabeçalho | Quem **escreve** | Quem **lê** | Roteadores leem? |
 |---|---|---|---|
 | Mensagem HTTP/DNS/SMTP | aplicação do remetente | aplicação do destinatário | **Não** |
@@ -408,6 +411,7 @@ Entre as etapas 3 e 4 entra o **handshake TLS** (autenticação por certificado 
 | Enlace (MAC, CRC) | enlace de cada salto | enlace do salto seguinte | Só no enlace local |
 
 ## 5.2 "Quem decide o quê" — onde está a inteligência
+
 | Decisão | Quem decide | Camada |
 |---|---|---|
 | Qual servidor/URL buscar | navegador | Aplicação |
@@ -419,6 +423,7 @@ Entre as etapas 3 e 4 entra o **handshake TLS** (autenticação por certificado 
 | Quem entrega no meio físico | enlace/física | Enlace |
 
 ## 5.3 Particularidades por etapa (cola de uma linha)
+
 | Etapa | O que não pode esquecer |
 |---|---|
 | DNS | recursiva host→local, iterativa local→hierarquia; UDP/53; cache+TTL |

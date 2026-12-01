@@ -38,6 +38,7 @@ Cada questão tem: **o que testa · raciocínio · resposta para escrever na pro
 3. **IP origem/destino** = os dos hosts originais.
 
 **Exemplo: A → E por um roteador R1** (A na LAN esquerda; E na LAN direita)
+
 | Trecho | MAC origem | MAC destino | IP origem | IP destino |
 |---|---|---|---|---|
 | A → R1 (quadro que chega à interface **esquerda** de R1) | MAC de **A** | MAC da **interface esquerda de R1** | A | E |
@@ -80,6 +81,7 @@ Cada questão tem: **o que testa · raciocínio · resposta para escrever na pro
 
 ## A5. "Um dia na vida" — todos os protocolos em ordem *(Resumo §10; Fluxo_Completo_P2)* 🔥🔥
 Aluno novo, sem IP, ARP vazio, IP do servidor desconhecido:
+
 | # | Protocolo | Camada | O que faz |
 |---|---|---|---|
 | 1 | **DHCP** (sobre **UDP 68→67**, IP broadcast, **Ethernet broadcast**) | aplicação (sobre transporte, rede, enlace) | obtém **IP, máscara, gateway, DNS** |
@@ -92,6 +94,7 @@ Em todos os saltos: **Ethernet/802.11** (enlace) e **switch** com aprendizagem d
 **Desenho:** ver §Q7 da Parte G.
 
 ## A6. Estado de enlace × vetor de distâncias *(Resumo §7.2; Roteamento_do_Zero)* 🔥🔥
+
 | | **LS (estado de enlace)** | **DV (vetor de distâncias)** |
 |---|---|---|
 | Visão | **global** (topologia completa e custos) | **local** (só vizinhos) |
@@ -115,6 +118,7 @@ Logo: **OSPF/RIP** (intra, desempenho) × **BGP** (inter, políticas; vetor de c
 (1) **Endereçamento hierárquico e agregação** (CIDR); (2) **roteamento hierárquico** (AS: intra × inter; OSPF com áreas); (3) **hierarquia de ISPs** (Tier-1/2/3, IXPs); (4) **DNS hierárquico** e **camadas**; + NAT/DHCP/IPv6. Resultado: **tabelas pequenas, administração distribuída, escalabilidade e autonomia**.
 
 ## A9. Hub × Switch × Roteador *(Resumo §9.4)* 🔥🔥
+
 | | Hub | Switch | Roteador |
 |---|---|---|---|
 | Camada | 1 | 2 | 3 |
@@ -157,6 +161,7 @@ Ao receber um quadro: (1) **aprende** `MAC origem → porta de entrada`; (2) con
 - Broadcast: **214.97.255.255** · hosts úteis: **510**.
 
 ### 4. Endereço IP — V/F (justifique as falsas)
+
 | Afirmação | Gab. | Justificativa |
 |---|---|---|
 | O IP **192.168.0.1** deve ser registrado para ser utilizado | **F** | É **endereço privado** (192.168.0.0/16): pode ser usado livremente em redes locais **sem registro**; só não é roteável na Internet (precisa de NAT). |
@@ -172,6 +177,7 @@ Ao receber um quadro: (1) **aprende** `MAC origem → porta de entrada`; (2) con
 - **Interface LAN do roteador (gateway):** **192.168.1.4**
 - **Interface WAN do roteador:** **24.34.112.235** (dada pelo ISP)
 **b) Seis entradas da tabela NAT** (cada host com 2 conexões TCP para **128.119.40.86:80**; as portas de origem dos hosts são escolhidas por eles, p.ex. 3345 e 3346; o NAT atribui portas **externas únicas**):
+
 | Lado WAN (IP público, porta) | Lado LAN (IP privado, porta) |
 |---|---|
 | 24.34.112.235, **5001** | 192.168.1.1, 3345 |
@@ -193,6 +199,7 @@ O destino (128.119.40.86, 80) é o mesmo para todas; **a porta externa é que id
 - Preciso de **2ˢ ≥ 96** sub-redes ⇒ s = **7** (2⁷ = 128). O bloco /20 tem 12 bits de host ⇒ empresto 7 ⇒ **/27** (20 + 7).
 - Cada /27 tem 2⁵ = 32 endereços ⇒ **30 máquinas por rede** (32 − 2).
 **Divisão hierárquica** (7 bits = 2 [cidade] + 2 [andar] + 3 [rede]):
+
 | Nível | Máscara | Blocos |
 |---|---|---|
 | **Cidade** (4) | /22 (1024 end.) | 200.154.128.0/22 · 200.154.132.0/22 · 200.154.136.0/22 · 200.154.140.0/22 |
@@ -209,6 +216,7 @@ O destino (128.119.40.86, 80) é o mesmo para todas; **a porta externa é que id
 - **LAN de 23 PCs** (+ roteador = 24) ⇒ 2⁵ − 2 = 30 ≥ 24 ⇒ **/27 (32 endereços)**.
 - Sobram 128 − 64 − 32 = **32 endereços** para os enlaces entre roteadores.
 **Proposta de alocação (sem sobreposição):**
+
 | Rede | Bloco | Faixa de hosts | Uso |
 |---|---|---|---|
 | LAN de 44 PCs | **200.10.128.0/26** | .1 – .62 (broadcast .63) | PCs: .2–.45 · gateway (roteador 1): **200.10.128.1** |
@@ -239,6 +247,7 @@ O destino (128.119.40.86, 80) é o mesmo para todas; **a porta externa é que id
 ### 1. PING de PC0 para PC3 com **tabelas ARP vazias** (Switch0 — Router0 — Switch1)
 **Topologia:** PC0, PC1 e Server0 ligados ao **Switch0**, que se liga ao **Router0 (interface esquerda)**; o **Router0 (interface direita)** liga ao **Switch1**, que se liga ao **PC3**. Há **duas sub-redes** (esquerda e direita). PC0 e PC3 estão em sub-redes diferentes.
 **Sequência de pacotes (8 passos, 2 trocas ARP):**
+
 | # | Quadro / pacote | Eth. origem → destino | IP origem → destino |
 |---|---|---|---|
 | 1 | **ARP Request** (broadcast) "quem tem o IP do gateway (Router0-esq)?" | MAC PC0 → **FF:FF:FF:FF:FF:FF** | (ARP não tem cabeçalho IP) |
@@ -279,6 +288,7 @@ Quadro entregue à interface esquerda de R1: **IP origem 111.111.111.112**, **IP
 **Grafo (da figura):** u–v **1** · u–w **5** · u–x **9** · v–w **2** · v–x **4** · w–x **6** · w–y **7** · w–z **5** · x–y **3** · y–z **1**.
 
 **Tabela do algoritmo** (a cada passo, `D(destino), predecessor`; **negrito** = o nó de **menor D entre os que estão fora de N′**, que **entra em N′ na linha seguinte**, como nos slides):
+
 | Passo | N′ | D(v),p | D(w),p | D(x),p | D(y),p | D(z),p |
 |---|---|---|---|---|---|---|
 | 0 | u | **1, u** | 5, u | 9, u | ∞ | ∞ |
@@ -295,6 +305,7 @@ Quadro entregue à interface esquerda de R1: **IP origem 111.111.111.112**, **IP
 - **Passo 4 (escolhe y=8; empata com z=8):** z: min(8, 8+1=9) = **8 (via w)**.
 - **Passo 5 (z=8):** fim.
 **Caminhos mínimos de u:**
+
 | Destino | Custo | Caminho |
 |---|---|---|
 | v | **1** | u → v |
@@ -343,6 +354,7 @@ Quadro entregue à interface esquerda de R1: **IP origem 111.111.111.112**, **IP
 
 ### Q4. (1,0) Roteador com 3 sub-redes (todas com prefixo 223.1.17.0/24): 60, 90 e 12 interfaces
 **Raciocínio (VLSM):**
+
 | Sub-rede | Interfaces | Bits de host | Máscara | Hosts úteis |
 |---|---|---|---|---|
 | 2 | 90 | 7 (2⁷−2 = 126) | **/25** | 126 |
@@ -371,6 +383,7 @@ Alocar **do maior para o menor** (sem sobrepor), dentro de 223.1.17.0/24 (.0–.
 ### Q7. (1,0) "Um dia na vida": aluno acessa o site do Google (sem IP, ARP vazio, IP do servidor desconhecido). Liste **todos os protocolos na ordem** e **desenhe**
 **Gabarito do professor (resumo):** (1) **DHCP** para obter IP, gateway e DNS (encapsulado em **UDP → IP → Ethernet 802.3**; **broadcast** FF:FF…; o servidor DHCP no roteador responde com **DHCP ACK** contendo IP do cliente, **gateway**, **nome e IP do DNS**; o switch **aprende**). (2) **DNS** para o IP do `www.google.com`: consulta em **UDP → IP → Ethernet**; para enviar ao roteador, é preciso o **MAC** do roteador ⇒ **ARP** (request broadcast; reply com o MAC da interface). (3) Consulta DNS encaminhada ao roteador, roteada entre redes (**RIP, OSPF, IS-IS e/ou BGP**) até o **servidor DNS**, que responde com o IP. (4) **TCP**: SYN, SYN+ACK, ACK (roteado entre domínios). (5) **HTTP** request no socket TCP; **HTTP reply** com a página, roteada de volta.
 **Resposta completa e organizada (com a sequência e os endereços):**
+
 | # | Protocolo | Camadas envolvidas | Endereços principais |
 |---|---|---|---|
 | 1 | **DHCP Discover/Offer/Request/ACK** | App DHCP → **UDP 68→67** → IP **0.0.0.0→255.255.255.255** → Ethernet **MAC dst FF:FF:FF:FF:FF:FF** | resultado: **IP do host, máscara, gateway, DNS** |

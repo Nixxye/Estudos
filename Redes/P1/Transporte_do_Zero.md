@@ -31,6 +31,7 @@ Dois programas (processos) em computadores distantes querem conversar. Entre ele
 - **demorar** muito (atraso variável).
 
 ## 1.2 O que a camada de transporte adiciona
+
 | Camada | Responsabilidade | "Escopo" |
 |---|---|---|
 | **Rede (IP)** | levar o pacote **do host A ao host B** (best effort) | host‑a‑host |
@@ -62,6 +63,7 @@ Todo segmento (UDP ou TCP) começa com **porta de origem** e **porta de destino*
 - **Demultiplexação (receptor):** olha as portas (e IPs) e entrega ao socket certo.
 
 ## 2.4 Demux UDP × TCP
+
 | | UDP | TCP |
 |---|---|---|
 | Socket identificado por | **(IP destino, porta destino)** | **quádrupla** (IP origem, porta origem, IP destino, porta destino) |
@@ -203,6 +205,7 @@ Nunca recebe "dois pacotes à frente". Com **dois números alternados (0,1,0,1,�
 Ele guarda **qual `seq` espera** (dois estados: *Esperar 0* e *Esperar 1*).
 
 **Regra do receptor 2.1 (estado "Esperar `s`"):**
+
 | Chega... | O receptor... | Novo estado |
 |---|---|---|
 | **Pacote íntegro com `seq = s`** (o esperado) | **entrega** à aplicação; envia **ACK** | passa a esperar `1−s` |
@@ -221,6 +224,7 @@ Em vez de ACK **e** NAK, usa‑se só **ACK**, mas agora o ACK **diz qual pacote
 
 ### 5.4.2 Como o remetente interpreta (esta é a chave!)
 Se o remetente acabou de enviar o pacote com `seq = s`, ele espera `ACK(s)`:
+
 | O que chega | Interpretação |
 |---|---|
 | **`ACK(s)`** íntegro (número **igual** ao `seq` que enviei) | **Confirmação!** o pacote `s` foi recebido → próximo dado |
@@ -245,6 +249,7 @@ ACK :  [ ack (1 bit: 0 ou 1) | checksum ]          ← o 'ack' é o seq do pacot
 - `ack` do ACK = **cópia do `seq`** do pacote que o receptor acabou de **receber bem** (**não** é "o próximo esperado" — veja a comparação com o TCP em §5.5.9).
 
 ### 5.5.3 Remetente — a máquina de 4 estados
+
 | Estado | Evento | Ação | Próximo estado |
 |---|---|---|---|
 | **Esperar chamada 0** | `rdt_send(dado)` | monta `DATA(seq=0)`, envia, **liga timer** | Esperar ACK 0 |
@@ -264,6 +269,7 @@ ACK :  [ ack (1 bit: 0 ou 1) | checksum ]          ← o 'ack' é o seq do pacot
 
 ### 5.5.4 Receptor — a máquina de 2 estados
 Estado = **qual `seq` espera** (`s`). Regra (idêntica ao 2.2):
+
 | Chega... | Ação | Estado |
 |---|---|---|
 | **Pacote íntegro com `seq = s`** | **entrega** dado à aplicação; envia **`ACK(s)`** | → `1−s` |
@@ -274,6 +280,7 @@ Estado = **qual `seq` espera** (`s`). Regra (idêntica ao 2.2):
 Ele compara o **`seq` do pacote recebido** com o **`seq` que espera**: se for **diferente do esperado e íntegro**, é uma cópia do **pacote que ele já entregou** → descarta (não entrega duas vezes) mas **responde com o ACK desse pacote** para que o remetente (que não recebeu o ACK anterior) possa avançar.
 
 ### 5.5.6 Como o remetente identifica um **ACK** (resumo prático)
+
 | Remetente está em... | `ACK(0)` íntegro | `ACK(1)` íntegro | ACK corrompido | Timeout |
 |---|---|---|---|---|
 | **Esperar ACK 0** (acabou de enviar seq 0) | ✔ **confirmado** → manda o próximo (seq 1) | ✘ **ignora** (ACK velho, do pacote anterior) | ✘ ignora | **reenvia** seq 0 |
@@ -285,6 +292,7 @@ Ele compara o **`seq` do pacote recebido** com o **`seq` que espera**: se for **
 Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = receptor (e o `seq` que espera).
 
 **① Sem perda**
+
 | t | Evento | Estado Rem. | Rec. espera | Na rede |
 |---|---|---|---|---|
 | 0 | app dá dado "A" | Esperar chamada 0 → **Esperar ACK 0** (timer ligado) | 0 | `DATA(0,"A")` → |
@@ -295,6 +303,7 @@ Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = rece
 | 5 | Rem.: ACK(1) = pendente (1) → para o timer | → Esperar chamada 0 | 0 | |
 
 **② Pacote DATA perdido**
+
 | t | Evento | Estado Rem. | Rec. espera | Na rede |
 |---|---|---|---|---|
 | 0 | Rem. envia `DATA(0,"A")` (timer on) | Esperar ACK 0 | 0 | `DATA(0)` → **X (perdido)** |
@@ -304,6 +313,7 @@ Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = rece
 | 4 | Rem.: ACK(0) correto → para timer | → Esperar chamada 1 | 1 | |
 
 **③ ACK perdido** (o dado **chegou**, o receptor já avançou)
+
 | t | Evento | Estado Rem. | Rec. espera | Na rede |
 |---|---|---|---|---|
 | 0 | Rem. envia `DATA(0,"A")` | Esperar ACK 0 | 0 | → |
@@ -314,6 +324,7 @@ Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = rece
 **O seq impediu a aplicação de receber "A" duas vezes.**
 
 **④ DATA corrompido** (o checksum falha no receptor)
+
 | t | Evento | Rec. espera | Na rede |
 |---|---|---|---|
 | 0 | Rem. envia `DATA(0,"A")`; chega com bits trocados | 0 | |
@@ -324,6 +335,7 @@ Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = rece
 *(No início da comunicação, o "último bom" pode ser tratado como `ACK(1)` por convenção.)*
 
 **⑤ ACK corrompido**
+
 | t | Evento | Estado Rem. |
 |---|---|---|
 | 0 | `DATA(0)` entregue; Rec. envia `ACK(0)`, que chega **corrompido** | Esperar ACK 0 |
@@ -333,6 +345,7 @@ Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = rece
 | 4 | Rem.: ACK(0) correto → avança | → Esperar chamada 1 |
 
 **⑥ Timeout prematuro** (o timer foi curto demais; nada se perdeu, só demorou)
+
 | t | Evento | Estado Rem. | Rec. espera |
 |---|---|---|---|
 | 0 | Rem. envia `DATA(0)` | Esperar ACK 0 | 0 |
@@ -345,6 +358,7 @@ Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = rece
 **Resultado:** correto, mas **gastou banda** com retransmissão e ACK desnecessários. É o custo de um timer curto.
 
 ### 5.5.8 O que acontece se tirarmos cada mecanismo (para fixar o porquê)
+
 | Sem... | Falha |
 |---|---|
 | **checksum** | dado corrompido seria entregue |
@@ -354,6 +368,7 @@ Convenção de cada linha: `t` = instante; **Rem.** = remetente; **Rec.** = rece
 | **timer** | cenários ② e ③ travam para sempre (perda não gera nenhum evento) |
 
 ### 5.5.9 Comparação: número no ACK do bit alternante × número no ACK do TCP
+
 | | **Bit alternante** | **TCP** |
 |---|---|---|
 | O que o `ack` contém | o **`seq` do pacote confirmado** (do último bom) | o **próximo byte esperado** |
@@ -431,6 +446,7 @@ O remetente tem uma **janela de tamanho N**: o número máximo de pacotes que po
 - A janela **desliza** para a direita quando chegam ACKs que confirmam o pacote `base`. Cada deslize "libera" números novos (os que estavam em "não autorizados" passam a "autorizados").
 
 ### 6.1.2 O que o ACK significa muda tudo
+
 | | GBN | SR |
 |---|---|---|
 | `ACK(n)` quer dizer | "**todos até n** chegaram em ordem" (**cumulativo**) | "o pacote **n** chegou" (**individual**) |
@@ -506,6 +522,7 @@ N = 4; pkt0..pkt3 chegam; ACK0..ACK3 se perdem. **Timeout** → o remetente reen
 O timer estoura antes de os ACKs chegarem → o remetente reenvia a janela inteira desnecessariamente; o receptor descarta as cópias e re‑ACKa; **correto, mas gasta banda**.
 
 ### 6.2.8 Resumo do GBN
+
 | ✔ Vantagens | ✘ Desvantagens |
 |---|---|
 | Receptor **simplíssimo** (sem buffer, 1 variável) | **Desperdício**: reenvia pacotes que já chegaram |
@@ -567,6 +584,7 @@ N = 4; pkt0..pkt3 chegam. **ACK1 se perde**; ACK0, ACK2, ACK3 chegam.
 Receptor: pkt0 → ACK0 (entrega); pkt2 → guarda, ACK2; (pkt1 e pkt3 perdidos). Remetente: marca 0 e 2; base = 1. **Dois timers independentes** estouram (pkt1 e pkt3) → **dois reenvios** (só eles). Receptor: pkt1 → entrega 1 e 2 (guardado) → `rcv_base=3`; pkt3 → entrega 3 (e os seguintes que já estiverem guardados). Retransmissões: **2** (o mínimo possível).
 
 ### 6.3.6 Resumo do SR
+
 | ✔ Vantagens | ✘ Desvantagens |
 |---|---|
 | **Mínimo de retransmissões** | Receptor com **buffer** e lógica de janela |
@@ -697,6 +715,7 @@ Tamanho do segmento                 = Seq_seguinte − Seq_atual
 Um segmento pode levar **dados e ACK ao mesmo tempo** (*piggybacking* — "carona"): ex. Telnet: o usuário digita `C` (A→B: Seq=42, ACK=79); o servidor devolve eco e confirma no mesmo segmento (Seq=79, ACK=43, dado='C'). Se o receptor **não tem dados** para mandar, manda um **segmento só de ACK** (sem payload).
 
 ## 7.4 Quando o receptor envia ACK (regras RFC 1122/2581)
+
 | Evento no receptor | Ação |
 |---|---|
 | Segmento **em ordem**, tudo anterior já confirmado | **ACK atrasado**: espera até **500 ms** pelo próximo; se não vier, envia ACK |
@@ -986,6 +1005,7 @@ fase:  └── SS (exponencial) ──┘ └──── CA (+1/RTT) ──�
 4. **Evita o colapso por congestionamento** (os 3 "custos" do slide A6: retransmissões adicionais, cópias desnecessárias e capacidade desperdiçada nos saltos anteriores).
 
 **Justiça (fairness) com números:** duas conexões dividindo um enlace de capacidade 12. Começam **desiguais** (A=8, B=2).
+
 | Passo | A | B | Soma | Evento |
 |---|---|---|---|---|
 | 1 | 8 | 2 | 10 | ok |
@@ -1013,6 +1033,7 @@ Quem for menor **manda**. (O mesmo ACK traz a informação para as duas janelas:
 - *(além dos slides)* Conexões com RTT longo crescem mais devagar (+1 por RTT) e acabam com **menos** banda que as de RTT curto — por isso o **CUBIC** (A6 s.19–21), que depende do **tempo** desde a última perda e não do RTT, é mais justo; o **BBR** não usa perda, estima banda e RTT mínimo (BDP).
 
 ### 9.2.12 Tahoe × Reno (e o que vem depois)
+
 | | **Tahoe** | **Reno** |
 |---|---|---|
 | Timeout | `cwnd=1`, SS | `cwnd=1`, SS |
@@ -1079,6 +1100,7 @@ O gráfico mostra a `cwnd` (eixo vertical, em segmentos) a cada **rodada de tran
 5. **Nova perda por 3 ACKs duplicados com `cwnd = X`:** `ssthresh = X/2` e `cwnd = X/2` (slides; no livro, `X/2 + 3`); segue em **CA**. **Nova perda por timeout:** `ssthresh = X/2`, `cwnd = 1`, **slow start**.
 
 **Exemplo completo (PR1 Q8; valores aproximados):**
+
 | Rodadas | Observação | Conclusão |
 |---|---|---|
 | 1 → 6 | 1, 2, 4, 8, 16, **32** | **Slow Start**; `ssthresh` inicial = 32 |
@@ -1096,6 +1118,7 @@ O gráfico mostra a `cwnd` (eixo vertical, em segmentos) a cada **rodada de tran
 **Treino:** (1) cwnd 1→…→16 e cai a 8: tipo de perda? (**3 dups**; `ssthresh = 8`.) (2) cwnd 20 cai a 1: tipo? (**timeout**; `ssthresh = 10`.) (3) após o item 2, até onde a `cwnd` cresce exponencialmente? (**até 10**, depois linear.)
 
 ## 9.3 Fluxo × congestionamento (a pergunta de todas as provas)
+
 | | Fluxo | Congestionamento |
 |---|---|---|
 | Protege | o **receptor** (buffer) | a **rede** (roteadores) |

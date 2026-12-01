@@ -31,6 +31,7 @@ As 3 provas antigas repetem as mesmas perguntas: **IP+porta, TCP vs UDP, sockets
 - Padronização: **IETF (RFCs)** — camadas altas (RFC 791 IP, 793 TCP, 9110 HTTP); **IEEE** — enlace/física (802.3 Ethernet, 802.11 Wi-Fi).
 
 ## 1.2 Comutação
+
 | | Circuitos (FDM/TDM) | Pacotes |
 |---|---|---|
 | Recurso | reservado fim-a-fim (call setup) | sob demanda, **multiplexação estatística** |
@@ -73,6 +74,7 @@ Malware/botnets, **DoS/DDoS**, **packet sniffing**, **IP spoofing**. HTTP em tex
 # 2. Camada de Aplicação (A2)
 
 ## 2.1 Arquiteturas 🔥
+
 | | Cliente-Servidor | P2P |
 |---|---|---|
 | Servidor | sempre ligado, IP fixo, data center | não há servidor central |
@@ -115,6 +117,7 @@ Malware/botnets, **DoS/DDoS**, **packet sniffing**, **IP spoofing**. HTTP em tex
 - Página = arquivo base HTML + objetos referenciados (cada um com URL `esquema://host/caminho`).
 
 ### Conexões
+
 | Versão | Conexão | Comportamento |
 |---|---|---|
 | HTTP/1.0 (1996) | **não persistente** | 1 objeto por conexão TCP: **2 RTT + T_trans por objeto** |
@@ -187,6 +190,7 @@ Connection: keep-alive\r\n           Content-Length: 2652\r\n
 - **Cache + TTL:** mapeamentos guardados até o TTL expirar; evita consultar raiz/TLD. Risco: *DNS poisoning*.
 
 **Registros (Name, Value, Type, TTL):**
+
 | Type | Name | Value |
 |---|---|---|
 | **A** | hostname | IPv4 |
@@ -325,6 +329,7 @@ Cabeçalho mínimo **20 B** (HeadLen em palavras de 32 bits: 5 → 20 B). Flags:
 - **Tamanho de segmento** = diferença entre seq consecutivos (seq 90 → 110 ⇒ 20 bytes).
 
 ### Geração de ACK (RFC 1122/2581)
+
 | Evento no receptor | Ação |
 |---|---|
 | Em ordem, tudo anterior confirmado | **ACK atrasado**: espera até 500 ms pelo próximo |
@@ -390,12 +395,14 @@ Remetente garante:  LastByteSent − LastByteAcked ≤ rwnd
 - Gráfico em **dente de serra**. Taxa ≈ `cwnd / RTT` bytes/s.
 
 ## 6.3 Fases do TCP (Reno) 🔥🔥
+
 | Fase | Condição | Crescimento |
 |---|---|---|
 | **Slow Start (partida lenta)** | `cwnd < ssthresh`; começa com `cwnd = 1 MSS` | **+1 MSS por ACK ⇒ dobra a cada RTT** (1, 2, 4, 8…, exponencial) |
 | **Congestion Avoidance (prevenção)** | `cwnd ≥ ssthresh` | **+1 MSS por RTT** (≈ `MSS·MSS/cwnd` por ACK), linear |
 
 **Reação a perdas:**
+
 | Evento | ssthresh | cwnd | Fase seguinte |
 |---|---|---|---|
 | **Timeout** (congestionamento severo) | `cwnd/2` | **1 MSS** | Slow Start |
@@ -429,6 +436,7 @@ AIMD converge para **partilha igual** entre conexões que dividem um gargalo (zi
 # 7. Mini-comparativos (para revisar na véspera)
 
 ### TCP × UDP
+
 | | TCP | UDP |
 |---|---|---|
 | Conexão | handshake 3 vias | nenhuma |
@@ -439,6 +447,7 @@ AIMD converge para **partilha igual** entre conexões que dividem um gargalo (zi
 | Usos | Web, e-mail, FTP, SSH | DNS, VoIP, streaming, jogos, QUIC |
 
 ### Controle de fluxo × congestionamento
+
 | | **Fluxo** | **Congestionamento** |
 |---|---|---|
 | Protege | o **receptor** (buffer) | a **rede** (roteadores) |
@@ -534,6 +543,7 @@ Truque: no SS o crescimento é "dobra, mas pare no ssthresh"; depois +1 por RTT.
 `RcvBuffer = 4000 B`. A aplicação ainda não leu 1000 B → `rwnd = 3000`. Se A já tem 2000 B em voo (enviados, sem ACK), pode mandar mais **1000 B** (`LastByteSent − LastByteAcked ≤ rwnd`). Se a app só lê 50 Mbps e o link entrega 100 Mbps, o buffer enche → rwnd → 0 → A manda sondas de 1 byte e, em regime, sua taxa útil cai para ~50 Mbps.
 
 ## 8.6 Tempo de carregamento HTTP — HTML + 10 imagens (RTT dado, T_trans desprezível)
+
 | Modo | Contas | Total |
 |---|---|---|
 | Não persistente, sequencial | 11 objetos × (1 RTT TCP + 1 RTT req/resp) | **22 RTT** |

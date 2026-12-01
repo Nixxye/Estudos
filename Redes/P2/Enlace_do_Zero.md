@@ -139,6 +139,7 @@ Em rádio, **a potência do próprio transmissor "ensurdece" o receptor local** 
 # 7. Endereço MAC e ARP
 
 ## 7.1 MAC × IP
+
 | | IP | MAC |
 |---|---|---|
 | Camada | 3 | 2 |
@@ -201,6 +202,7 @@ Tabela MAC `MAC → porta` (com **timer de validade**), construída **passivamen
    - **desconhecido (miss)** ou **broadcast:** **inunda (flooding)**: todas as portas **exceto a de chegada**.
 
 **Exemplo (switch de 4 portas; A na 1, B na 2, C na 3, D na 4; tabela inicial vazia):**
+
 | # | Evento | O switch aprende | Encaminha para | Tabela depois |
 |---|---|---|---|---|
 | 1 | A → B (B desconhecido) | A = porta 1 | **inunda**: 2, 3, 4 | A:1 |
@@ -211,6 +213,7 @@ Tabela MAC `MAC → porta` (com **timer de validade**), construída **passivamen
 **Do ARP:** A pergunta por B em broadcast (inunda); B responde em unicast (só a A). Com a tabela vazia, o 1º broadcast **sempre inunda**.
 
 ## 9.3 Switch × Roteador
+
 | | **Switch (L2)** | **Roteador (L3)** |
 |---|---|---|
 | Decide por | **MAC** | **IP** |
@@ -268,6 +271,7 @@ O switch de destino **lê o ID, remove a tag** e entrega o quadro limpo. **Hosts
 4. **No roteador:** sai por **outra interface**: **MAC src = MAC dessa interface de saída**; **MAC dst = MAC do próximo salto** (host destino ou próximo roteador).
 
 **Exemplo (figura da Tarefa ARP):** B (111.111.111.112) → C (222.222.222.221), roteador R1.
+
 | Quadro | MAC src | MAC dst | IP src | IP dst |
 |---|---|---|---|---|
 | B → R1 | MAC de B | **MAC da interface esquerda de R1** | 111.111.111.112 | 222.222.222.221 |

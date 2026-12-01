@@ -65,6 +65,7 @@ Marque ✔ nas fontes onde o tema aparece. **Quanto mais ✔ nas provas, mais ce
 Ou seja, **todas as perguntas desta prova já estavam nas listas e provas anteriores** — reforça que estudar os temas T3, T4, T9/T18, T11, T12, T13, T14 e T21 cobre praticamente tudo.
 
 ### Placar das provas recentes (PR1 e PR2)
+
 | Tema | PR1 (fotos) | PR2 (relato/manuscrito) |
 |---|---|---|
 | T22 Características TCP × UDP (classificar 0/1) | **Q1** (10 itens) | — |
@@ -596,6 +597,7 @@ Cada item abaixo é uma caixa ou frase de destaque dos slides. Para cada um voc�
 ---
 
 ## 4. Itens do Wireshark Lab que "viram" pergunta de prova
+
 | Questão do lab | Reaparece como | Onde estudar |
 |---|---|---|
 | Q1–Q3 (IP e porta de cliente/servidor) | T1/T6 | A2 s.10; A4 s.8–10 |

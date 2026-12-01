@@ -23,6 +23,7 @@
 # 1. Camada de rede (A7)
 
 ## 1.1 Duas funções-chave 🔥
+
 | | **Encaminhamento (forwarding)** | **Roteamento (routing)** |
 |---|---|---|
 | O que é | levar o pacote da **interface de entrada** à **de saída** certa | calcular a **rota fim-a-fim** |
@@ -137,6 +138,7 @@ Pacote para **200.23.24.5**: casa com `/24` (interface 1) e `/21` (interface 2) 
 4. **Entrada:** o NAT consulta a tabela **pela porta** e reescreve destino para `(IP privado, porta original)`.
 
 **Exemplo (slide):** NAT 138.76.29.7, LAN 10.0.0.0/24 (roteador LAN 10.0.0.4), servidor 128.119.40.186:80.
+
 | Passo | Segmento |
 |---|---|
 | 1. Host 10.0.0.1 envia | S = 10.0.0.1, **3345** → D = 128.119.40.186, 80 |
@@ -168,6 +170,7 @@ Pacote para **200.23.24.5**: casa com `/24` (interface 1) e `/21` (interface 2) 
 A rede vira um **grafo G = (N, E)**: nós = roteadores; arestas = enlaces com **custo** `c(x,y)` (inverso da banda, congestionamento ou 1 por salto). **Custo do caminho = soma dos custos dos enlaces.** O roteamento é um problema de **caminho de custo mínimo**.
 
 ## 7.2 Classificação 🔥🔥
+
 | | **Estado de enlace (LS)** | **Vetor de distâncias (DV)** |
 |---|---|---|
 | Informação | **global**: todos têm a topologia e os custos | **local/descentralizada**: só os vizinhos |
@@ -256,6 +259,7 @@ Enlace **ponto-a-ponto** (sem colisão) × **broadcast/compartilhado** (colisão
 # 9. Endereço MAC, ARP, Ethernet e switch (A11) 🔥🔥
 
 ## 9.1 MAC e IP
+
 | | **IP** | **MAC** |
 |---|---|---|
 | Camada | 3 (rede) | 2 (enlace) |
@@ -281,6 +285,7 @@ Enlace **ponto-a-ponto** (sem colisão) × **broadcast/compartilhado** (colisão
 - **Preâmbulo** (101010… sincroniza relógios). **Tipo:** protocolo superior (IPv4, ARP). **Dados:** máx. **MTU 1500**; **< 46 B ⇒ padding**. **CRC:** detecta erro; quadro corrompido é **descartado silenciosamente**. Ethernet é **sem conexão** e **não confirma** (sem ACK no enlace).
 
 ## 9.4 Hub × Switch × Roteador 🔥🔥
+
 | | **Hub** | **Switch (comutador)** | **Roteador** |
 |---|---|---|---|
 | Camada | **1 (física)** | **2 (enlace)** | **3 (rede)** |

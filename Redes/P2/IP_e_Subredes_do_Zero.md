@@ -37,6 +37,7 @@ peso: 128   64   32   16    8    4    2    1
 Exemplos: `192 = 128+64 = 1100 0000` · `134 = 128+4+2 = 1000 0110` · `254 = 1111 1110` · `13 = 8+4+1 = 0000 1101`.
 
 ## 2.2 Valores possíveis de um octeto de máscara
+
 | Bits 1 no octeto | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|
 | Valor da máscara | **128** | **192** | **224** | **240** | **248** | **252** | **254** | **255** |
@@ -44,6 +45,7 @@ Exemplos: `192 = 128+64 = 1100 0000` · `134 = 128+4+2 = 1000 0110` · `254 = 11
 > **Truque do "número mágico":** o **tamanho do bloco** no octeto onde a máscara "corta" é `256 − (valor da máscara naquele octeto)`. As redes começam em **múltiplos** desse tamanho.
 
 ## 2.3 Tabela de prefixos úteis
+
 | CIDR | Máscara | Endereços (2^h) | Hosts (2^h − 2) |
 |---|---|---|---|
 | /8 | 255.0.0.0 | 16 777 216 | 16 777 214 |
@@ -139,6 +141,7 @@ Para **N sub-redes** iguais: **s = ⌈log₂ N⌉** bits emprestados da parte de
 - **200.10.128.0/26** (.0–.63) · **200.10.128.64/27** (.64–.95) · **/30s**: .96, .100, .104.
 
 **Exemplo C (extra): 192.168.0.0/24 para LANs de 100, 50 e 25 hosts + 2 enlaces**
+
 | Rede | Precisa | Bloco | Rede | Faixa de hosts |
 |---|---|---|---|---|
 | LAN 1 | 100 | /25 (126) | **192.168.0.0/25** | .1–.126 |
@@ -162,6 +165,7 @@ Vários prefixos **contíguos e alinhados** viram **um único** prefixo mais cur
 
 ## 6.2 LPM — a regra de ouro do encaminhamento
 Com várias rotas casando, **vence a de prefixo mais longo**. Tabela do slide:
+
 | Prefixo | Faixa | Interface |
 |---|---|---|
 | 200.23.16.0/21 | 200.23.16.0 – 200.23.23.255 | 0 |
@@ -169,6 +173,7 @@ Com várias rotas casando, **vence a de prefixo mais longo**. Tabela do slide:
 | 200.23.24.0/21 | 200.23.24.0 – 200.23.31.255 | 2 |
 | 0.0.0.0/0 | tudo | 3 (padrão) |
 **Destinos:**
+
 | Destino | Casa com | Vence | Interface |
 |---|---|---|---|
 | 200.23.18.7 | /21 (.16–.23) e /0 | /21 | **0** |
@@ -202,6 +207,7 @@ Host 10.0.0.1:3345 ─► [NAT 138.76.29.7] ─► Servidor 128.119.40.186:80
 # 8. DHCP passo a passo
 
 **Cenário:** notebook sem IP entra numa LAN com roteador/servidor DHCP **192.168.1.1**.
+
 | Passo | Mensagem | Camadas (Ethernet / IP / UDP) |
 |---|---|---|
 | 1 | **Discover** | **FF:FF:FF:FF:FF:FF** / **0.0.0.0 → 255.255.255.255** / **68 → 67** |

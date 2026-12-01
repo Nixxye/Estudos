@@ -7,6 +7,7 @@
 # PARTE 1 — Verdadeiro ou Falso (55 itens)
 
 ## 1A. IP, sub-redes, NAT, DHCP, IPv6 (itens 1–20)
+
 | # | Afirmação | Gab. | Por quê |
 |---|---|---|---|
 | 1 | Todas as interfaces de um roteador pertencem à mesma sub-rede. | **F** | Cada interface de roteador pertence a uma sub-rede **diferente**. |
@@ -31,6 +32,7 @@
 | 20 | 10.0.0.5/24 e 10.0.1.5/24 estão na mesma sub-rede. | **F** | Redes 10.0.0.0/24 e 10.0.1.0/24. |
 
 ## 1B. Roteamento (itens 21–35)
+
 | # | Afirmação | Gab. | Por quê |
 |---|---|---|---|
 | 21 | O roteamento por estado de enlace usa Bellman-Ford. | **F** | Usa **Dijkstra**. |
@@ -50,6 +52,7 @@
 | 35 | Custos de enlace baseados em carga podem causar oscilações de rota. | **V** | O tráfego "pula" de caminho. |
 
 ## 1C. Enlace, ARP, switch, VLAN (itens 36–55)
+
 | # | Afirmação | Gab. | Por quê |
 |---|---|---|---|
 | 36 | O CSMA/CD é usado no Wi-Fi. | **F** | Wi-Fi usa **CSMA/CA**; CD é da Ethernet com fio. |
@@ -102,6 +105,7 @@
 **R:** `200.1.1.1,6001 ↔ 192.168.0.10,4000` · `200.1.1.1,6002 ↔ 192.168.0.11,4000` · `200.1.1.1,6003 ↔ 192.168.0.10,4001`. (As portas externas são distintas — as duas conexões com porta de origem 4000 não conflitam.)
 
 **P9. Dijkstra** de **s**: s–a 4, s–b 1, a–b 2, a–c 5, b–c 8, b–d 10, c–d 2.
+
 | Passo | N′ | D(a),p | D(b),p | D(c),p | D(d),p |
 |---|---|---|---|---|---|
 | 0 | s | 4, s | **1, s** | ∞ | ∞ |
@@ -118,6 +122,7 @@
 **R:** E = 1/(1 + 5×0,01) = 1/1,05 ≈ **0,952 (95,2%)**.
 
 **P12. Switch.** Switch de 3 portas (A na 1, B na 2, C na 3), tabela vazia. Eventos: (1) A→B; (2) C→A; (3) B→C; (4) A→C. Descreva o switch.
+
 | # | Evento | Aprende | Encaminha | Tabela |
 |---|---|---|---|---|
 | 1 | A→B | A:1 | B desconhecido ⇒ **inunda** (2, 3) | A:1 |
@@ -127,6 +132,7 @@
 
 **P13. Endereços no quadro (figura da Tarefa ARP).** A (111.111.111.111) → D (222.222.222.222) via R1.
 **R:**
+
 | Trecho | MAC src | MAC dst | IP src | IP dst |
 |---|---|---|---|---|
 | A → R1 | 74-29-9C-E8-FF-55 (A) | **E6-E9-00-17-BB-4B** (R1 esq.) | 111.111.111.111 | 222.222.222.222 |
