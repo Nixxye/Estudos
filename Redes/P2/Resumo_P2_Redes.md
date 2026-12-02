@@ -18,6 +18,59 @@
 
 **O que a prova de 2019 cobrou (10 questões):** (1) CSMA/CD + backoff · (2) **V/F com figura (sub-redes, ARP, MAC/IP por salto, switch)** · (3) **faixa CIDR** (/12) · (4) **sub-redes de tamanhos diferentes (VLSM)** · (5) **NAT** completo · (6) roteador sem fio: DHCP + NAT · (7) **"um dia na vida": todos os protocolos em ordem** · (8) **LS × DV** · (9) **intra-AS × inter-AS** · (10) **hierarquia da Internet**.
 
+## Mapa de estudo: plano de dados × plano de controle × enlace
+
+A matéria dos slides se divide em **três blocos**: dois planos da camada de rede (A7–A9) e a camada de enlace (A10–A11), que **não pertence a nenhum dos planos**. A **tabela de repasse** é a ponte: o plano de controle a **escreve**, o plano de dados a **lê**.
+
+```
+┌───────────────────── CAMADA DE REDE (A7 a A9) ─────────────────────┐
+│                                                                    │
+│  PLANO DE DADOS   ◄──  tabela de repasse  ──►  PLANO DE CONTROLE   │
+│  A7 e A8                (controle escreve,      A9                 │
+│  encaminhar             dados lê)               calcular rotas     │
+│  por pacote             SDN / OpenFlow          visão global       │
+│                                                                    │
+└────────────────────────────────────────────────────────────────────┘
+┌──────── FORA DOS DOIS PLANOS: CAMADA DE ENLACE (A10, A11) ─────────┐
+│  MAC, ARP, Ethernet, switch, VLAN, STP, VPN                        │
+└────────────────────────────────────────────────────────────────────┘
+```
+
+| Região | Aula e slides | Tema | Seção deste resumo |
+|---|---|---|---|
+| **Dados** | A7 s9–13 | roteador por dentro: porta de entrada, LPM, comutação | §1.2, §1.3 |
+| | A7 s14–22 | filas, buffer, descarte, escalonamento (FIFO, prioridade, RR, WFQ) | §1.4 |
+| | A7 s26 e s28 | cabeçalho IPv4 e fragmentação | §2 |
+| | A7 s27 e s29–36 | endereçamento, sub-redes, CIDR, máscara AND, local × remoto | §3 |
+| | A8 s4–10 | DHCP (DORA, encapsulamento) | §4 |
+| | A8 s11–14 | endereços hierárquicos, rotas mais específicas, NIC.br | §3, §7.5 |
+| | A8 s15–20 | endereços privados e NAT | §5 |
+| | A8 s21–43 | IPv6: datagrama, transição, SLAAC, EUI-64, multicast, IPv4 × IPv6 | §6 |
+| **Controle** | A9 s7–10 | grafo, custos, classificação dos algoritmos (LS × DV) | §7.1, §7.2 |
+| | A9 s11–15 | Dijkstra | §7.3 |
+| | A9 s16–18 e s27 | escala, AS, por que intra e inter-AS são diferentes | §7.5 |
+| | A9 s19–20 | OSPF e RIP | §7.6 |
+| | A9 s21–26 | BGP: atributos, anúncios, seleção, políticas | §7.6 |
+| | A9 s28 | ICMP, ping e traceroute | §7.7 |
+| **Os dois** | A7 s6–8 e A9 s3–6 | definição dos planos, controle tradicional × SDN | §1.1 |
+| | A7 s6 e A9 s3 | tabela de repasse | §1.1, §7.1 |
+| | A9 s29–30 e A11 s14 | SDN e generalização do hardware (OpenFlow) | §7.8, §9.4 |
+| **Enlace** | A10 s3–9 | serviços, adaptadores, quadros | §8.1 |
+| | A10 s10–37 | acesso ao meio: TDMA, FDMA, ALOHA, CSMA, CSMA/CD, CSMA/CA, RTS/CTS, token | §8.2 |
+| | A11 s3–8 | MAC, ARP, NDP | §9.1, §9.2 |
+| | A11 s9–14 | Ethernet, hub × switch, self-learning, broadcast, switch × roteador | §9.3 a §9.5 |
+| | A11 s15–18 | VLAN, 802.1Q, STP | §9 |
+| | A11 s19–25 | VPN, TUN/TAP | §9 |
+
+**Peso em slides (aproximado):** dados ≈ 81 (A7 e A8) · enlace ≈ 62 (A10 e A11) · controle ≈ 31 (A9). Estudar só os dois planos deixa de fora cerca de 40% dos slides.
+
+**Observações de classificação:**
+- A8 é plano de dados porque os próprios slides o dizem: o s3 de A8 é a "revisão do plano de dados" e o s44 o resume como "O Plano de Dados na Camada de Rede".
+- **DHCP** é protocolo de aplicação, mas os slides o colocam em A8 junto do endereçamento.
+- **ICMP** está na parte "Como diagnosticar a rede" da aula de controle (A9 s28).
+- **NAT e IPv6** mexem no cabeçalho de cada pacote, então ficam no plano de dados *(classificação nossa; os slides não rotulam o plano)*.
+- O **aprendizado automático de MACs do switch** lembra o plano de controle, mas os slides o tratam como enlace (A11 s11).
+
 ---
 
 # 1. Camada de rede (A7)

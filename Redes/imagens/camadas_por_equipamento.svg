@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="500" viewBox="0 0 700 500" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="700" height="500" fill="#ffffff"/>
+<text x="16" y="28" font-size="18" font-weight="bold" text-anchor="start" fill="#222">Camadas por equipamento e planos do roteador</text>
+<text x="185" y="62" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Notebook</text>
+<text x="315" y="62" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Switch</text>
+<text x="445" y="62" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Roteador</text>
+<text x="575" y="62" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Servidor web</text>
+<text x="16" y="102" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Aplicação</text>
+<text x="16" y="164" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Transporte</text>
+<text x="16" y="248" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Rede</text>
+<text x="16" y="334" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Enlace</text>
+<text x="16" y="392" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Física</text>
+<rect x="124" y="74" width="122" height="56" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="185" y="100.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Navegador</text>
+<text x="185" y="114.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">HTTP · DNS · DHCP</text>
+<rect x="124" y="136" width="122" height="56" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="185" y="162.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">TCP / UDP</text>
+<text x="185" y="176.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">portas, seq, ACK</text>
+<rect x="124" y="198" width="122" height="100" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="185" y="232.725" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">IP</text>
+<text x="185" y="247" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">IP, máscara, GW</text>
+<text x="185" y="260.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">decide local</text>
+<text x="185" y="274.3" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">ou remoto</text>
+<rect x="124" y="304" width="122" height="60" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="185" y="332.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">NIC</text>
+<text x="185" y="346.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">MAC, ARP, CSMA</text>
+<rect x="124" y="370" width="122" height="44" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="185" y="397.2" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">bits</text>
+<rect x="254" y="74" width="122" height="224" rx="6" fill="none" stroke="#888780" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="315" y="170" font-size="11" font-weight="normal" text-anchor="middle" fill="#222">não lê IP,</text>
+<text x="315" y="188" font-size="11" font-weight="normal" text-anchor="middle" fill="#222">nem portas:</text>
+<text x="315" y="206" font-size="11" font-weight="normal" text-anchor="middle" fill="#222">só o quadro</text>
+<rect x="254" y="304" width="122" height="60" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="315" y="332.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Self-learning</text>
+<text x="315" y="346.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">MAC → porta</text>
+<rect x="254" y="370" width="122" height="44" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="315" y="397.2" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">bits</text>
+<rect x="384" y="74" width="122" height="56" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="445" y="100.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Serviços</text>
+<text x="445" y="114.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">DHCP · BGP (179)</text>
+<rect x="384" y="136" width="122" height="56" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="445" y="162.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">NAT</text>
+<text x="445" y="176.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">troca IP e porta</text>
+<rect x="384" y="198" width="122" height="48" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="445" y="220.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#085041">Dados</text>
+<text x="445" y="234.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#085041">LPM · TTL · filas</text>
+<rect x="384" y="252" width="122" height="46" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="445" y="273.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#3C3489">Controle</text>
+<text x="445" y="287.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#3C3489">OSPF · RIP · BGP</text>
+<rect x="384" y="304" width="122" height="60" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="445" y="332.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Quadro novo</text>
+<text x="445" y="346.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">MAC muda/salto</text>
+<rect x="384" y="370" width="122" height="44" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="445" y="397.2" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">bits</text>
+<rect x="514" y="74" width="122" height="56" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="575" y="100.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Servidor web</text>
+<text x="575" y="114.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">HTTP, porta 80</text>
+<rect x="514" y="136" width="122" height="56" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="575" y="162.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">TCP</text>
+<text x="575" y="176.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">demux: quádrupla</text>
+<rect x="514" y="198" width="122" height="100" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="575" y="239.55" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">IP</text>
+<text x="575" y="253.825" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">protocolo = 6</text>
+<text x="575" y="267.475" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">(é TCP)</text>
+<rect x="514" y="304" width="122" height="60" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="575" y="332.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">NIC</text>
+<text x="575" y="346.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">confere MAC, CRC</text>
+<rect x="514" y="370" width="122" height="44" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="575" y="397.2" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">bits</text>
+<rect x="124" y="436" width="14" height="14" rx="3" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="144" y="447" font-size="11" font-weight="normal" text-anchor="start" fill="#222">plano de dados</text>
+<rect x="274" y="436" width="14" height="14" rx="3" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="294" y="447" font-size="11" font-weight="normal" text-anchor="start" fill="#222">plano de controle</text>
+<rect x="424" y="436" width="14" height="14" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="444" y="447" font-size="11" font-weight="normal" text-anchor="start" fill="#222">demais camadas</text>
+<text x="124" y="476" font-size="11" font-weight="normal" text-anchor="start" fill="#5F5E5A">Hosts vão até a camada 5, o roteador até a 3 e o switch até a 2.</text>
+</svg>

@@ -32,6 +32,107 @@ Você está em casa, no Wi-Fi, e digita `http://www.google.com` no navegador. **
 
 ---
 
+# 0.1 Mapa visual: os diagramas do caminho completo
+
+> Três figuras, da mais geral para a mais detalhada. Cada uma existe em **PNG** (para ler aqui), **SVG** (vetorial, dá zoom sem perder qualidade) e **`.drawio`** (editável: abra em [app.diagrams.net](https://app.diagrams.net) ou na extensão do VS Code e mova o que quiser). Os arquivos ficam na pasta [imagens/](imagens/).
+
+## Figura 1: o fluxo ponta a ponta (a figura principal)
+
+![Fluxo ponta a ponta: do notebook ao servidor web](imagens/fluxo_ponta_a_ponta.png)
+
+Arquivos: [SVG](imagens/fluxo_ponta_a_ponta.svg) · [draw.io](imagens/fluxo_ponta_a_ponta.drawio)
+
+### Como ler
+
+- **Colunas (raias):** cada coluna é um equipamento. Da esquerda para a direita: **Notebook**, **Switch/AP**, **Roteador de casa** (NAT e servidor DHCP), **Roteadores** (do ISP, da Internet e do Google, agrupados), **DNS do ISP** e **Servidor web**. O texto abaixo do nome diz até que camada cada um chega: o switch vai até a 2, o roteador até a 3 e os hosts até a 5.
+- **Faixas horizontais:** são as fases, de cima para baixo, na ordem em que acontecem. O tempo corre para baixo.
+- **Setas:** cada seta é **uma mensagem**, numerada de 1 a 16, do emissor para o receptor.
+- **Cartão acima da seta:** mostra os **cabeçalhos da mensagem, camada por camada**, como saem do emissor. As cores dizem a camada:
+  - laranja = **aplicação** (DHCP, DNS, HTTP);
+  - vermelho = **transporte** (UDP ou TCP, com portas, seq, ack);
+  - azul = **rede** (IP de origem → destino);
+  - verde = **enlace** (Ethernet, com MAC de origem → destino, e ARP).
+- **Etiquetas abaixo da seta:** dizem **o que cada equipamento faz com a mensagem** quando ela passa por ali ou chega:
+  - cinza = **switch** (enlace): aprende MAC, inunda ou encaminha por MAC;
+  - verde-água = **plano de dados** do roteador: NAT, consulta à FIB (LPM), TTL − 1, MAC novo;
+  - branca = ação do host (socket, cache, cwnd).
+- **Faixa 0 (roxo):** é o **plano de controle**. Ele não é uma mensagem do notebook: roda **o tempo todo em segundo plano** entre os roteadores (OSPF, RIP, BGP) e produz as tabelas de repasse que o plano de dados usa nas mensagens 7 a 16.
+
+### Fase a fase
+
+| Faixa | Mensagens | O que acontece | O que observar no diagrama |
+|---|---|---|---|
+| **0** Plano de controle (A9) | (nenhuma do notebook) | Roteadores falam OSPF/RIP dentro do AS e BGP entre ASes, rodam Dijkstra/Bellman-Ford e gravam a **FIB** | é a única faixa que não envolve o notebook; sem ela o roteador não saberia por onde mandar |
+| **1** Entrar na rede (A10, A8) | 1 a 4 | DHCP **DORA**: o notebook não tem IP, então tudo é **broadcast**; ao final recebe IP, máscara, gateway e DNS | IP de origem **0.0.0.0**, MAC de destino **FF:FF:FF:FF:FF:FF**, UDP **68→67**; o switch **aprende** o MAC do notebook e **inunda** |
+| **2** ARP (A11) | 5 e 6 | O destino é remoto (AND com a máscara dá outra rede), então o notebook pergunta o **MAC do gateway** | request em **broadcast**, reply em **unicast**; ARP não tem cabeçalho IP; o ARP é do **gateway**, nunca do servidor |
+| **3** DNS (A3) | 7 e 8 | O notebook pergunta ao resolvedor do ISP o IP do site; é a **primeira mensagem que sai de casa** | o **NAT** troca a origem para o IP público; os roteadores fazem **LPM, TTL − 1 e MAC novo**; sem cache, o resolvedor ainda consulta raiz, TLD e autoritativo (nota no diagrama) |
+| **4** Conexão TCP (A5) | 9 a 11 | Handshake de 3 vias: SYN, SYN+ACK, ACK | o servidor cria um **socket novo (accept)**, identificado pela **quádrupla**; as portas aparecem como **52114→80** na ida e **80→6001** na volta (6001 é a porta que o NAT escolheu) |
+| **5** HTTP (A2, A5, A6) | 12 e 13 | GET e resposta; o TCP numera, confirma e limita a janela | `cwnd` começa em **1 MSS**; a janela efetiva é **min(cwnd, rwnd)**; a nota no fim da faixa resume ACKs, retransmissão e congestionamento |
+| **6** Encerrar (A5) | 14 a 16 | FIN, ACK+FIN, ACK | o notebook fica em **TIME_WAIT**; a entrada do NAT expira depois |
+
+### O que muda e o que não muda ao longo das setas
+
+| Campo | Muda? | Onde ver no diagrama |
+|---|---|---|
+| **IP origem/destino** | só no **NAT** (192.168.1.101 → 177.10.20.30) | etiquetas "NAT" e "NAT reverso" no roteador de casa |
+| **MAC origem/destino** | **a cada salto** | o cartão mostra o MAC só do primeiro salto (**N→RL**); depois aparece "Eth muda a cada salto" |
+| **TTL** | −1 **a cada roteador** | etiqueta "LPM · TTL−1" nos roteadores |
+| **Portas e seq/ACK** | não | só os hosts leem; o NAT só troca a porta de origem |
+
+**Detalhes que a figura simplifica** (para não poluir):
+- Os **vários roteadores** do meio aparecem como **uma coluna só**, com a etiqueta "n saltos".
+- Cada salto também faz **ARP** do próximo salto; só o ARP do notebook foi desenhado.
+- Os **dados e ACKs** que seguem depois da mensagem 13 aparecem resumidos na nota cinza da faixa 5.
+- Os **cabeçalhos** nos cartões são os que saem do emissor. Depois do NAT, a origem passa a ser 177.10.20.30 e a porta 6001.
+- IPs e MACs são **inventados** (os mesmos do cenário da seção 0).
+
+---
+
+## Figura 2: quais camadas cada equipamento tem
+
+![Camadas por equipamento](imagens/camadas_por_equipamento.png)
+
+Arquivos: [SVG](imagens/camadas_por_equipamento.svg) · [draw.io](imagens/camadas_por_equipamento.drawio)
+
+Esta figura responde "**onde fica cada coisa**?". Cada coluna é um equipamento e cada linha é uma camada.
+
+- **Notebook e servidor** têm as **5 camadas**. São os únicos que rodam **aplicação** (HTTP, DNS, DHCP) e **transporte** (TCP, UDP). O TCP, com seus números de sequência, janelas e timers, só existe neles.
+- O **switch** só vai até o **enlace**. A caixa tracejada diz que ele **não lê IP nem portas**: olha apenas o quadro (MAC) e mantém a tabela **MAC → porta**.
+- O **roteador** vai até a **rede**. Na linha de rede ele se divide em dois:
+  - **Dados** (verde-água): LPM, TTL e filas, **a cada pacote**;
+  - **Controle** (roxo): OSPF, RIP e BGP, que decidem **as rotas**.
+- O roteador também tem a camada de **transporte** desenhada porque o **NAT** lê e troca **portas**, o que viola a separação de camadas (A8). Os serviços DHCP e BGP rodam como aplicações no roteador.
+- No **enlace**, o roteador cria **um quadro novo a cada salto** (o MAC muda); no servidor, a NIC só confere o MAC e o CRC.
+
+**Regra para a prova:** hosts vão até a camada 5, roteador até a 3, switch até a 2.
+
+---
+
+## Figura 3: o roteador por dentro (plano de controle × plano de dados)
+
+![Roteador por dentro](imagens/roteador_planos.png)
+
+Arquivos: [SVG](imagens/roteador_planos.svg) · [draw.io](imagens/roteador_planos.drawio)
+
+Esta figura abre a coluna do roteador e mostra **o que roda em cada plano**.
+
+**Plano de controle** (em cima, software, escala de **segundos**):
+1. Os **protocolos** (OSPF, RIP, BGP) trocam mensagens com os roteadores vizinhos.
+2. Os **algoritmos** (Dijkstra para estado de enlace, Bellman-Ford para vetor de distâncias, e a seleção de rotas do BGP) calculam o melhor caminho.
+3. O resultado é gravado na **FIB** (tabela de repasse), e **uma cópia dela é instalada em cada porta de entrada**. É a seta "instala a FIB".
+
+**Plano de dados** (embaixo, hardware, escala de **nanossegundos**), o caminho de **cada pacote**:
+1. **Porta de entrada:** converte bits em quadro, confere MAC e CRC, tira o cabeçalho de enlace e faz o **LPM na FIB** para descobrir a porta de saída.
+2. **Comutação:** leva o pacote da entrada até a saída (memória, barramento ou crossbar).
+3. **Fila de saída:** se a saída está ocupada, o pacote espera num buffer; o **escalonador** (FIFO, prioridade, RR, WFQ) decide a ordem; se encher, há **descarte**.
+4. **Porta de saída:** decrementa o **TTL**, recalcula o checksum e monta o **novo quadro** com o **MAC do próximo salto** (descoberto por ARP).
+
+**Ligação entre as figuras:** a faixa 0 da Figura 1 é este bloco de cima; as etiquetas "LPM · TTL−1 · MAC novo" nas faixas 3 a 6 são este bloco de baixo; e a coluna "Roteador" da Figura 2 mostra as duas metades na linha de rede.
+
+**Regra para a prova:** o **controle escreve** a tabela de repasse e o **plano de dados a lê** a cada pacote. Roteamento é a decisão do caminho (global, lenta); encaminhamento é mover um pacote (local, rápida).
+
+---
+
 # 1. A história em uma tela (12 passos)
 
 | # | Passo | O que acontece | Protocolos principais | Aula |
