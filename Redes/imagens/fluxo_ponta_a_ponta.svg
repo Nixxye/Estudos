@@ -1,18 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="2258" viewBox="0 0 1560 2258" font-family="Arial, Helvetica, sans-serif">
-<rect x="0" y="0" width="1560" height="2258" fill="#ffffff"/>
-<rect x="8" y="146" width="1544" height="100" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
-<rect x="8" y="256" width="1544" height="438" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
-<rect x="8" y="704" width="1544" height="238" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
-<rect x="8" y="952" width="1544" height="290" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
-<rect x="8" y="1252" width="1544" height="338" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
-<rect x="8" y="1600" width="1544" height="290" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
-<rect x="8" y="1900" width="1544" height="338" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
-<line x1="140" y1="130" x2="140" y2="2248" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
-<line x1="380" y1="130" x2="380" y2="2248" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
-<line x1="620" y1="130" x2="620" y2="2248" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
-<line x1="880" y1="130" x2="880" y2="2248" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
-<line x1="1140" y1="130" x2="1140" y2="2248" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
-<line x1="1400" y1="130" x2="1400" y2="2248" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="7152" viewBox="0 0 1560 7152" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1560" height="7152" fill="#ffffff"/>
+<rect x="8" y="84" width="1544" height="796" rx="8" fill="#F7F6FE" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="946" width="1544" height="438" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="1394" width="1544" height="238" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="1642" width="1544" height="290" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="1942" width="1544" height="338" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="2290" width="1544" height="290" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="2590" width="1544" height="338" rx="8" fill="#FBFBF9" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="2946" width="1544" height="56" rx="8" fill="#2C2C2A" stroke="#2C2C2A" stroke-width="1"/>
+<rect x="8" y="3016" width="1544" height="644" rx="8" fill="#FFFDF6" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="3670" width="1544" height="444" rx="8" fill="#FFFDF6" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="4124" width="1544" height="544" rx="8" fill="#FFFDF6" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="4678" width="1544" height="644" rx="8" fill="#FFFDF6" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="5332" width="1544" height="544" rx="8" fill="#FFFDF6" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="5886" width="1544" height="692" rx="8" fill="#FFFDF6" stroke="#D3D1C7" stroke-width="1"/>
+<rect x="8" y="6588" width="1544" height="544" rx="8" fill="#FFFDF6" stroke="#D3D1C7" stroke-width="1"/>
+<line x1="190" y1="162" x2="190" y2="876" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="500" y1="162" x2="500" y2="876" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="810" y1="162" x2="810" y2="876" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1120" y1="162" x2="1120" y2="876" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1390" y1="162" x2="1390" y2="876" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="140" y1="946" x2="140" y2="2932" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="380" y1="946" x2="380" y2="2932" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="620" y1="946" x2="620" y2="2932" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="880" y1="946" x2="880" y2="2932" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1140" y1="946" x2="1140" y2="2932" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1400" y1="946" x2="1400" y2="2932" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="140" y1="3094" x2="140" y2="3656" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="380" y1="3094" x2="380" y2="3656" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="620" y1="3094" x2="620" y2="3656" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="880" y1="3094" x2="880" y2="3656" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1140" y1="3094" x2="1140" y2="3656" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1400" y1="3094" x2="1400" y2="3656" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="200" y1="3748" x2="200" y2="4110" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="560" y1="3748" x2="560" y2="4110" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="920" y1="3748" x2="920" y2="4110" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1280" y1="3748" x2="1280" y2="4110" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="200" y1="4202" x2="200" y2="4664" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="560" y1="4202" x2="560" y2="4664" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="920" y1="4202" x2="920" y2="4664" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1280" y1="4202" x2="1280" y2="4664" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="160" y1="4756" x2="160" y2="5318" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="450" y1="4756" x2="450" y2="5318" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="730" y1="4756" x2="730" y2="5318" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1050" y1="4756" x2="1050" y2="5318" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1380" y1="4756" x2="1380" y2="5318" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="150" y1="5410" x2="150" y2="5872" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="400" y1="5410" x2="400" y2="5872" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="650" y1="5410" x2="650" y2="5872" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="900" y1="5410" x2="900" y2="5872" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1150" y1="5410" x2="1150" y2="5872" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1400" y1="5410" x2="1400" y2="5872" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="200" y1="5964" x2="200" y2="6574" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="520" y1="5964" x2="520" y2="6574" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="840" y1="5964" x2="840" y2="6574" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1160" y1="5964" x2="1160" y2="6574" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1400" y1="5964" x2="1400" y2="6574" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="260" y1="6666" x2="260" y2="7128" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="700" y1="6666" x2="700" y2="7128" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1140" y1="6666" x2="1140" y2="7128" stroke="#B4B2A9" stroke-width="1.2" stroke-dasharray="6 5"/>
 <text x="20" y="32" font-size="22" font-weight="bold" text-anchor="start" fill="#222">Fluxo ponta a ponta: do notebook ao servidor web</text>
 <text x="20" y="54" font-size="12" font-weight="normal" text-anchor="start" fill="#5F5E5A">Cada seta é uma mensagem. O cartão mostra os cabeçalhos, camada por camada, como saem do emissor;</text>
 <text x="20" y="70" font-size="12" font-weight="normal" text-anchor="start" fill="#5F5E5A">as etiquetas mostram o que cada equipamento faz no caminho (NAT, switch, roteador).</text>
@@ -30,301 +76,928 @@
 <text x="986.075" y="56.4" font-size="11" font-weight="normal" text-anchor="middle" fill="#3C3489">plano de controle (monta a FIB)</text>
 <rect x="1096.85" y="42" width="108.75" height="20" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
 <text x="1151.22" y="56.4" font-size="11" font-weight="normal" text-anchor="middle" fill="#444441">switch (enlace)</text>
-<rect x="35" y="84" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="140" y="105.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook</text>
-<text x="140" y="119.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">host · camadas 1 a 5</text>
-<rect x="275" y="84" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="380" y="105.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Switch / AP</text>
-<text x="380" y="119.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">camadas 1 e 2</text>
-<rect x="515" y="84" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="620" y="105.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de casa</text>
-<text x="620" y="119.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">camadas 1 a 3 · NAT · DHCP</text>
-<rect x="775" y="84" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="880" y="105.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteadores</text>
-<text x="880" y="119.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">ISP, Internet, Google · 1 a 3</text>
-<rect x="1035" y="84" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="1140" y="105.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">DNS do ISP</text>
-<text x="1140" y="119.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">resolvedor · 1 a 5</text>
-<rect x="1295" y="84" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="1400" y="105.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Servidor web</text>
-<text x="1400" y="119.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">64.233.169.105 · 1 a 5</text>
-<text x="20" y="165" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">0   Em segundo plano, sempre: plano de controle (A9) monta as tabelas de repasse</text>
-<rect x="621.662" y="176" width="516.675" height="46" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.3"/>
-<text x="631.662" y="192" font-size="12" font-weight="bold" text-anchor="start" fill="#222">Roteadores trocam rotas e preenchem a FIB de cada um</text>
-<rect x="631.662" y="198" width="152.6" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="707.962" y="211.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">OSPF · RIP: dentro do AS</text>
-<rect x="789.262" y="198" width="152.6" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="865.562" y="211.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">BGP: TCP 179, entre ASes</text>
-<rect x="946.862" y="198" width="181.475" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="1037.6" y="211.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">Dijkstra / Bellman-Ford → FIB</text>
-<text x="20" y="275" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">1   Entrar na rede (A10 acesso ao meio, A8 DHCP): o notebook ainda não tem IP</text>
-<rect x="129.487" y="286" width="501.025" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="139.487" y="302" font-size="12" font-weight="bold" text-anchor="start" fill="#222">1  DHCP Discover (broadcast)</text>
-<rect x="139.487" y="308" width="89.075" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="184.025" y="321.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP Discover</text>
-<rect x="233.562" y="308" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="266.55" y="321.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 68→67</text>
-<rect x="304.538" y="308" width="164.15" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="386.613" y="321.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 0.0.0.0→255.255.255.255</text>
-<rect x="473.688" y="308" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="547.1" y="321.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→FF:FF:FF:FF:FF:FF</text>
-<line x1="140" y1="348" x2="610" y2="348" stroke="#333333" stroke-width="1.6"/>
-<polygon points="620,348 610,352.5 610,343.5" fill="#333333"/>
-<rect x="72.5" y="356" width="135" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="369" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">CSMA/CA: ganha o canal</text>
-<rect x="323.5" y="356" width="113" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="369" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">aprende N · inunda</text>
-<rect x="126.6" y="386" width="506.8" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="136.6" y="402" font-size="12" font-weight="bold" text-anchor="start" fill="#222">2  DHCP Offer</text>
-<rect x="136.6" y="408" width="158.375" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="215.787" y="421.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP Offer: 192.168.1.101</text>
-<rect x="299.975" y="408" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="332.963" y="421.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 67→68</text>
-<rect x="370.95" y="408" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="464.575" y="421.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.1→255.255.255.255</text>
-<rect x="563.2" y="408" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="593.3" y="421.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
-<line x1="620" y1="448" x2="150" y2="448" stroke="#333333" stroke-width="1.6"/>
-<polygon points="140,448 150,443.5 150,452.5" fill="#333333"/>
-<rect x="326.25" y="456" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="469" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
-<rect x="132.375" y="486" width="495.25" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="142.375" y="502" font-size="12" font-weight="bold" text-anchor="start" fill="#222">3  DHCP Request (broadcast)</text>
-<rect x="142.375" y="508" width="83.3" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="184.025" y="521.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP Request</text>
-<rect x="230.675" y="508" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="263.663" y="521.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 68→67</text>
-<rect x="301.65" y="508" width="164.15" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="383.725" y="521.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 0.0.0.0→255.255.255.255</text>
-<rect x="470.8" y="508" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="544.212" y="521.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→FF:FF:FF:FF:FF:FF</text>
-<line x1="140" y1="548" x2="610" y2="548" stroke="#333333" stroke-width="1.6"/>
-<polygon points="620,548 610,552.5 610,543.5" fill="#333333"/>
-<rect x="356.5" y="556" width="47" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="569" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">inunda</text>
-<rect x="22.65" y="586" width="714.7" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="32.65" y="602" font-size="12" font-weight="bold" text-anchor="start" fill="#222">4  DHCP ACK</text>
-<rect x="32.65" y="608" width="366.275" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="215.787" y="621.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP ACK: 192.168.1.101/24 · GW 192.168.1.1 · DNS 177.10.0.53</text>
-<rect x="403.925" y="608" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="436.913" y="621.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 67→68</text>
-<rect x="474.9" y="608" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="568.525" y="621.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.1→255.255.255.255</text>
-<rect x="667.15" y="608" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="697.25" y="621.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
-<line x1="620" y1="648" x2="150" y2="648" stroke="#333333" stroke-width="1.6"/>
-<polygon points="140,648 150,643.5 150,652.5" fill="#333333"/>
-<rect x="50.5" y="656" width="179" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="669" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">agora tem IP, máscara, GW, DNS</text>
-<rect x="326.25" y="656" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="669" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
-<text x="20" y="723" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">2   ARP do gateway (A11): o destino é remoto, então o notebook precisa do MAC do roteador</text>
-<rect x="174.475" y="734" width="411.05" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="184.475" y="750" font-size="12" font-weight="bold" text-anchor="start" fill="#222">5  ARP Request (broadcast)</text>
-<rect x="184.475" y="756" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="257.887" y="769.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→FF:FF:FF:FF:FF:FF</text>
-<rect x="336.3" y="756" width="239.225" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="455.912" y="769.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: quem tem 192.168.1.1? Responda a N</text>
-<line x1="140" y1="796" x2="610" y2="796" stroke="#333333" stroke-width="1.6"/>
-<polygon points="620,796 610,800.5 610,791.5" fill="#333333"/>
-<rect x="64.25" y="804" width="151.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="817" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">AND com a máscara: remoto</text>
-<rect x="323.5" y="804" width="113" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="817" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">aprende N · inunda</text>
-<rect x="252.438" y="834" width="255.125" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="262.438" y="850" font-size="12" font-weight="bold" text-anchor="start" fill="#222">6  ARP Reply (unicast)</text>
-<rect x="262.438" y="856" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="292.538" y="869.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
-<rect x="327.637" y="856" width="169.925" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="412.6" y="869.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: 192.168.1.1 está em RL</text>
-<line x1="620" y1="896" x2="150" y2="896" stroke="#333333" stroke-width="1.6"/>
-<polygon points="140,896 150,891.5 150,900.5" fill="#333333"/>
-<rect x="56" y="904" width="168" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="917" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">tabela ARP: 192.168.1.1 = RL</text>
-<rect x="326.25" y="904" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="917" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
-<text x="20" y="971" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">3   DNS (A3): UDP porta 53. A partir daqui o pacote atravessa o NAT e os roteadores</text>
-<rect x="380.825" y="982" width="518.35" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="390.825" y="998" font-size="12" font-weight="bold" text-anchor="start" fill="#222">7  DNS query (consulta recursiva ao resolvedor)</text>
-<rect x="390.825" y="1004" width="164.15" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="472.9" y="1017.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DNS query A www.google.com</text>
-<rect x="559.975" y="1004" width="83.3" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="601.625" y="1017.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 50000→53</text>
-<rect x="648.275" y="1004" width="175.7" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="736.125" y="1017.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→177.10.0.53</text>
-<rect x="828.975" y="1004" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="859.075" y="1017.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
-<line x1="140" y1="1044" x2="1130" y2="1044" stroke="#333333" stroke-width="1.6"/>
-<polygon points="1140,1044 1130,1048.5 1130,1039.5" fill="#333333"/>
-<rect x="326.25" y="1052" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="1065" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
-<rect x="533.25" y="1052" width="173.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="1065" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT: origem vira 177.10.20.30</text>
-<rect x="812.5" y="1052" width="135" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="1065" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">LPM · TTL−1 · MAC novo</text>
-<rect x="1075.25" y="1052" width="129.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="1140" y="1065" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">cache? senão pergunta</text>
-<rect x="950" y="1082" width="380" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="1140" y="1099.58" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Sem cache: raiz → TLD → autoritativo</text>
-<text x="1140" y="1113.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">consultas iterativas, UDP 53, o resolvedor cuida</text>
-<rect x="328.85" y="1134" width="622.3" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="338.85" y="1150" font-size="12" font-weight="bold" text-anchor="start" fill="#222">8  DNS response</text>
-<rect x="338.85" y="1156" width="198.8" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="438.25" y="1169.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DNS resp: A 64.233.169.105 (TTL)</text>
-<rect x="542.65" y="1156" width="83.3" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="584.3" y="1169.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 53→50000</text>
-<rect x="630.95" y="1156" width="169.925" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="715.913" y="1169.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 177.10.0.53→177.10.20.30</text>
-<rect x="805.875" y="1156" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="873.513" y="1169.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
-<line x1="1140" y1="1196" x2="150" y2="1196" stroke="#333333" stroke-width="1.6"/>
-<polygon points="140,1196 150,1191.5 150,1200.5" fill="#333333"/>
-<rect x="326.25" y="1204" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="1217" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
-<rect x="538.75" y="1204" width="162.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="1217" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso → 192.168.1.101</text>
-<rect x="842.75" y="1204" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="1217" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">LPM · TTL−1</text>
-<rect x="67" y="1204" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="1217" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">guarda em cache pelo TTL</text>
-<text x="20" y="1271" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">4   Conexão TCP (A5): handshake de 3 vias, 1 RTT. O servidor identifica a conexão pela quádrupla</text>
-<rect x="546.312" y="1282" width="447.375" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="556.312" y="1298" font-size="12" font-weight="bold" text-anchor="start" fill="#222">9  SYN</text>
-<rect x="556.312" y="1304" width="164.15" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="638.388" y="1317.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · SYN · seq=x</text>
-<rect x="725.462" y="1304" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="821.975" y="1317.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
-<rect x="923.487" y="1304" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="953.587" y="1317.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
-<line x1="140" y1="1344" x2="1390" y2="1344" stroke="#333333" stroke-width="1.6"/>
-<polygon points="1400,1344 1390,1348.5 1390,1339.5" fill="#333333"/>
-<rect x="67" y="1352" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="1365" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">connect(): porta efêmera</text>
-<rect x="326.25" y="1352" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="1365" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
-<rect x="552.5" y="1352" width="135" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="1365" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT: 177.10.20.30:6001</text>
-<rect x="815.25" y="1352" width="129.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="1365" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos: LPM · TTL−1</text>
-<rect x="1335.25" y="1352" width="129.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="1400" y="1365" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">accept(): novo socket</text>
-<rect x="474.125" y="1382" width="591.75" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="484.125" y="1398" font-size="12" font-weight="bold" text-anchor="start" fill="#222">10  SYN+ACK</text>
-<rect x="484.125" y="1404" width="239.225" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="603.737" y="1417.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 80→6001 · SYN+ACK · seq=y · ack=x+1</text>
-<rect x="728.35" y="1404" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="821.975" y="1417.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 64.233.169.105→177.10.20.30</text>
-<rect x="920.6" y="1404" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="988.238" y="1417.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
-<line x1="1400" y1="1444" x2="150" y2="1444" stroke="#333333" stroke-width="1.6"/>
-<polygon points="140,1444 150,1439.5 150,1448.5" fill="#333333"/>
-<rect x="851" y="1452" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="1465" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
-<rect x="558" y="1452" width="124" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="1465" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso → :52114</text>
-<rect x="326.25" y="1452" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
-<text x="380" y="1465" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
-<rect x="540.538" y="1482" width="458.925" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="550.538" y="1498" font-size="12" font-weight="bold" text-anchor="start" fill="#222">11  ACK</text>
-<rect x="550.538" y="1504" width="175.7" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="638.388" y="1517.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · ACK · ack=y+1</text>
-<rect x="731.238" y="1504" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="827.75" y="1517.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
-<rect x="929.263" y="1504" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="959.363" y="1517.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
-<line x1="140" y1="1544" x2="1390" y2="1544" stroke="#333333" stroke-width="1.6"/>
-<polygon points="1400,1544 1390,1548.5 1390,1539.5" fill="#333333"/>
-<rect x="604.75" y="1552" width="30.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="1565" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT</text>
-<rect x="851" y="1552" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="1565" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
-<rect x="1338" y="1552" width="124" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="1400" y="1565" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">conexão estabelecida</text>
-<text x="20" y="1619" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">5   HTTP (A2) em cima do TCP, com confiabilidade, fluxo e congestionamento (A5, A6)</text>
-<rect x="412.65" y="1630" width="714.7" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="422.65" y="1646" font-size="12" font-weight="bold" text-anchor="start" fill="#222">12  HTTP GET</text>
-<rect x="422.65" y="1652" width="245" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="545.15" y="1665.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">GET /index.html HTTP/1.1 · Host · Cookie</text>
-<rect x="672.65" y="1652" width="181.475" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="763.388" y="1665.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · seq, ack, rwnd</text>
-<rect x="859.125" y="1652" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="955.638" y="1665.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
-<rect x="1057.15" y="1652" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="1087.25" y="1665.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
-<line x1="140" y1="1692" x2="1390" y2="1692" stroke="#333333" stroke-width="1.6"/>
-<polygon points="1400,1692 1390,1696.5 1390,1687.5" fill="#333333"/>
-<rect x="64.25" y="1700" width="151.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="1713" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">cwnd = 1 MSS (slow start)</text>
-<rect x="604.75" y="1700" width="30.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="1713" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT</text>
-<rect x="851" y="1700" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="1713" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
-<rect x="1338" y="1700" width="124" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="1400" y="1713" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">demux pela quádrupla</text>
-<rect x="383.775" y="1730" width="772.45" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="393.775" y="1746" font-size="12" font-weight="bold" text-anchor="start" fill="#222">13  HTTP 200 OK + dados</text>
-<rect x="393.775" y="1752" width="193.025" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
-<text x="490.287" y="1765.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">HTTP 200 OK · HTML · Set-Cookie</text>
-<rect x="591.8" y="1752" width="221.9" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="702.75" y="1765.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 80→6001 · janela min(cwnd, rwnd)</text>
-<rect x="818.7" y="1752" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="912.325" y="1765.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 64.233.169.105→177.10.20.30</text>
-<rect x="1010.95" y="1752" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="1078.59" y="1765.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
-<line x1="1400" y1="1792" x2="150" y2="1792" stroke="#333333" stroke-width="1.6"/>
-<polygon points="140,1792 150,1787.5 150,1796.5" fill="#333333"/>
-<rect x="851" y="1800" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="1813" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
-<rect x="582.75" y="1800" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="1813" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso</text>
-<rect x="67" y="1800" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="1813" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">navegador monta a página</text>
-<rect x="330" y="1830" width="880" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
-<text x="770" y="1847.58" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Enquanto houver dados: segmentos de dados e ACKs cumulativos nos dois sentidos</text>
-<text x="770" y="1861.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">cwnd dobra por RTT até o ssthresh · 3 ACKs duplicados = retransmite · timeout = cwnd volta a 1</text>
-<text x="20" y="1919" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">6   Encerrar a conexão (A5): FIN e ACK nos dois sentidos</text>
-<rect x="569.413" y="1930" width="401.175" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="579.413" y="1946" font-size="12" font-weight="bold" text-anchor="start" fill="#222">14  FIN</text>
-<rect x="579.413" y="1952" width="117.95" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="638.388" y="1965.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · FIN</text>
-<rect x="702.363" y="1952" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="798.875" y="1965.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
-<rect x="900.388" y="1952" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="930.488" y="1965.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
-<line x1="140" y1="1992" x2="1390" y2="1992" stroke="#333333" stroke-width="1.6"/>
-<polygon points="1400,1992 1390,1996.5 1390,1987.5" fill="#333333"/>
-<rect x="604.75" y="2000" width="30.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="2013" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT</text>
-<rect x="851" y="2000" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="2013" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
-<rect x="520.325" y="2030" width="499.35" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="530.325" y="2046" font-size="12" font-weight="bold" text-anchor="start" fill="#222">15  ACK + FIN</text>
-<rect x="530.325" y="2052" width="146.825" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="603.738" y="2065.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 80→6001 · ACK + FIN</text>
-<rect x="682.15" y="2052" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="775.775" y="2065.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 64.233.169.105→177.10.20.30</text>
-<rect x="874.4" y="2052" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="942.038" y="2065.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
-<line x1="1400" y1="2092" x2="150" y2="2092" stroke="#333333" stroke-width="1.6"/>
-<polygon points="140,2092 150,2087.5 150,2096.5" fill="#333333"/>
-<rect x="851" y="2100" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="880" y="2113" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
-<rect x="582.75" y="2100" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="2113" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso</text>
-<rect x="1351.75" y="2100" width="96.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="1400" y="2113" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">libera o socket</text>
-<rect x="569.413" y="2130" width="401.175" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
-<text x="579.413" y="2146" font-size="12" font-weight="bold" text-anchor="start" fill="#222">16  ACK</text>
-<rect x="579.413" y="2152" width="117.95" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
-<text x="638.388" y="2165.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · ACK</text>
-<rect x="702.363" y="2152" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
-<text x="798.875" y="2165.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
-<rect x="900.388" y="2152" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
-<text x="930.488" y="2165.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
-<line x1="140" y1="2192" x2="1390" y2="2192" stroke="#333333" stroke-width="1.6"/>
-<polygon points="1400,2192 1390,2196.5 1390,2187.5" fill="#333333"/>
-<rect x="86.25" y="2200" width="107.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
-<text x="140" y="2213" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">TIME_WAIT (2·MSL)</text>
-<rect x="560.75" y="2200" width="118.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
-<text x="620" y="2213" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT: entrada expira</text>
+<text x="20" y="103" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">0   Em segundo plano, sempre: plano de controle (A9) monta as tabelas de repasse que o plano de dados usa</text>
+<rect x="80" y="114" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="190" y="135.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador R1</text>
+<text x="190" y="149.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">AS 100 · interno</text>
+<rect x="390" y="114" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="500" y="135.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador R2</text>
+<text x="500" y="149.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">AS 100 · interno</text>
+<rect x="700" y="114" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="810" y="135.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de borda B1</text>
+<text x="810" y="149.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">AS 100</text>
+<rect x="1010" y="114" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1120" y="135.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de borda B2</text>
+<text x="1120" y="149.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">AS 200 (outro ISP)</text>
+<rect x="1280" y="114" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1390" y="135.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Controlador SDN</text>
+<text x="1390" y="149.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">alternativa ao roteamento distribuído</text>
+<rect x="109.762" y="168" width="470.475" height="46" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.3"/>
+<text x="119.762" y="184" font-size="12" font-weight="bold" text-anchor="start" fill="#222">0.1  OSPF Hello e LSA (estado de enlace, dentro do AS)</text>
+<rect x="119.762" y="190" width="146.825" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="193.175" y="203.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">OSPF: custo dos enlaces</text>
+<rect x="271.587" y="190" width="146.825" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="345" y="203.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP proto 89 → 224.0.0.5</text>
+<rect x="423.413" y="190" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="496.825" y="203.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth → 01:00:5E:00:00:05</text>
+<line x1="190" y1="230" x2="490" y2="230" stroke="#333333" stroke-width="1.6"/>
+<polygon points="500,230 490,234.5 490,225.5" fill="#333333"/>
+<rect x="125.25" y="238" width="129.5" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="190" y="251" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">monta o mapa completo</text>
+<rect x="424.25" y="238" width="151.5" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="500" y="251" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">repassa o LSA (inundação)</text>
+<rect x="792" y="238" width="36" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="810" y="251" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">idem</text>
+<rect x="119" y="268" width="452" height="46" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.3"/>
+<text x="129" y="284" font-size="12" font-weight="bold" text-anchor="start" fill="#222">0.2  RIP Response (vetor de distâncias, alternativa ao OSPF)</text>
+<rect x="129" y="290" width="181.475" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="219.738" y="303.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">RIP: destino + custo (máx 15)</text>
+<rect x="315.475" y="290" width="54.425" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="342.688" y="303.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 520</text>
+<rect x="374.9" y="290" width="94.85" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="422.325" y="303.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP → 224.0.0.9</text>
+<line x1="500" y1="330" x2="200" y2="330" stroke="#333333" stroke-width="1.6"/>
+<polygon points="190,330 200,325.5 200,334.5" fill="#333333"/>
+<rect x="106" y="338" width="168" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="190" y="351" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">Bellman-Ford com os vizinhos</text>
+<rect x="446.25" y="338" width="107.5" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="500" y="351" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">envia a cada 30 s</text>
+<rect x="180" y="368" width="640" height="40" rx="8" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.2"/>
+<text x="500" y="385.575" font-size="11" font-weight="bold" text-anchor="middle" fill="#3C3489">Cada roteador calcula sozinho:</text>
+<text x="500" y="399.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#3C3489">OSPF = Dijkstra no mapa · RIP = Bellman-Ford nos vetores · resultado = melhor caminho interno</text>
+<rect x="720.263" y="420" width="489.475" height="46" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.3"/>
+<text x="730.263" y="436" font-size="12" font-weight="bold" text-anchor="start" fill="#222">0.3  BGP OPEN / UPDATE (eBGP, entre ASes)</text>
+<rect x="730.263" y="442" width="273.875" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="867.2" y="455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">BGP UPDATE: 64.233.160.0/19 · AS-PATH 200 300</text>
+<rect x="1009.14" y="442" width="54.425" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="1036.35" y="455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 179</text>
+<rect x="1068.56" y="442" width="60.2" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="1098.66" y="455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP B1→B2</text>
+<rect x="1133.76" y="442" width="65.975" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="1166.75" y="455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth B1→B2</text>
+<line x1="810" y1="482" x2="1110" y2="482" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1120,482 1110,486.5 1110,477.5" fill="#333333"/>
+<rect x="1036" y="490" width="168" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1120" y="503" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">anuncia prefixos que alcança</text>
+<rect x="709.5" y="490" width="201" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="810" y="503" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">escolhe: LOCAL-PREF, AS-PATH curto</text>
+<rect x="324.4" y="520" width="351.2" height="46" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.3"/>
+<text x="334.4" y="536" font-size="12" font-weight="bold" text-anchor="start" fill="#222">0.4  iBGP: espalha a rota externa dentro do AS</text>
+<rect x="334.4" y="542" width="164.15" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="416.475" y="555.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">BGP UPDATE · NEXT-HOP = B1</text>
+<rect x="503.55" y="542" width="54.425" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="530.762" y="555.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 179</text>
+<rect x="562.975" y="542" width="60.2" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="593.075" y="555.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP B1→R1</text>
+<line x1="810" y1="582" x2="200" y2="582" stroke="#333333" stroke-width="1.6"/>
+<polygon points="190,582 200,577.5 200,586.5" fill="#333333"/>
+<rect x="103.25" y="590" width="173.5" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="190" y="603" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">OSPF resolve o caminho até B1</text>
+<rect x="482" y="590" width="36" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="500" y="603" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">idem</text>
+<rect x="553.2" y="620" width="473.6" height="46" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.3"/>
+<text x="563.2" y="636" font-size="12" font-weight="bold" text-anchor="start" fill="#222">0.5  OpenFlow flow-mod (SDN: controle logicamente centralizado)</text>
+<rect x="563.2" y="642" width="233.45" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="679.925" y="655.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">OpenFlow: match + ação (instala regra)</text>
+<rect x="801.65" y="642" width="60.2" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="831.75" y="655.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 6653</text>
+<rect x="866.85" y="642" width="54.425" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="894.063" y="655.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP C→R1</text>
+<line x1="1390" y1="682" x2="200" y2="682" stroke="#333333" stroke-width="1.6"/>
+<polygon points="190,682 200,677.5 200,686.5" fill="#333333"/>
+<rect x="111.5" y="690" width="157" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="190" y="703" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">tabela de fluxos instalada</text>
+<rect x="1314.25" y="690" width="151.5" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1390" y="703" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">calcula as rotas de todos</text>
+<rect x="556.8" y="720" width="466.4" height="46" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="1.3"/>
+<text x="566.8" y="736" font-size="12" font-weight="bold" text-anchor="start" fill="#222">0.6  OpenFlow packet-in (pacote sem regra sobe ao controlador)</text>
+<rect x="566.8" y="742" width="181.475" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="657.537" y="755.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">OpenFlow: pacote desconhecido</text>
+<rect x="753.275" y="742" width="60.2" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="783.375" y="755.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 6653</text>
+<rect x="818.475" y="742" width="54.425" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="845.688" y="755.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP R1→C</text>
+<line x1="190" y1="782" x2="1380" y2="782" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1390,782 1380,786.5 1380,777.5" fill="#333333"/>
+<rect x="1300.5" y="790" width="179" height="18" rx="4" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+<text x="1390" y="803" font-size="10" font-weight="normal" text-anchor="middle" fill="#3C3489">decide e responde com flow-mod</text>
+<rect x="100" y="820" width="1100" height="40" rx="8" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.2"/>
+<text x="650" y="837.575" font-size="11" font-weight="bold" text-anchor="middle" fill="#3C3489">Resultado em cada roteador:  RIB (todas as rotas aprendidas)  →  melhor por prefixo  →  FIB (tabela de repasse, busca LPM)</text>
+<text x="650" y="851.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#3C3489">uma cópia da FIB é instalada em cada porta de entrada · ICMP e ARP também rodam no roteador (veja a faixa V6)</text>
+<rect x="35" y="890" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="140" y="911.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook</text>
+<text x="140" y="925.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">host · camadas 1 a 5</text>
+<rect x="275" y="890" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="380" y="911.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Switch / AP</text>
+<text x="380" y="925.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">camadas 1 e 2</text>
+<rect x="515" y="890" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="620" y="911.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de casa</text>
+<text x="620" y="925.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">camadas 1 a 3 · NAT · DHCP</text>
+<rect x="775" y="890" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="880" y="911.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteadores</text>
+<text x="880" y="925.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">ISP, Internet, Google · 1 a 3</text>
+<rect x="1035" y="890" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1140" y="911.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">DNS do ISP</text>
+<text x="1140" y="925.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">resolvedor · 1 a 5</text>
+<rect x="1295" y="890" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1400" y="911.375" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Servidor web</text>
+<text x="1400" y="925.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">64.233.169.105 · 1 a 5</text>
+<text x="20" y="965" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">1   Entrar na rede (A10 acesso ao meio, A8 DHCP): o notebook ainda não tem IP</text>
+<rect x="129.487" y="976" width="501.025" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="139.487" y="992" font-size="12" font-weight="bold" text-anchor="start" fill="#222">1  DHCP Discover (broadcast)</text>
+<rect x="139.487" y="998" width="89.075" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="184.025" y="1011.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP Discover</text>
+<rect x="233.562" y="998" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="266.55" y="1011.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 68→67</text>
+<rect x="304.538" y="998" width="164.15" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="386.613" y="1011.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 0.0.0.0→255.255.255.255</text>
+<rect x="473.688" y="998" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="547.1" y="1011.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→FF:FF:FF:FF:FF:FF</text>
+<line x1="140" y1="1038" x2="610" y2="1038" stroke="#333333" stroke-width="1.6"/>
+<polygon points="620,1038 610,1042.5 610,1033.5" fill="#333333"/>
+<rect x="72.5" y="1046" width="135" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="1059" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">CSMA/CA: ganha o canal</text>
+<rect x="323.5" y="1046" width="113" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1059" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">aprende N · inunda</text>
+<rect x="126.6" y="1076" width="506.8" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="136.6" y="1092" font-size="12" font-weight="bold" text-anchor="start" fill="#222">2  DHCP Offer</text>
+<rect x="136.6" y="1098" width="158.375" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="215.787" y="1111.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP Offer: 192.168.1.101</text>
+<rect x="299.975" y="1098" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="332.963" y="1111.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 67→68</text>
+<rect x="370.95" y="1098" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="464.575" y="1111.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.1→255.255.255.255</text>
+<rect x="563.2" y="1098" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="593.3" y="1111.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
+<line x1="620" y1="1138" x2="150" y2="1138" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,1138 150,1133.5 150,1142.5" fill="#333333"/>
+<rect x="326.25" y="1146" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1159" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<rect x="132.375" y="1176" width="495.25" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="142.375" y="1192" font-size="12" font-weight="bold" text-anchor="start" fill="#222">3  DHCP Request (broadcast)</text>
+<rect x="142.375" y="1198" width="83.3" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="184.025" y="1211.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP Request</text>
+<rect x="230.675" y="1198" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="263.663" y="1211.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 68→67</text>
+<rect x="301.65" y="1198" width="164.15" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="383.725" y="1211.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 0.0.0.0→255.255.255.255</text>
+<rect x="470.8" y="1198" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="544.212" y="1211.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→FF:FF:FF:FF:FF:FF</text>
+<line x1="140" y1="1238" x2="610" y2="1238" stroke="#333333" stroke-width="1.6"/>
+<polygon points="620,1238 610,1242.5 610,1233.5" fill="#333333"/>
+<rect x="356.5" y="1246" width="47" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1259" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">inunda</text>
+<rect x="22.65" y="1276" width="714.7" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="32.65" y="1292" font-size="12" font-weight="bold" text-anchor="start" fill="#222">4  DHCP ACK</text>
+<rect x="32.65" y="1298" width="366.275" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="215.787" y="1311.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DHCP ACK: 192.168.1.101/24 · GW 192.168.1.1 · DNS 177.10.0.53</text>
+<rect x="403.925" y="1298" width="65.975" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="436.913" y="1311.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 67→68</text>
+<rect x="474.9" y="1298" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="568.525" y="1311.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.1→255.255.255.255</text>
+<rect x="667.15" y="1298" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="697.25" y="1311.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
+<line x1="620" y1="1338" x2="150" y2="1338" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,1338 150,1333.5 150,1342.5" fill="#333333"/>
+<rect x="50.5" y="1346" width="179" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="1359" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">agora tem IP, máscara, GW, DNS</text>
+<rect x="326.25" y="1346" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1359" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<text x="20" y="1413" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">2   ARP do gateway (A11): o destino é remoto, então o notebook precisa do MAC do roteador</text>
+<rect x="174.475" y="1424" width="411.05" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="184.475" y="1440" font-size="12" font-weight="bold" text-anchor="start" fill="#222">5  ARP Request (broadcast)</text>
+<rect x="184.475" y="1446" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="257.887" y="1459.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→FF:FF:FF:FF:FF:FF</text>
+<rect x="336.3" y="1446" width="239.225" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="455.912" y="1459.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: quem tem 192.168.1.1? Responda a N</text>
+<line x1="140" y1="1486" x2="610" y2="1486" stroke="#333333" stroke-width="1.6"/>
+<polygon points="620,1486 610,1490.5 610,1481.5" fill="#333333"/>
+<rect x="64.25" y="1494" width="151.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="1507" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">AND com a máscara: remoto</text>
+<rect x="323.5" y="1494" width="113" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1507" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">aprende N · inunda</text>
+<rect x="252.438" y="1524" width="255.125" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="262.438" y="1540" font-size="12" font-weight="bold" text-anchor="start" fill="#222">6  ARP Reply (unicast)</text>
+<rect x="262.438" y="1546" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="292.538" y="1559.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
+<rect x="327.637" y="1546" width="169.925" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="412.6" y="1559.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: 192.168.1.1 está em RL</text>
+<line x1="620" y1="1586" x2="150" y2="1586" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,1586 150,1581.5 150,1590.5" fill="#333333"/>
+<rect x="56" y="1594" width="168" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="1607" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">tabela ARP: 192.168.1.1 = RL</text>
+<rect x="326.25" y="1594" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1607" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<text x="20" y="1661" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">3   DNS (A3): UDP porta 53. A partir daqui o pacote atravessa o NAT e os roteadores</text>
+<rect x="380.825" y="1672" width="518.35" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="390.825" y="1688" font-size="12" font-weight="bold" text-anchor="start" fill="#222">7  DNS query (consulta recursiva ao resolvedor)</text>
+<rect x="390.825" y="1694" width="164.15" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="472.9" y="1707.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DNS query A www.google.com</text>
+<rect x="559.975" y="1694" width="83.3" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="601.625" y="1707.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 50000→53</text>
+<rect x="648.275" y="1694" width="175.7" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="736.125" y="1707.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→177.10.0.53</text>
+<rect x="828.975" y="1694" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="859.075" y="1707.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="140" y1="1734" x2="1130" y2="1734" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1140,1734 1130,1738.5 1130,1729.5" fill="#333333"/>
+<rect x="326.25" y="1742" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1755" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<rect x="533.25" y="1742" width="173.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="1755" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT: origem vira 177.10.20.30</text>
+<rect x="812.5" y="1742" width="135" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="1755" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">LPM · TTL−1 · MAC novo</text>
+<rect x="1075.25" y="1742" width="129.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1140" y="1755" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">cache? senão pergunta</text>
+<rect x="950" y="1772" width="380" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1140" y="1789.58" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Sem cache: raiz → TLD → autoritativo</text>
+<text x="1140" y="1803.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">consultas iterativas, UDP 53, o resolvedor cuida</text>
+<rect x="328.85" y="1824" width="622.3" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="338.85" y="1840" font-size="12" font-weight="bold" text-anchor="start" fill="#222">8  DNS response</text>
+<rect x="338.85" y="1846" width="198.8" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="438.25" y="1859.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">DNS resp: A 64.233.169.105 (TTL)</text>
+<rect x="542.65" y="1846" width="83.3" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="584.3" y="1859.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 53→50000</text>
+<rect x="630.95" y="1846" width="169.925" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="715.913" y="1859.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 177.10.0.53→177.10.20.30</text>
+<rect x="805.875" y="1846" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="873.513" y="1859.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
+<line x1="1140" y1="1886" x2="150" y2="1886" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,1886 150,1881.5 150,1890.5" fill="#333333"/>
+<rect x="326.25" y="1894" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="1907" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<rect x="538.75" y="1894" width="162.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="1907" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso → 192.168.1.101</text>
+<rect x="842.75" y="1894" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="1907" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">LPM · TTL−1</text>
+<rect x="67" y="1894" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="1907" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">guarda em cache pelo TTL</text>
+<text x="20" y="1961" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">4   Conexão TCP (A5): handshake de 3 vias, 1 RTT. O servidor identifica a conexão pela quádrupla</text>
+<rect x="546.312" y="1972" width="447.375" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="556.312" y="1988" font-size="12" font-weight="bold" text-anchor="start" fill="#222">9  SYN</text>
+<rect x="556.312" y="1994" width="164.15" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="638.388" y="2007.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · SYN · seq=x</text>
+<rect x="725.462" y="1994" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="821.975" y="2007.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
+<rect x="923.487" y="1994" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="953.587" y="2007.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="140" y1="2034" x2="1390" y2="2034" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,2034 1390,2038.5 1390,2029.5" fill="#333333"/>
+<rect x="67" y="2042" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="2055" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">connect(): porta efêmera</text>
+<rect x="326.25" y="2042" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="2055" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<rect x="552.5" y="2042" width="135" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2055" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT: 177.10.20.30:6001</text>
+<rect x="815.25" y="2042" width="129.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="2055" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos: LPM · TTL−1</text>
+<rect x="1335.25" y="2042" width="129.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1400" y="2055" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">accept(): novo socket</text>
+<rect x="474.125" y="2072" width="591.75" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="484.125" y="2088" font-size="12" font-weight="bold" text-anchor="start" fill="#222">10  SYN+ACK</text>
+<rect x="484.125" y="2094" width="239.225" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="603.737" y="2107.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 80→6001 · SYN+ACK · seq=y · ack=x+1</text>
+<rect x="728.35" y="2094" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="821.975" y="2107.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 64.233.169.105→177.10.20.30</text>
+<rect x="920.6" y="2094" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="988.238" y="2107.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
+<line x1="1400" y1="2134" x2="150" y2="2134" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,2134 150,2129.5 150,2138.5" fill="#333333"/>
+<rect x="851" y="2142" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="2155" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="558" y="2142" width="124" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2155" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso → :52114</text>
+<rect x="326.25" y="2142" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="2155" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<rect x="540.538" y="2172" width="458.925" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="550.538" y="2188" font-size="12" font-weight="bold" text-anchor="start" fill="#222">11  ACK</text>
+<rect x="550.538" y="2194" width="175.7" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="638.388" y="2207.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · ACK · ack=y+1</text>
+<rect x="731.238" y="2194" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="827.75" y="2207.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
+<rect x="929.263" y="2194" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="959.363" y="2207.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="140" y1="2234" x2="1390" y2="2234" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,2234 1390,2238.5 1390,2229.5" fill="#333333"/>
+<rect x="604.75" y="2242" width="30.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2255" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT</text>
+<rect x="851" y="2242" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="2255" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="1338" y="2242" width="124" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1400" y="2255" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">conexão estabelecida</text>
+<text x="20" y="2309" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">5   HTTP (A2) em cima do TCP, com confiabilidade, fluxo e congestionamento (A5, A6)</text>
+<rect x="412.65" y="2320" width="714.7" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="422.65" y="2336" font-size="12" font-weight="bold" text-anchor="start" fill="#222">12  HTTP GET</text>
+<rect x="422.65" y="2342" width="245" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="545.15" y="2355.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">GET /index.html HTTP/1.1 · Host · Cookie</text>
+<rect x="672.65" y="2342" width="181.475" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="763.388" y="2355.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · seq, ack, rwnd</text>
+<rect x="859.125" y="2342" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="955.638" y="2355.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
+<rect x="1057.15" y="2342" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="1087.25" y="2355.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="140" y1="2382" x2="1390" y2="2382" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,2382 1390,2386.5 1390,2377.5" fill="#333333"/>
+<rect x="64.25" y="2390" width="151.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="2403" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">cwnd = 1 MSS (slow start)</text>
+<rect x="604.75" y="2390" width="30.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2403" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT</text>
+<rect x="851" y="2390" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="2403" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="1338" y="2390" width="124" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1400" y="2403" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">demux pela quádrupla</text>
+<rect x="383.775" y="2420" width="772.45" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="393.775" y="2436" font-size="12" font-weight="bold" text-anchor="start" fill="#222">13  HTTP 200 OK + dados</text>
+<rect x="393.775" y="2442" width="193.025" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="490.287" y="2455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">HTTP 200 OK · HTML · Set-Cookie</text>
+<rect x="591.8" y="2442" width="221.9" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="702.75" y="2455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 80→6001 · janela min(cwnd, rwnd)</text>
+<rect x="818.7" y="2442" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="912.325" y="2455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 64.233.169.105→177.10.20.30</text>
+<rect x="1010.95" y="2442" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="1078.59" y="2455.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
+<line x1="1400" y1="2482" x2="150" y2="2482" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,2482 150,2477.5 150,2486.5" fill="#333333"/>
+<rect x="851" y="2490" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="2503" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="582.75" y="2490" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2503" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso</text>
+<rect x="67" y="2490" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="2503" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">navegador monta a página</text>
+<rect x="330" y="2520" width="880" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="770" y="2537.58" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Enquanto houver dados: segmentos de dados e ACKs cumulativos nos dois sentidos</text>
+<text x="770" y="2551.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">cwnd dobra por RTT até o ssthresh · 3 ACKs duplicados = retransmite · timeout = cwnd volta a 1</text>
+<text x="20" y="2609" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">6   Encerrar a conexão (A5): FIN e ACK nos dois sentidos</text>
+<rect x="569.413" y="2620" width="401.175" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="579.413" y="2636" font-size="12" font-weight="bold" text-anchor="start" fill="#222">14  FIN</text>
+<rect x="579.413" y="2642" width="117.95" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="638.388" y="2655.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · FIN</text>
+<rect x="702.363" y="2642" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="798.875" y="2655.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
+<rect x="900.388" y="2642" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="930.488" y="2655.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="140" y1="2682" x2="1390" y2="2682" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,2682 1390,2686.5 1390,2677.5" fill="#333333"/>
+<rect x="604.75" y="2690" width="30.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2703" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT</text>
+<rect x="851" y="2690" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="2703" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="520.325" y="2720" width="499.35" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="530.325" y="2736" font-size="12" font-weight="bold" text-anchor="start" fill="#222">15  ACK + FIN</text>
+<rect x="530.325" y="2742" width="146.825" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="603.738" y="2755.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 80→6001 · ACK + FIN</text>
+<rect x="682.15" y="2742" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="775.775" y="2755.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 64.233.169.105→177.10.20.30</text>
+<rect x="874.4" y="2742" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="942.038" y="2755.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
+<line x1="1400" y1="2782" x2="150" y2="2782" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,2782 150,2777.5 150,2786.5" fill="#333333"/>
+<rect x="851" y="2790" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="2803" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="582.75" y="2790" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2803" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso</text>
+<rect x="1351.75" y="2790" width="96.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1400" y="2803" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">libera o socket</text>
+<rect x="569.413" y="2820" width="401.175" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="579.413" y="2836" font-size="12" font-weight="bold" text-anchor="start" fill="#222">16  ACK</text>
+<rect x="579.413" y="2842" width="117.95" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="638.388" y="2855.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · ACK</text>
+<rect x="702.363" y="2842" width="193.025" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="798.875" y="2855.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105</text>
+<rect x="900.388" y="2842" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="930.488" y="2855.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="140" y1="2882" x2="1390" y2="2882" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,2882 1390,2886.5 1390,2877.5" fill="#333333"/>
+<rect x="86.25" y="2890" width="107.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="2903" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">TIME_WAIT (2·MSL)</text>
+<rect x="560.75" y="2890" width="118.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="2903" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT: entrada expira</text>
+<text x="24" y="2971" font-size="17" font-weight="bold" text-anchor="start" fill="#FFFFFF">Variações do caminho: o que muda quando o cenário não é o "caminho feliz"</text>
+<text x="24" y="2991" font-size="11.5" font-weight="normal" text-anchor="start" fill="#D3D1C7">Cada faixa V1 a V7 repete só a parte que muda, com as colunas (equipamentos) próprias do caso. Os IPs e MACs continuam inventados.</text>
+<text x="20" y="3035" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">V1   IPv6 (A8, A11): troca DHCP por SLAAC, ARP por NDP, e o NAT desaparece</text>
+<rect x="35" y="3046" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="140" y="3067.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook</text>
+<text x="140" y="3081.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">host · camadas 1 a 5</text>
+<rect x="275" y="3046" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="380" y="3067.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Switch / AP</text>
+<text x="380" y="3081.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">camadas 1 e 2</text>
+<rect x="515" y="3046" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="620" y="3067.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de casa</text>
+<text x="620" y="3081.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">sem NAT · envia RA</text>
+<rect x="775" y="3046" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="880" y="3067.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteadores</text>
+<text x="880" y="3081.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">ISP, Internet, Google · 1 a 3</text>
+<rect x="1035" y="3046" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1140" y="3067.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">DNS do ISP</text>
+<text x="1140" y="3081.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">resolvedor · 1 a 5</text>
+<rect x="1295" y="3046" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1400" y="3067.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Servidor web</text>
+<text x="1400" y="3081.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">2001:db8:9::80</text>
+<rect x="107.225" y="3100" width="545.55" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="117.225" y="3116" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V1.1  Router Solicitation (no lugar do DHCP Discover)</text>
+<rect x="117.225" y="3122" width="100.625" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="167.537" y="3135.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMPv6 tipo 133</text>
+<rect x="222.85" y="3122" width="268.1" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="356.9" y="3135.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IPv6 fe80::N → ff02::2 (todos os roteadores)</text>
+<rect x="495.95" y="3122" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="569.362" y="3135.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→33:33:00:00:00:02</text>
+<line x1="140" y1="3162" x2="610" y2="3162" stroke="#333333" stroke-width="1.6"/>
+<polygon points="620,3162 610,3166.5 610,3157.5" fill="#333333"/>
+<rect x="34" y="3170" width="212" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="3183" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">cria o endereço link-local fe80::/64</text>
+<rect x="323.5" y="3170" width="113" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="3183" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">inunda o multicast</text>
+<rect x="40.8125" y="3200" width="678.375" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="50.8125" y="3216" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V1.2  Router Advertisement (SLAAC)</text>
+<rect x="50.8125" y="3222" width="348.95" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="225.287" y="3235.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMPv6 tipo 134: prefixo 2001:db8:1:1::/64 · gateway · DNS</text>
+<rect x="404.762" y="3222" width="146.825" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="478.175" y="3235.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IPv6 fe80::RL → ff02::1</text>
+<rect x="556.587" y="3222" width="152.6" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="632.888" y="3235.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→33:33:00:00:00:01</text>
+<line x1="620" y1="3262" x2="150" y2="3262" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,3262 150,3257.5 150,3266.5" fill="#333333"/>
+<rect x="50.5" y="3270" width="179" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="3283" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">IP = prefixo + ID da interface</text>
+<rect x="63.9125" y="3300" width="632.175" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="73.9125" y="3316" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V1.3  Neighbor Solicitation (NDP, no lugar do ARP)</text>
+<rect x="73.9125" y="3322" width="204.575" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="176.2" y="3335.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMPv6 tipo 135: quem é fe80::RL?</text>
+<rect x="283.487" y="3322" width="250.775" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="408.875" y="3335.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IPv6 → ff02::1:ffXX:XXXX (solicited-node)</text>
+<rect x="539.262" y="3322" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="612.675" y="3335.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→33:33:FF:XX:XX:XX</text>
+<line x1="140" y1="3362" x2="610" y2="3362" stroke="#333333" stroke-width="1.6"/>
+<polygon points="620,3362 610,3366.5 610,3357.5" fill="#333333"/>
+<rect x="293.25" y="3370" width="173.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="380" y="3383" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">multicast só a quem interessa</text>
+<rect x="162.087" y="3400" width="435.825" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="172.087" y="3416" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V1.4  Neighbor Advertisement</text>
+<rect x="172.087" y="3422" width="210.35" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="277.262" y="3435.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMPv6 tipo 136: RL está em MAC_RL</text>
+<rect x="387.438" y="3422" width="135.275" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="455.075" y="3435.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IPv6 RL → N (unicast)</text>
+<rect x="527.712" y="3422" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="557.812" y="3435.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
+<line x1="620" y1="3462" x2="150" y2="3462" stroke="#333333" stroke-width="1.6"/>
+<polygon points="140,3462 150,3457.5 150,3466.5" fill="#333333"/>
+<rect x="53.25" y="3470" width="173.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="140" y="3483" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">tabela de vizinhos preenchida</text>
+<rect x="503" y="3500" width="534" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="513" y="3516" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V1.5  TCP SYN em IPv6 (o DNS pede o registro AAAA)</text>
+<rect x="513" y="3522" width="117.95" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="571.975" y="3535.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80 · SYN</text>
+<rect x="635.95" y="3522" width="325.85" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="798.875" y="3535.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IPv6 2001:db8:1:1::101 → 2001:db8:9::80 · hop limit 64</text>
+<rect x="966.8" y="3522" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="996.9" y="3535.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="140" y1="3562" x2="1390" y2="3562" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,3562 1390,3566.5 1390,3557.5" fill="#333333"/>
+<rect x="541.5" y="3570" width="157" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="620" y="3583" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">SEM NAT: a origem não muda</text>
+<rect x="782.25" y="3570" width="195.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="880" y="3583" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">LPM · hop limit−1 · não fragmenta</text>
+<rect x="1371" y="3570" width="58" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1400" y="3583" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">accept()</text>
+<rect x="270" y="3600" width="1000" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="770" y="3617.58" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Cabeçalho IPv6: fixo de 40 bytes, sem checksum e sem fragmentação nos roteadores (só a origem fragmenta)</text>
+<text x="770" y="3631.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">TTL vira hop limit · 2^128 endereços tornam o NAT desnecessário · IPv4 e IPv6 convivem por pilha dupla ou túnel</text>
+<text x="20" y="3689" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">V2   Destino na mesma LAN (A7, A11): não existe roteador no caminho</text>
+<rect x="95" y="3700" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="200" y="3721.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook N</text>
+<text x="200" y="3735.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">192.168.1.101/24</text>
+<rect x="455" y="3700" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="560" y="3721.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Switch</text>
+<text x="560" y="3735.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">só enlace</text>
+<rect x="815" y="3700" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="920" y="3721.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Host B</text>
+<text x="920" y="3735.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">192.168.1.102/24</text>
+<rect x="1175" y="3700" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1280" y="3721.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de casa</text>
+<text x="1280" y="3735.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">não participa</text>
+<rect x="344.8" y="3754" width="430.4" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="354.8" y="3770" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V2.1  ARP Request (broadcast) pelo MAC do PRÓPRIO destino</text>
+<rect x="354.8" y="3776" width="146.825" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="428.213" y="3789.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→FF:FF:FF:FF:FF:FF</text>
+<rect x="506.625" y="3776" width="175.7" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="594.475" y="3789.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: quem tem 192.168.1.102?</text>
+<line x1="200" y1="3816" x2="910" y2="3816" stroke="#333333" stroke-width="1.6"/>
+<polygon points="920,3816 910,3820.5 910,3811.5" fill="#333333"/>
+<rect x="77.5" y="3824" width="245" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="200" y="3837" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">AND com a máscara: MESMA rede, sem gateway</text>
+<rect x="536.5" y="3824" width="47" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="560" y="3837" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">inunda</text>
+<rect x="1231.75" y="3824" width="96.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="1280" y="3837" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">recebe e ignora</text>
+<rect x="420.887" y="3854" width="278.225" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="430.887" y="3870" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V2.2  ARP Reply (unicast)</text>
+<rect x="430.887" y="3876" width="54.425" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="458.1" y="3889.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth B→N</text>
+<rect x="490.312" y="3876" width="198.8" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="589.712" y="3889.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: 192.168.1.102 está em MAC_B</text>
+<line x1="920" y1="3916" x2="210" y2="3916" stroke="#333333" stroke-width="1.6"/>
+<polygon points="200,3916 210,3911.5 210,3920.5" fill="#333333"/>
+<rect x="506.25" y="3924" width="107.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="560" y="3937" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha por MAC</text>
+<rect x="127" y="3924" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="200" y="3937" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">tabela ARP: .102 = MAC_B</text>
+<rect x="316.1" y="3954" width="487.8" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="326.1" y="3970" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V2.3  Dados direto (ex.: TCP SYN)</text>
+<rect x="326.1" y="3976" width="83.3" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="367.75" y="3989.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80</text>
+<rect x="414.4" y="3976" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="508.025" y="3989.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→192.168.1.102</text>
+<rect x="606.65" y="3976" width="187.25" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="700.275" y="3989.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→B (MAC do destino final)</text>
+<line x1="200" y1="4016" x2="910" y2="4016" stroke="#333333" stroke-width="1.6"/>
+<polygon points="920,4016 910,4020.5 910,4011.5" fill="#333333"/>
+<rect x="476" y="4024" width="168" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="560" y="4037" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">encaminha só pela porta de B</text>
+<rect x="1231.75" y="4024" width="96.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="1280" y="4037" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">não vê o quadro</text>
+<rect x="896.5" y="4024" width="47" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="920" y="4037" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">recebe</text>
+<rect x="110" y="4054" width="900" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="560" y="4071.58" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Regra de decisão: IP de destino na minha sub-rede ⇒ ARP do destino · fora dela ⇒ ARP do gateway</text>
+<text x="560" y="4085.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">Sem roteador: não há NAT, o TTL não muda e o MAC de destino é o do host final</text>
+<text x="20" y="4143" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">V3   Fragmentação, MTU e ICMP (A7, A9): datagrama de 4000 B, MTU do enlace = 1500 B</text>
+<rect x="95" y="4154" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="200" y="4175.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook N</text>
+<text x="200" y="4189.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">envia 4000 B (UDP)</text>
+<rect x="455" y="4154" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="560" y="4175.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de casa</text>
+<text x="560" y="4189.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">não remonta</text>
+<rect x="815" y="4154" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="920" y="4175.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteadores</text>
+<text x="920" y="4189.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">tratam cada fragmento</text>
+<rect x="1175" y="4154" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1280" y="4175.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Destino</text>
+<text x="1280" y="4189.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">único que remonta</text>
+<rect x="460.612" y="4208" width="558.775" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="470.612" y="4224" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V3.1  Fragmento 1</text>
+<rect x="470.612" y="4230" width="233.45" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="587.337" y="4243.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP len 1500 · ID=777 · MF=1 · offset 0</text>
+<rect x="709.062" y="4230" width="146.825" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="782.475" y="4243.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 5000→9000 (só aqui)</text>
+<rect x="860.888" y="4230" width="83.3" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="902.538" y="4243.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">dados 1480 B</text>
+<rect x="949.188" y="4230" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="979.288" y="4243.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="200" y1="4270" x2="1270" y2="4270" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1280,4270 1270,4274.5 1270,4265.5" fill="#333333"/>
+<rect x="116" y="4278" width="168" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="200" y="4291" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">4000 B &gt; MTU 1500: fragmenta</text>
+<rect x="528.25" y="4278" width="63.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="560" y="4291" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">encaminha</text>
+<rect x="888.25" y="4278" width="63.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="920" y="4291" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">encaminha</text>
+<rect x="498.987" y="4308" width="482.025" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="508.987" y="4324" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V3.2  Fragmento 2</text>
+<rect x="508.987" y="4330" width="308.525" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="663.25" y="4343.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP len 1500 · ID=777 · MF=1 · offset 185 (1480 / 8)</text>
+<rect x="822.513" y="4330" width="83.3" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="864.163" y="4343.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">dados 1480 B</text>
+<rect x="910.812" y="4330" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="940.913" y="4343.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="200" y1="4370" x2="1270" y2="4370" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1280,4370 1270,4374.5 1270,4365.5" fill="#333333"/>
+<rect x="528.25" y="4378" width="63.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="560" y="4391" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">encaminha</text>
+<rect x="888.25" y="4378" width="63.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="920" y="4391" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">encaminha</text>
+<rect x="530.75" y="4408" width="418.5" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="540.75" y="4424" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V3.3  Fragmento 3 (último)</text>
+<rect x="540.75" y="4430" width="245" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="663.25" y="4443.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP len 1040 · ID=777 · MF=0 · offset 370</text>
+<rect x="790.75" y="4430" width="83.3" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="832.4" y="4443.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">dados 1020 B</text>
+<rect x="879.05" y="4430" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="909.15" y="4443.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="200" y1="4470" x2="1270" y2="4470" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1280,4470 1270,4474.5 1270,4465.5" fill="#333333"/>
+<rect x="1209.75" y="4478" width="140.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1280" y="4491" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">remonta por ID + offset</text>
+<rect x="70" y="4508" width="1060" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="600" y="4525.57" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Se UM fragmento se perde, o destino descarta TODOS: o IP não retransmite, TCP ou aplicação reenviam o datagrama inteiro</text>
+<text x="600" y="4539.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">por isso fragmentar é caro · 1480 + 1480 + 1020 = 3980 B de dados (4000 − 20 de cabeçalho)</text>
+<rect x="298.775" y="4560" width="522.45" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="308.775" y="4576" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V3.4  ICMP: fragmentação necessária (quando DF=1)</text>
+<rect x="308.775" y="4582" width="268.1" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="442.825" y="4595.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMP tipo 3 código 4 · MTU do próximo enlace</text>
+<rect x="581.875" y="4582" width="89.075" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="626.413" y="4595.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP roteador→N</text>
+<rect x="675.95" y="4582" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="743.588" y="4595.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth muda a cada salto</text>
+<line x1="920" y1="4622" x2="210" y2="4622" stroke="#333333" stroke-width="1.6"/>
+<polygon points="200,4622 210,4617.5 210,4626.5" fill="#333333"/>
+<rect x="99.5" y="4630" width="201" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="200" y="4643" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">Path MTU Discovery: reduz o pacote</text>
+<rect x="844.25" y="4630" width="151.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="920" y="4643" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">descartou o pacote grande</text>
+<text x="20" y="4697" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">V4   VPN em modo túnel (A11): um pacote IP dentro de outro pacote IP</text>
+<rect x="50" y="4708" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="160" y="4729.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook</text>
+<text x="160" y="4743.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">app · TUN · cliente VPN</text>
+<rect x="340" y="4708" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="450" y="4729.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de casa</text>
+<text x="450" y="4743.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">NAT</text>
+<rect x="620" y="4708" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="730" y="4729.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Internet</text>
+<text x="730" y="4743.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">só vê o IP externo</text>
+<rect x="940" y="4708" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1050" y="4729.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Gateway VPN</text>
+<text x="1050" y="4743.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">200.1.1.1</text>
+<rect x="1270" y="4708" width="220" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1380" y="4729.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Servidor interno</text>
+<text x="1380" y="4743.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">10.0.0.5</text>
+<rect x="285.188" y="4762" width="639.625" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="295.188" y="4778" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V4.1  Negociação do túnel (IKE): autentica e troca chaves</text>
+<rect x="295.188" y="4784" width="227.675" height="18" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+<text x="409.025" y="4797.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#633806">IKE: identidades + chaves → cria a SA</text>
+<rect x="527.862" y="4784" width="152.6" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="604.162" y="4797.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP 500 (4500 se há NAT)</text>
+<rect x="685.462" y="4784" width="164.15" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="767.538" y="4797.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→200.1.1.1</text>
+<rect x="854.612" y="4784" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="884.712" y="4797.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="160" y1="4824" x2="1040" y2="4824" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1050,4824 1040,4828.5 1040,4819.5" fill="#333333"/>
+<rect x="415.5" y="4832" width="69" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="450" y="4845" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT normal</text>
+<rect x="701" y="4832" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="730" y="4845" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="1010" y="4832" width="80" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1050" y="4845" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">túnel pronto</text>
+<rect x="200.612" y="4862" width="808.775" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="210.612" y="4878" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V4.2  Pacote ENCAPSULADO e cifrado (ida)</text>
+<rect x="210.612" y="4884" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="240.712" y="4897.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<rect x="275.812" y="4884" width="210.35" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="380.987" y="4897.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP EXTERNO 192.168.1.101→200.1.1.1</text>
+<rect x="491.162" y="4884" width="112.175" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="547.25" y="4897.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">ESP (IP proto 50)</text>
+<rect x="608.337" y="4884" width="233.45" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="725.062" y="4897.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">[cifrado] IP INTERNO 10.0.1.9→10.0.0.5</text>
+<rect x="846.788" y="4884" width="152.6" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="923.088" y="4897.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">[cifrado] TCP →80 + HTTP</text>
+<line x1="160" y1="4924" x2="1040" y2="4924" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1050,4924 1040,4928.5 1040,4919.5" fill="#333333"/>
+<rect x="73.25" y="4932" width="173.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="160" y="4945" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">app → TUN → cliente VPN cifra</text>
+<rect x="388" y="4932" width="124" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="450" y="4945" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT só no IP externo</text>
+<rect x="676.25" y="4932" width="107.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="730" y="4945" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">não lê o conteúdo</text>
+<rect x="971.5" y="4932" width="157" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1050" y="4945" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">decifra, tira o IP externo</text>
+<rect x="1028.6" y="4962" width="372.8" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="1038.6" y="4978" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V4.3  Pacote original entregue na rede da empresa</text>
+<rect x="1038.6" y="4984" width="83.3" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="1080.25" y="4997.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 52114→80</text>
+<rect x="1126.9" y="4984" width="129.5" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="1191.65" y="4997.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 10.0.1.9→10.0.0.5</text>
+<rect x="1261.4" y="4984" width="77.525" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="1300.16" y="4997.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth GW→SERV</text>
+<line x1="1050" y1="5024" x2="1370" y2="5024" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1380,5024 1370,5028.5 1370,5019.5" fill="#333333"/>
+<rect x="1290.5" y="5032" width="179" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1380" y="5045" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">vê o notebook como host da LAN</text>
+<rect x="1054.84" y="5062" width="320.325" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="1064.84" y="5078" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V4.4  Resposta normal do servidor interno</text>
+<rect x="1064.84" y="5084" width="83.3" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="1106.49" y="5097.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">TCP 80→52114</text>
+<rect x="1153.14" y="5084" width="129.5" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="1217.89" y="5097.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 10.0.0.5→10.0.1.9</text>
+<rect x="1287.64" y="5084" width="77.525" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="1326.4" y="5097.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth SERV→GW</text>
+<line x1="1380" y1="5124" x2="1060" y2="5124" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1050,5124 1060,5119.5 1060,5128.5" fill="#333333"/>
+<rect x="996.25" y="5132" width="107.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1050" y="5145" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">cifra e encapsula</text>
+<rect x="282.3" y="5162" width="645.4" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="292.3" y="5178" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V4.5  Resposta ENCAPSULADA (volta)</text>
+<rect x="292.3" y="5184" width="204.575" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="394.587" y="5197.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP EXTERNO 200.1.1.1→177.10.20.30</text>
+<rect x="501.875" y="5184" width="31.325" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="517.538" y="5197.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">ESP</text>
+<rect x="538.2" y="5184" width="233.45" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="654.925" y="5197.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">[cifrado] IP INTERNO 10.0.0.5→10.0.1.9</text>
+<rect x="776.65" y="5184" width="141.05" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="847.175" y="5197.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">[cifrado] TCP 80→52114</text>
+<line x1="1050" y1="5224" x2="170" y2="5224" stroke="#333333" stroke-width="1.6"/>
+<polygon points="160,5224 170,5219.5 170,5228.5" fill="#333333"/>
+<rect x="701" y="5232" width="58" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="730" y="5245" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">n saltos</text>
+<rect x="412.75" y="5232" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="450" y="5245" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso</text>
+<rect x="78.75" y="5232" width="162.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="160" y="5245" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">decifra: TUN entrega ao app</text>
+<rect x="200" y="5262" width="1060" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="730" y="5279.57" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">TUN = interface virtual de camada 3 (pacotes IP, roteia) · TAP = camada 2 (quadros Ethernet, faz bridge, carrega até ARP e broadcast)</text>
+<text x="730" y="5293.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">custo da VPN: cabeçalho extra ⇒ MTU efetiva menor · o ISP não consegue ver o conteúdo</text>
+<text x="20" y="5351" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">V5   VLAN, trunk 802.1Q e STP (A11): um switch físico vira vários domínios de broadcast</text>
+<rect x="50" y="5362" width="200" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="150" y="5383.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Host A</text>
+<text x="150" y="5397.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">VLAN 10</text>
+<rect x="300" y="5362" width="200" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="400" y="5383.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Switch 1</text>
+<text x="400" y="5397.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">acesso + trunk</text>
+<rect x="550" y="5362" width="200" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="650" y="5383.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Switch 2</text>
+<text x="650" y="5397.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">acesso + trunk</text>
+<rect x="800" y="5362" width="200" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="900" y="5383.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Host B</text>
+<text x="900" y="5397.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">VLAN 10</text>
+<rect x="1050" y="5362" width="200" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1150" y="5383.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Host C</text>
+<text x="1150" y="5397.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">VLAN 20</text>
+<rect x="1300" y="5362" width="200" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1400" y="5383.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador</text>
+<text x="1400" y="5397.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">subinterfaces .10 e .20</text>
+<rect x="29.05" y="5416" width="491.9" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="39.05" y="5432" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V5.1  ARP Request (broadcast) na VLAN 10</text>
+<rect x="39.05" y="5438" width="314.3" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="196.2" y="5451.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth A→FF:FF:FF:FF:FF:FF (sem tag na porta de acesso)</text>
+<rect x="358.35" y="5438" width="152.6" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="434.65" y="5451.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: quem tem 10.0.10.2?</text>
+<line x1="150" y1="5478" x2="390" y2="5478" stroke="#333333" stroke-width="1.6"/>
+<polygon points="400,5478 390,5482.5 390,5473.5" fill="#333333"/>
+<rect x="291.25" y="5486" width="217.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="400" y="5499" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">inunda só portas da VLAN 10 e o trunk</text>
+<rect x="287.712" y="5516" width="474.575" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="297.712" y="5532" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V5.2  No trunk: o quadro ganha a tag 802.1Q</text>
+<rect x="297.712" y="5538" width="296.975" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="446.2" y="5551.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth A→FF:..:FF · TAG 802.1Q: TPID 0x8100 · VID=10</text>
+<rect x="599.688" y="5538" width="152.6" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="675.987" y="5551.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ARP: quem tem 10.0.10.2?</text>
+<line x1="400" y1="5578" x2="640" y2="5578" stroke="#333333" stroke-width="1.6"/>
+<polygon points="650,5578 640,5582.5 640,5573.5" fill="#333333"/>
+<rect x="563.25" y="5586" width="173.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="650" y="5599" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">tira a tag; entrega à VLAN 10</text>
+<rect x="846.25" y="5586" width="107.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="900" y="5599" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">recebe e responde</text>
+<rect x="1074.25" y="5586" width="151.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1150" y="5599" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">NÃO recebe: outro domínio</text>
+<rect x="545.4" y="5616" width="459.2" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="555.4" y="5632" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V5.3  A (VLAN 10) fala com C (VLAN 20): só passa por roteador</text>
+<rect x="555.4" y="5638" width="227.675" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="669.237" y="5651.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth A→MAC do roteador (GW da VLAN 10)</text>
+<rect x="788.075" y="5638" width="141.05" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="858.6" y="5651.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 10.0.10.1→10.0.20.3</text>
+<line x1="150" y1="5678" x2="1390" y2="5678" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,5678 1390,5682.5 1390,5673.5" fill="#333333"/>
+<rect x="349" y="5686" width="102" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="400" y="5699" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">trunk com tag 10</text>
+<rect x="599" y="5686" width="102" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="650" y="5699" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">trunk com tag 10</text>
+<rect x="1332.5" y="5686" width="135" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="1400" y="5699" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">subinterface .10 · LPM</text>
+<rect x="1101.24" y="5716" width="347.525" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="1111.24" y="5732" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V5.4  Roteador entrega pela VLAN 20</text>
+<rect x="1111.24" y="5738" width="135.275" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="1178.88" y="5751.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→C · TAG VID=20</text>
+<rect x="1251.51" y="5738" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="1345.14" y="5751.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 10.0.10.1→10.0.20.3 · TTL−1</text>
+<line x1="1400" y1="5778" x2="1160" y2="5778" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1150,5778 1160,5773.5 1160,5782.5" fill="#333333"/>
+<rect x="568.75" y="5786" width="162.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="650" y="5799" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">tira a tag 20, entrega ao C</text>
+<rect x="1126.5" y="5786" width="47" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1150" y="5799" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">recebe</text>
+<rect x="30" y="5816" width="1240" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="650" y="5833.57" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Porta de ACESSO = uma VLAN só, sem tag · Porta de TRUNK = várias VLANs, com tag de 4 bytes (VID de 12 bits)</text>
+<text x="650" y="5847.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">STP: com enlaces redundantes entre switches o broadcast circularia para sempre (quadro não tem TTL). BPDUs elegem o switch raiz (menor ID) e BLOQUEIAM as portas que fechariam o laço</text>
+<text x="20" y="5905" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">V6   ICMP: ping e traceroute (A9): o roteador também gera mensagens quando descarta um pacote</text>
+<rect x="95" y="5916" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="200" y="5937.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook</text>
+<text x="200" y="5951.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">origem</text>
+<rect x="415" y="5916" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="520" y="5937.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador de casa</text>
+<text x="520" y="5951.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">salto 1</text>
+<rect x="735" y="5916" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="840" y="5937.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador do ISP</text>
+<text x="840" y="5951.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">salto 2</text>
+<rect x="1055" y="5916" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1160" y="5937.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Roteador da Internet</text>
+<text x="1160" y="5951.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">salto n</text>
+<rect x="1295" y="5916" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1400" y="5937.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Servidor web</text>
+<text x="1400" y="5951.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">destino</text>
+<rect x="116.1" y="5970" width="487.8" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="126.1" y="5986" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V6.1  traceroute: sonda UDP com TTL = 1</text>
+<rect x="126.1" y="5992" width="158.375" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="205.287" y="6005.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP → porta alta (33434…)</text>
+<rect x="289.475" y="5992" width="239.225" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="409.088" y="6005.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.101→64.233.169.105 · TTL=1</text>
+<rect x="533.7" y="5992" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="563.8" y="6005.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="200" y1="6032" x2="510" y2="6032" stroke="#333333" stroke-width="1.6"/>
+<polygon points="520,6032 510,6036.5 510,6027.5" fill="#333333"/>
+<rect x="460.75" y="6040" width="118.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="520" y="6053" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">TTL−1 = 0: descarta</text>
+<rect x="104.55" y="6070" width="510.9" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="114.55" y="6086" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V6.2  ICMP Time Exceeded</text>
+<rect x="114.55" y="6092" width="314.3" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="271.7" y="6105.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMP tipo 11 código 0 · cabeçalho do pacote original</text>
+<rect x="433.85" y="6092" width="106.4" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="487.05" y="6105.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 192.168.1.1→N</text>
+<rect x="545.25" y="6092" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="575.35" y="6105.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth RL→N</text>
+<line x1="520" y1="6132" x2="210" y2="6132" stroke="#333333" stroke-width="1.6"/>
+<polygon points="200,6132 210,6127.5 210,6136.5" fill="#333333"/>
+<rect x="105" y="6140" width="190" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="200" y="6153" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">descobre o 1º salto e mede o RTT</text>
+<rect x="336.737" y="6170" width="366.525" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="346.737" y="6186" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V6.3  mesma sonda com TTL = 2 (depois 3, 4, ...)</text>
+<rect x="346.737" y="6192" width="106.4" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="399.937" y="6205.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP → porta alta</text>
+<rect x="458.137" y="6192" width="169.925" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="543.1" y="6205.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP N→64.233.169.105 · TTL=2</text>
+<rect x="633.062" y="6192" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="663.163" y="6205.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="200" y1="6232" x2="830" y2="6232" stroke="#333333" stroke-width="1.6"/>
+<polygon points="840,6232 830,6236.5 830,6227.5" fill="#333333"/>
+<rect x="463.5" y="6240" width="113" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="520" y="6253" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">TTL 2→1, encaminha</text>
+<rect x="764.25" y="6240" width="151.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="840" y="6253" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">TTL 1→0: descarta e avisa</text>
+<rect x="608.913" y="6270" width="382.175" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="618.913" y="6286" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V6.4  sonda final chega ao destino</text>
+<rect x="618.913" y="6292" width="187.25" height="18" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+<text x="712.538" y="6305.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#712B13">UDP → porta que ninguém escuta</text>
+<rect x="811.163" y="6292" width="169.925" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="896.125" y="6305.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP N→64.233.169.105 · TTL=n</text>
+<line x1="200" y1="6332" x2="1390" y2="6332" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,6332 1390,6336.5 1390,6327.5" fill="#333333"/>
+<rect x="1313.25" y="6340" width="173.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1400" y="6353" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">porta fechada: avisa por ICMP</text>
+<rect x="568.487" y="6370" width="463.025" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="578.487" y="6386" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V6.5  ICMP Destination Unreachable (fim do traceroute)</text>
+<rect x="578.487" y="6392" width="250.775" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="703.875" y="6405.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMP tipo 3 código 3 (porta inalcançável)</text>
+<rect x="834.262" y="6392" width="187.25" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="927.887" y="6405.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">IP 64.233.169.105→177.10.20.30</text>
+<line x1="1400" y1="6432" x2="210" y2="6432" stroke="#333333" stroke-width="1.6"/>
+<polygon points="200,6432 210,6427.5 210,6436.5" fill="#333333"/>
+<rect x="482.75" y="6440" width="74.5" height="18" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1"/>
+<text x="520" y="6453" font-size="10" font-weight="normal" text-anchor="middle" fill="#085041">NAT reverso</text>
+<rect x="127" y="6440" width="146" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="200" y="6453" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">chegou: caminho completo</text>
+<rect x="574" y="6470" width="452" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="584" y="6486" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V6.6  ping: ICMP Echo Request (Echo Reply, tipo 0, na volta)</text>
+<rect x="584" y="6492" width="262.325" height="18" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="1"/>
+<text x="715.163" y="6505.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#0C447C">ICMP tipo 8 · id, seq · IP N→64.233.169.105</text>
+<rect x="851.325" y="6492" width="60.2" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="881.425" y="6505.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">Eth N→RL</text>
+<line x1="200" y1="6532" x2="1390" y2="6532" stroke="#333333" stroke-width="1.6"/>
+<polygon points="1400,6532 1390,6536.5 1390,6527.5" fill="#333333"/>
+<rect x="1340.75" y="6540" width="118.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1400" y="6553" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">responde com tipo 0</text>
+<text x="20" y="6607" font-size="13" font-weight="bold" text-anchor="start" fill="#2C2C2A">V7   Acesso ao meio no enlace (A10): o que acontece ANTES de cada quadro sair</text>
+<rect x="155" y="6618" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="260" y="6639.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Notebook N</text>
+<text x="260" y="6653.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">Wi-Fi</text>
+<rect x="595" y="6618" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="700" y="6639.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">AP / roteador de casa</text>
+<text x="700" y="6653.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">ponto de acesso</text>
+<rect x="1035" y="6618" width="210" height="46" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="1140" y="6639.38" font-size="13" font-weight="bold" text-anchor="middle" fill="#444441">Host H</text>
+<text x="1140" y="6653.65" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">escondido de N</text>
+<rect x="257.6" y="6672" width="444.8" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="267.6" y="6688" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V7.1  CSMA/CA: espera DIFS + backoff e envia RTS (opcional)</text>
+<rect x="267.6" y="6694" width="210.35" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="372.775" y="6707.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">RTS: duração do que vai transmitir</text>
+<line x1="260" y1="6734" x2="690" y2="6734" stroke="#333333" stroke-width="1.6"/>
+<polygon points="700,6734 690,6738.5 690,6729.5" fill="#333333"/>
+<rect x="195.25" y="6742" width="129.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="260" y="6755" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">escuta o canal: livre</text>
+<rect x="1072.5" y="6742" width="135" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1140" y="6755" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">não ouve N (escondido)</text>
+<rect x="286.4" y="6772" width="387.2" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="296.4" y="6788" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V7.2  CTS: todos que ouvem o AP adiam a transmissão</text>
+<rect x="296.4" y="6794" width="129.5" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="361.15" y="6807.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">CTS: reserva o canal</text>
+<line x1="700" y1="6834" x2="270" y2="6834" stroke="#333333" stroke-width="1.6"/>
+<polygon points="260,6834 270,6829.5 270,6838.5" fill="#333333"/>
+<rect x="1050.5" y="6842" width="179" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="1140" y="6855" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">ouve o CTS e fica quieto (NAV)</text>
+<rect x="304.4" y="6872" width="351.2" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="314.4" y="6888" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V7.3  Quadro de dados (o pacote IP vai dentro)</text>
+<rect x="314.4" y="6894" width="204.575" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="416.688" y="6907.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">quadro 802.11: MAC N → AP · dados</text>
+<line x1="260" y1="6934" x2="690" y2="6934" stroke="#333333" stroke-width="1.6"/>
+<polygon points="700,6934 690,6938.5 690,6929.5" fill="#333333"/>
+<rect x="662.75" y="6942" width="74.5" height="18" rx="4" fill="#F1EFE8" stroke="#888780" stroke-width="1"/>
+<text x="700" y="6955" font-size="10" font-weight="normal" text-anchor="middle" fill="#444441">confere CRC</text>
+<rect x="297.2" y="6972" width="365.6" height="46" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+<text x="307.2" y="6988" font-size="12" font-weight="bold" text-anchor="start" fill="#222">V7.4  ACK de enlace (sem ACK, N refaz o backoff)</text>
+<rect x="307.2" y="6994" width="71.75" height="18" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="1"/>
+<text x="343.075" y="7007.2" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#27500A">ACK 802.11</text>
+<line x1="700" y1="7034" x2="270" y2="7034" stroke="#333333" stroke-width="1.6"/>
+<polygon points="260,7034 270,7029.5 270,7038.5" fill="#333333"/>
+<rect x="233.75" y="7042" width="52.5" height="18" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1"/>
+<text x="260" y="7055" font-size="10" font-weight="normal" text-anchor="middle" fill="#2C2C2A">sucesso</text>
+<rect x="100" y="7072" width="1200" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+<text x="700" y="7089.57" font-size="11" font-weight="bold" text-anchor="middle" fill="#444441">Wi-Fi não detecta colisão (não escuta enquanto transmite) ⇒ evita (CSMA/CA) · Ethernet half-duplex detecta (CSMA/CD) e usa backoff exponencial</text>
+<text x="700" y="7103.35" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#444441">Ethernet moderna com switch é full-duplex: sem colisão, sem CSMA/CD</text>
 </svg>

@@ -30,8 +30,8 @@ No começo o notebook **não tem IP**, **não sabe o MAC do gateway** e **não s
 | Elemento | Significado |
 |---|---|
 | **Colunas** (de cima para baixo, linhas pontilhadas) | cada coluna é **um equipamento**; o texto sob o nome diz **até que camada** ele chega |
-| **Faixas horizontais** (numeradas de 0 a 6) | as **fases**, na ordem em que acontecem; o tempo corre **para baixo** |
-| **Seta** | **uma mensagem**, numerada de 1 a 16, indo do emissor ao receptor |
+| **Faixas horizontais** (0 a 6 = caminho principal; **V1 a V7** = variações) | as **fases**, na ordem em que acontecem; o tempo corre **para baixo**. As faixas **V** têm **colunas próprias** (cabeçalho repetido) |
+| **Seta** | **uma mensagem**: 1 a 16 no caminho principal, `0.x` na faixa 0 e `Vn.x` nas variações |
 | **Cartão sobre a seta** | os **cabeçalhos da mensagem**, um chip por camada |
 | **Etiquetas sob a seta** | **o que cada equipamento faz** com a mensagem |
 | **Notas cinza grandes** | explicações que valem para mais de uma mensagem |
@@ -53,7 +53,7 @@ No começo o notebook **não tem IP**, **não sabe o MAC do gateway** e **não s
 |---|---|---|
 | Cinza | **switch** (camada 2) | `aprende N · inunda`, `encaminha por MAC` |
 | Verde-água | **plano de dados** do roteador | `NAT`, `LPM · TTL−1 · MAC novo` |
-| Roxo | **plano de controle** | a faixa 0 (OSPF, RIP, BGP) |
+| Roxo | **plano de controle** | a faixa 0 (OSPF, RIP, BGP, SDN) |
 | Branca | **host** (notebook, DNS, servidor) | `connect()`, `accept()`, `cwnd = 1 MSS` |
 
 ## 2.3 A ordem dos chips dentro do cartão
@@ -70,6 +70,8 @@ Dentro de cada cartão os chips seguem a **ordem de encapsulamento**, de **dentr
 - O cartão mostra o **MAC do primeiro salto** (`N→RL`). Nos saltos seguintes o MAC muda, e o cartão diz "Eth muda a cada salto".
 - Os cabeçalhos são os **que saem do emissor**; o NAT e os roteadores os alteram, e isso aparece nas etiquetas.
 - Só o ARP do notebook está desenhado; cada roteador faz ARP do seu próximo salto.
+- Os casos que **não são o caminho feliz** (IPv6, mesma LAN, fragmentação, VPN, VLAN, ICMP, acesso ao meio) estão nas **faixas V1 a V7**, no fim da figura; o texto de cada um está na **seção 15**.
+- O **roteador por dentro** não cabe na figura principal; está na **Figura 3** do [Resumo_Ponta_a_Ponta.md](Resumo_Ponta_a_Ponta.md) (`imagens/roteador_planos`), agora com portas, malha, filas, escalonador e caminhos de exceção.
 
 ---
 
@@ -90,17 +92,22 @@ O **switch** aparece como coluna, mas não tem IP nem portas no cartão: ele só
 
 # 4. Faixa 0: o plano de controle (antes de tudo)
 
-**O que mostra:** um cartão **roxo** na coluna dos roteadores: *"Roteadores trocam rotas e preenchem a FIB de cada um"*, com três chips:
+**O que mostra:** uma faixa **roxa** com **cinco colunas próprias**: dois roteadores internos do **AS 100** (R1, R2), dois **roteadores de borda** (B1 no AS 100, B2 no AS 200 de outro ISP) e um **controlador SDN**. As setas `0.1` a `0.6` são as mensagens que os roteadores trocam **em segundo plano**:
 
-| Chip | Significado |
-|---|---|
-| `OSPF · RIP: dentro do AS` | protocolos **intra-AS** (A9); OSPF é de estado de enlace, RIP é de vetor de distâncias |
-| `BGP: TCP 179, entre ASes` | protocolo **inter-AS**; roda sobre TCP, porta 179, e decide por **política** |
-| `Dijkstra / Bellman-Ford → FIB` | os algoritmos calculam o melhor caminho e o resultado vira a **tabela de repasse** |
+| Msg | Quem → quem | O que é | Pontos de atenção |
+|---|---|---|---|
+| **0.1** | R1 → R2 | **OSPF Hello e LSA** (estado de enlace) | vai direto sobre IP (**protocolo 89**), para o multicast **224.0.0.5**; cada roteador **repassa** o LSA (inundação) e monta o **mapa completo** |
+| **0.2** | R2 → R1 | **RIP Response** (vetor de distâncias) | **UDP 520**, multicast 224.0.0.9, custo em saltos (**máx. 15**), a cada 30 s; usa **Bellman-Ford** |
+| nota | | cada roteador calcula **sozinho** | OSPF = **Dijkstra** no mapa; RIP = **Bellman-Ford** nos vetores |
+| **0.3** | B1 → B2 | **BGP UPDATE** (eBGP, entre ASes) | **TCP 179**; anuncia prefixo + **AS-PATH**; o receptor escolhe por **LOCAL-PREF, AS-PATH curto** etc. (política) |
+| **0.4** | B1 → R1 | **iBGP** | espalha a rota externa **dentro** do AS com **NEXT-HOP = B1**; o OSPF resolve o caminho até B1 |
+| **0.5** | Controlador → R1 | **OpenFlow flow-mod** (SDN) | **TCP 6653**; instala **match + ação**; é a **alternativa** ao roteamento distribuído |
+| **0.6** | R1 → Controlador | **OpenFlow packet-in** | pacote **sem regra** sobe ao controlador, que responde com flow-mod |
+| nota final | | **RIB → FIB** | RIB = todas as rotas aprendidas; a **FIB** (melhor por prefixo, busca **LPM**) é copiada para **cada porta de entrada** |
 
-**Por que está na figura:** ele **não é uma mensagem do notebook**. Roda **continuamente, em segundo plano**, e é **ele que torna possível** o "LPM" e o "n saltos" das etiquetas verde-água das faixas 3 a 6. Sem as tabelas montadas, os roteadores não saberiam por onde mandar nada.
+**Por que está na figura:** nada disso é mensagem do notebook. Roda **continuamente**, e é **ele que torna possível** o "LPM" e o "n saltos" das etiquetas verde-água das faixas 3 a 6. Sem as tabelas montadas, os roteadores não saberiam por onde mandar nada.
 
-**Relação com o plano de dados:** o plano de controle **escreve** a tabela de repasse, o plano de dados **lê** a tabela a cada pacote. Veja a explicação do roteador por dentro na Figura 3 do [Resumo_Ponta_a_Ponta.md](Resumo_Ponta_a_Ponta.md).
+**Relação com o plano de dados:** o plano de controle **escreve** a tabela de repasse, o plano de dados **lê** a tabela a cada pacote. O interior do roteador está na Figura 3 do [Resumo_Ponta_a_Ponta.md](Resumo_Ponta_a_Ponta.md).
 
 ---
 
@@ -315,3 +322,212 @@ Cubra os cartões e responda olhando só as setas e as colunas.
 - O arquivo [fluxo_ponta_a_ponta.drawio](imagens/fluxo_ponta_a_ponta.drawio) abre em [app.diagrams.net](https://app.diagrams.net) (menu **Arquivo > Abrir de > Dispositivo**) e na extensão *Draw.io Integration* do VS Code.
 - O [SVG](imagens/fluxo_ponta_a_ponta.svg) é a versão vetorial: abra no navegador e use **Ctrl + roda do mouse** para dar zoom sem perder nitidez.
 - Se você editar o `.drawio`, exporte de novo para PNG/SVG pelo próprio draw.io e substitua os arquivos na pasta `imagens/`.
+
+---
+
+# 15. As variações (faixas V1 a V7) e o que ainda fica de fora
+
+> **O caminho principal (faixas 0 a 6) é o "caminho feliz": IPv4, sem VPN, sem erros e sem cache.** O que é de **P1** (HTTP, DNS, TCP, congestionamento) já está nele. Os casos da **P2 (aulas A7 a A11)** que mudam o desenho foram desenhados nas **faixas V1 a V7**, no fim da figura, cada uma com as suas colunas. Esta seção explica **o texto de cada variação** e lista o que ainda não aparece. Tudo que for *(além dos slides)* ajuda a entender, mas não é cobrado.
+
+## 15.1 Onde cada assunto está
+
+| # | Assunto | Onde está agora | Aula |
+|---|---|---|---|
+| 1 | **VPN** e TUN/TAP | **faixa V4** da figura (túnel, ESP, IP externo e interno) | A11 |
+| 2 | **VLAN, trunk 802.1Q e STP** | **faixa V5** (tag, domínio de broadcast, roteador entre VLANs) | A11 |
+| 3 | **IPv6** (SLAAC, NDP, sem NAT) | **faixa V1** (RS, RA, NS, NA e TCP sem NAT) | A8, A11 |
+| 4 | Destino **na mesma LAN** | **faixa V2** (ARP do próprio destino, sem roteador) | A7, A11 |
+| 5 | **Fragmentação, MTU** e **ICMP** | **faixa V3** (3 fragmentos) e **faixa V6** (ping e traceroute) | A7, A9 |
+| 6 | **Fila cheia, escalonamento e descarte** | **Figura 3** (roteador por dentro: fila de saída, escalonador, descarte) | A7 |
+| 7 | **Acesso ao meio** (CSMA/CD, CSMA/CA, RTS/CTS) | **faixa V7** | A10 |
+| 8 | **Protocolos de roteamento** e **SDN** | **faixa 0** (mensagens 0.1 a 0.6) | A9 |
+| 9 | **Roteador por dentro** | **Figura 3** | A7 |
+| 10 | IP público do roteador e **NAT recebendo de fora** | **ainda fora da figura** (seção 15.9) | A8 |
+
+As subseções a seguir trazem o **texto de estudo** de cada assunto.
+
+---
+## 15.2 VPN (atenção especial)
+
+A VPN **muda o caminho** de maneira profunda, e por isso aparece muito em questões do tipo "o que o roteador da Internet enxerga?". Ela está nos slides **A11 s19 a s25**.
+
+### O que é
+
+Uma **VPN** estende uma rede privada pela Internet pública. Para os hosts ela se comporta como um **link direto**: dois computadores distantes agem como se estivessem **na mesma LAN** e as aplicações não percebem os roteadores no meio ("ilusão de adjacência direta").
+
+### O que acontece com o pacote (modo túnel)
+
+```
+Pacote original (antes da VPN):
+  [ IP original (privado) ][ Dados da aplicação: TCP/UDP ]
+
+Pacote encapsulado no túnel:
+  [ Novo IP (público) GW A → GW B ][ Cab. ESP ][ ÁREA CRIPTOGRAFADA: IP original + dados ]
+```
+
+1. O pacote original (**cabeçalho IP privado + dados**) é **criptografado por inteiro**.
+2. É adicionado um cabeçalho de segurança (**ESP/AH**) para garantir integridade.
+3. Um **novo cabeçalho IP público**, com os endereços dos **gateways**, é colocado na frente.
+
+É o paradigma **IP-sobre-IP**: o pacote IP privado vira **dado** de um novo pacote IP. Na entrega normal o pacote IP vai num **quadro Ethernet** da LAN; na VPN ele **só volta a ser colocado num quadro Ethernet** quando chega ao gateway de destino e perde o envelope.
+
+### O que cada um enxerga
+
+| Quem | O que vê |
+|---|---|
+| **Roteadores da Internet** | **só o IP externo** (GW A → GW B). **Não têm acesso** ao conteúdo original |
+| **Gateway B** | remove o IP externo, descriptografa e entrega o pacote original na LAN remota, em um **quadro novo** |
+| **Aplicações** | não sabem que existe túnel (transparência) |
+
+Os protocolos de VPN (IPsec, OpenVPN) garantem **quatro pilares**: **autenticação, confidencialidade (criptografia), integridade e antirrepetição**.
+
+### Como isso mudaria a figura
+
+- Entraria uma **coluna "Gateway VPN"** entre o roteador de casa e os roteadores da Internet (e outra no destino).
+- Cada cartão ganharia **um chip azul a mais**, o **IP externo (GW A → GW B)**, e os chips originais ficariam **dentro de uma "área criptografada"**.
+- As etiquetas "LPM" dos roteadores da Internet passariam a usar o **IP externo**; o IP original só reaparece depois do gateway de destino.
+- As mensagens **1 a 6** (DHCP, ARP) **não** passam pelo túnel, a menos que se use **TAP** (veja abaixo).
+
+### TUN × TAP (a visão do sistema operacional, A11 s22 a s24)
+
+| | **TUN** | **TAP** |
+|---|---|---|
+| Camada | **3 (IP)** | **2 (Ethernet)** |
+| Trata | **pacotes IP** | **quadros Ethernet** completos |
+| Como funciona | o SO envia o pacote IP para a `tun0`, o **software de VPN** (ex.: OpenVPN) o intercepta e **criptografa**, e sai pela `eth0` com IP público | a `tap0` é uma **placa Ethernet virtual**: o SO cria uma **bridge** (`br0`) que une `eth0` e `tap0` |
+| Uso típico | acesso remoto (rota IP) | **estender a LAN**, ligar VM ao switch; leva **DHCP, ARP e tráfego não-IP** |
+
+Para a TAP funcionar, a `eth0` entra em **modo promíscuo** (captura quadros de outros MACs) e a `br0` age como **switch em software** (tabela de MACs). **Para o switch físico, a VM é só mais um MAC.**
+
+### Observações
+
+- O pacote **criptografado fica maior**: o novo cabeçalho + ESP reduzem o espaço útil, o que pode exigir **MTU menor** ou fragmentação *(além dos slides)*.
+- O **NAT de casa ainda atua**, mas sobre o **pacote externo**.
+- Para o servidor de destino, o IP de origem pode ser o do **gateway da VPN**, e não o do roteador de casa *(depende da configuração, além dos slides)*.
+
+**Onde estudar:** [P2/Resumo_P2_Redes.md](P2/Resumo_P2_Redes.md) (§9) e [P2/Enlace_do_Zero.md](P2/Enlace_do_Zero.md); a variante resumida está em [Resumo_Ponta_a_Ponta.md](Resumo_Ponta_a_Ponta.md), seção 15.
+
+---
+## 15.3 VLAN, trunk e STP
+
+**O que a figura simplifica:** o **switch** aparece como uma caixa simples que aprende MACs e inunda broadcast. Na prática (A11 s15 a s18):
+
+- **VLAN** divide **um switch físico em vários domínios de broadcast lógicos**. O **DHCP e o ARP das mensagens 1 a 6 só alcançam quem está na mesma VLAN**.
+- **Trunk (IEEE 802.1Q):** um enlace entre switches que carrega várias VLANs; cada quadro ganha uma **tag de 4 bytes** com o **VID** (12 bits, até 4094 VLANs).
+- **Comunicação entre VLANs** exige um **roteador** (ou switch de camada 3): é a "barreira lógica". Se o notebook estivesse em uma VLAN, o **gateway** seria uma sub-interface do roteador para ela.
+- **STP (Spanning Tree):** a Ethernet **não tem TTL**, então um **loop** de switches faria o quadro circular para sempre (e broadcasts se multiplicariam). O STP **bloqueia portas redundantes** para formar uma árvore sem ciclos.
+
+**O que mudaria no desenho:** a coluna do switch viraria **vários switches**, com portas bloqueadas e a tag 802.1Q nos quadros dos trunks.
+
+**Onde estudar:** [P2/Resumo_P2_Redes.md](P2/Resumo_P2_Redes.md) (§9.4, §9.5 e seguintes) e [P2/Enlace_do_Zero.md](P2/Enlace_do_Zero.md).
+
+---
+## 15.4 IPv6
+
+A figura é toda em **IPv4**. Em IPv6 (A8 s21 a s43 e A11 s8) mudam **justamente as fases 1 e 2** e o NAT:
+
+| No IPv4 (figura) | No IPv6 |
+|---|---|
+| **DHCP DORA** (mensagens 1 a 4) | **SLAAC**: o host manda **RS** (Router Solicitation), o roteador responde com **RA** (Router Advertisement, com o **prefixo /64**) e o host forma o endereço (**EUI-64** a partir do MAC, ou um identificador **temporário** por privacidade). Pode haver **DHCPv6** (*stateful* ou *stateless*) |
+| **ARP** com broadcast (5 e 6) | **NDP** (ICMPv6): **Neighbor Solicitation/Advertisement** em **multicast solicited-node**. **Não existe broadcast** |
+| **NAT** nas etiquetas | **não é necessário**: cada dispositivo tem IP global |
+| cabeçalho de 20 bytes + checksum | cabeçalho **fixo de 40 bytes**, **sem checksum** e **sem fragmentação nos roteadores** |
+| endereços privados | **link-local `fe80::/10`** e prefixos globais |
+
+Transição: **dual stack** (o host fala IPv4 e IPv6; o algoritmo *Happy Eyeballs* tenta os dois) e **tunelamento** (pacote IPv6 dentro de IPv4 enquanto a rede não é nativa).
+
+**Onde estudar:** [P2/Resumo_P2_Redes.md](P2/Resumo_P2_Redes.md) (§6) e [P2/IP_e_Subredes_do_Zero.md](P2/IP_e_Subredes_do_Zero.md).
+
+---
+## 15.5 Quando o destino está na mesma LAN
+
+A figura sempre manda o pacote para o **gateway**. Se o destino fosse uma impressora ou outro PC da mesma sub-rede:
+
+- O **AND** do IP de destino com a máscara **dá a mesma rede**: o destino é **local**.
+- O notebook faz **ARP do próprio destino** (não do gateway) e envia o quadro direto: **MAC de destino = o do destino**.
+- O **switch** resolve sozinho (self-learning); **não há roteador, NAT, TTL − 1 nem plano de dados do roteador**.
+
+(Slides A7 s34 e s35, e A11 s7: *"ARP fora da sub-rede: o papel do roteador"*.)
+
+---
+## 15.6 Fragmentação, MTU e ICMP
+
+- **MTU** é o maior quadro que um enlace carrega (1500 B na Ethernet). Se o datagrama IP for maior, ele é **fragmentado** (mesmo ID, bit MF, offset em blocos de 8 B) e **só o destino remonta**. **Se um fragmento se perde, o datagrama inteiro se perde** e o TCP retransmite o **segmento todo**.
+- **ICMP** (A9 s28): mensagens de **erro e diagnóstico** entre camadas de rede: **TTL expirado** (tipo 11, a base do **traceroute**), destino inalcançável (tipo 3), **ping** (tipos 8 e 0). Ele **não está nas setas** da figura.
+
+---
+
+---
+
+## 15.7 Fila cheia, escalonamento e descarte (A7 s14 a s22)
+
+A figura mostra só "porta de saída: monta o quadro". Antes disso o pacote pode **esperar numa fila**. Essa fila é o ponto onde **pacotes se perdem**.
+
+**Por que há fila:** se a comutação entrega pacotes à porta de saída **mais rápido** que a taxa do enlace, eles esperam no buffer; se o buffer **enche**, o pacote que chega é **descartado**.
+
+| Assunto | Resumo |
+|---|---|
+| **Buffer pequeno** | perdas frequentes (engasgos em vídeo, downloads corrompidos) |
+| **Buffer grande demais (bufferbloat)** | filas imensas e **latência altíssima**; destrói VoIP e jogos |
+| **Quanto bufferizar** | regra clássica **RTT × C** (RFC 3439); regra moderna **RTT × C / √N**, com N fluxos TCP |
+| **Descarte: tail drop** | descarta o pacote que acabou de chegar (padrão) |
+| **Descarte: AQM / RED** | descarta ou marca **antes** de lotar, para avisar a fonte (TCP) a diminuir |
+| **Escalonamento: FIFO** | ordem de chegada |
+| **Escalonamento: prioridade** | sempre a fila de maior prioridade não vazia; risco de **starvation** |
+| **Escalonamento: Round Robin** | percorre as classes ciclicamente; sem starvation |
+| **Escalonamento: WFQ** | cada classe *i* recebe `wᵢ / Σwⱼ` da banda (ex.: pesos 3 e 1 em 100 Mbps ⇒ 75 Mbps garantidos) |
+
+**Ligação com a figura:** na faixa 5, quando a nota diz "3 ACKs duplicados" ou "timeout", **a perda costuma ter acontecido aqui**, numa fila cheia de um roteador. O descarte é **o sinal** que o TCP usa para reduzir `cwnd`. O escalonador é também onde a **neutralidade da rede** é aplicada ou violada.
+
+**Onde estudar:** [P2/Resumo_P2_Redes.md](P2/Resumo_P2_Redes.md) (§1.4).
+
+---
+
+## 15.8 Acesso ao meio: o que há por trás de "CSMA/CA"
+
+A figura reduz o enlace a uma etiqueta ("CSMA/CA: ganha o canal"). Em cada quadro (A10):
+
+- **Wi-Fi (CSMA/CA):** espera o canal livre por **DIFS**; se ocupado, faz **backoff** (que só decrementa com canal livre); o receptor devolve **ACK de enlace** depois de **SIFS**; **RTS/CTS** é opcional (e normalmente desativado) contra o **terminal escondido**.
+- **Cabo com hub (CSMA/CD):** ouve, transmite ouvindo, e na **colisão** aborta, manda **jam de 48 bits** e faz **backoff exponencial** (K ∈ {0 … 2ⁿ − 1} × 512 tempos de bit). Com **switch full-duplex** quase não há colisão.
+- **Protocolos mais simples** (cobrados em A10): **TDMA, FDMA, ALOHA** (eficiência 1/e e 1/(2e)), **polling e token**.
+- **Regra de prova:** cabo → CD; sem fio → CA.
+
+---
+
+---
+
+## 15.9 O lado do ISP e o NAT recebendo de fora
+
+- A figura **assume que o roteador de casa já tem o IP público** `177.10.20.30`. Na realidade ele **também é cliente DHCP**, na interface WAN, e recebe esse endereço **do ISP** (o IP pode ser dinâmico; muitos provedores usam **CGNAT**, com o endereço **compartilhado entre clientes** *(além dos slides)*).
+- O NAT só tem entrada na tabela **para conexões iniciadas de dentro**. Conexões iniciadas **de fora** (servidor em casa, P2P) **não funcionam sem configuração** (*port forwarding*, travessia de NAT): é a **polêmica do NAT** (A8 s20), porque ele **quebra o princípio fim-a-fim** e **viola a separação de camadas** (lê e altera portas).
+
+---
+
+---
+
+## 15.10 Plano de controle em detalhe e SDN
+
+A faixa 0 mostra as mensagens (0.1 a 0.6). O texto de estudo de cada protocolo:
+
+- **OSPF:** estado de enlace; cada roteador divulga **LSAs** por inundação, monta o mapa e roda **Dijkstra**; usa **áreas** para escalar.
+- **RIP:** vetor de distâncias (métrica em **saltos**).
+- **BGP:** **vetor de caminho**; cada rota tem **prefixo, AS-PATH e NEXT-HOP**; **eBGP × iBGP**; seleção por **local preference → menor AS-PATH → hot potato**; **políticas** de importação e exportação.
+- **Por que dois tipos de protocolo:** **política** (entre ASes), **escala** e **desempenho** (dentro de um AS).
+- **SDN:** um **controlador logicamente centralizado** instala regras nos roteadores (OpenFlow, "match + ação"), no lugar de cada roteador calcular sozinho.
+- **Hierarquia de endereços e de redes:** ICANN → LACNIC → NIC.br → ISPs; Tier-1, IXPs; **agregação de rotas** + **LPM**.
+
+**Onde estudar:** [P2/Roteamento_do_Zero.md](P2/Roteamento_do_Zero.md).
+
+---
+
+---
+
+## 15.11 Resumo: os cinco itens da P2 que mais mudam o caminho
+
+1. **VPN:** o pacote ganha um **segundo cabeçalho IP** e viaja **criptografado**; a Internet vê só os gateways.
+2. **IPv6:** troca **DHCP por SLAAC**, **ARP por NDP** e **elimina o NAT**.
+3. **Mesma LAN:** sem roteador; ARP do próprio destino; o switch resolve.
+4. **VLAN:** o broadcast de DHCP e ARP fica **restrito à VLAN**; entre VLANs, só por roteador.
+5. **Fila cheia:** o roteador **descarta**, e o descarte é o sinal para o TCP reduzir a janela.
+
+Se uma questão pedir "o caminho de uma mensagem" **com algum desses itens**, comece pela figura principal e **refaça só a parte que muda**, usando a faixa V correspondente como modelo.
